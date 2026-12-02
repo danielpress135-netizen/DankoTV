@@ -1188,6 +1188,21 @@ https://radio.simplecloud.rs:8311/;
 https://s1.skeletor.rs/yueco
 #EXTINF:-1 group-title="Ex-Yu/Radio",radio Super FM
 https://onair.superfm.rs/superfm.mp3
+#EXTINF:-1 group-title="Ex-Yu/Radio",STIL Radio
+https://a2.asurahosting.com/listen/stil_radio/stilradio
+#EXTINF:-1 group-title="Ex-Yu/Radio",STIL Radio Mkd Narodna
+https://a2.asurahosting.com/listen/stil_radio/stilradiomkd
+#EXTINF:-1 group-title="Ex-Yu/Radio",Stil Radio Mkd Zabavna
+https://eu10.fastcast4u.com/starmkpop
+#EXTINF:-1 group-title="Ex-Yu/Radio",Stil Radio ExYu Retro
+https://a2.asurahosting.com/listen/stil_radio/stilexyuretro
+#EXTINF:-1 group-title="Ex-Yu/Radio",Stil Radio ExYu Pop
+https://stilradio.com/stream/stilexyupop.php
+#EXTINF:-1 group-title="Ex-Yu/Radio",Stil Radio ExYu Trap
+https://stilradio.com/stream/stilexyutrap.php
+#EXTINF:-1 group-title="Ex-Yu/Radio",Stil Radio ExYu Cover
+https://stilradio.com/stream/stilbalkan.php
+
 
 
 
