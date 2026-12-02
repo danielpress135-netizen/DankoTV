@@ -1982,7 +1982,18 @@ https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1s
 https://diadoratv.stream/live/diadora/playlist.m3u8
 #EXTINF:-1 tvg-id="AuroraTV.hr" tvg-name="Aurora TV" tvg-logo="https://i.imgur.com/T6O6OPS.png" group-title="Ex-Yu/TV",Aurora TV
 https://cdn-media-content.onestream.studio/content/hls/live/customwebsite_564_wey7rwdyl/hls.m3u8?eventId=25078469&originServer=frankfurt-primary-1
-
+#EXTINF:-1 tvg-id="NovosadskaTV.rs" tvg-name="Novosadska TV" tvg-logo="https://i.imgur.com/s0SCAeV.png" group-title="Ex-Yu/TV",Novosadska TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://live.novosadska.tv/hls/mystream.m3u8
+#EXTINF:-1 tvg-id="InformerTV.rs" tvg-name="Informer TV" tvg-logo="https://i.imgur.com/9wdEHRf.png" group-title="Ex-Yu/TV",Informer TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://edge-rs-06.maksnet.tv/informertv-secure/web/playlist.m3u8
+#EXTINF:-1 tvg-id="TelevizijaSuper.rs" tvg-name="Televizija Super" tvg-logo="" group-title="Ex-Yu/TV",Televizija Super
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
+#EXTINF:-1 tvg-id="TVKragujevac.rs" tvg-name="TV Kragujevac" tvg-logo="https://i.imgur.com/j0UMFNs.png" group-title="Ex-Yu/TV",TV Kragujevac
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://edge-rs-04.maksnet.tv/rtvkg/uzivo/playlist.m3u8
 
 
 
@@ -5558,19 +5569,25 @@ http://176.118.197.101/LubimoeKino/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=iXXAiPsaf41WKVMCbjmYtw&e=2085483064&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="НТВ Сериалы Балабол" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20251021/balabol_vse_vert.jpg" group-title="RU🇷🇺/TV",НТВ Сериалы Балабол
-https://cdn-dvr.ntv.ru/Balabol/tracks-v1a1/rewind-240.ts.m3u8
+https://cdn-dvr.ntv.ru/Balabol/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="НТВ Сериалы Невский" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/nevs_black_live3.jpg" group-title="RU🇷🇺/TV",НТВ Сериалы Невский
-https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/rewind-240.ts.m3u8
+https://cdn-dvr.ntv.ru/Nevskiy/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/1st_otdel_vert_live.jpg" group-title="RU🇷🇺/TV",НТВ Сериалы Первый отдел
-https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/rewind-240.ts.m3u8
+https://cdn-dvr.ntv.ru/Perviy_otdel/rewind-3600.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/1st_otdel_vert_live.jpg" group-title="RU🇷🇺/TV",НТВ Сериалы Первый отдел
+https://stitch.teletarget.ru/ntvfast/index.m3u8?ifa=1796207374469506972
 #EXTINF:-1 tvg-id="" tvg-name="НТВ Сериалы Первый отдел" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20251021/5minut_vert.jpg" group-title="RU🇷🇺/TV",НТВ Сериалы Пять минут тишины
-https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8
+https://cdn-dvr.ntv.ru/5_minut_tishiny/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="НТВ Сериалы Пёс" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/pes_live_vert.jpg" group-title="RU🇷🇺/TV",НТВ Сериалы Пёс
-https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
+https://cdn-dvr.ntv.ru/Pes/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/sp_vert_live8.jpg" group-title="RU🇷🇺/TV",НТВ Сериалы Скорая помощь
-https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="НТВ Сериалы Шеф" tvg-logo="https://cdn2-static.ntv.ru/home/schedule/2025/20250926/shef_vert_live_1.jpg" group-title="RU🇷🇺/TV",НТВ Сериалы Шеф
-https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/rewind-240.ts.m3u8 
+https://cdn-dvr.ntv.ru/Shef/rewind-3600.m3u8 
+#EXTINF:-1 tvg-id="" tvg-name="НТВ Своя Игра" tvg-logo="" group-title="RU🇷🇺/TV",НТВ Своя Игра
+https://cdn-dvr.ntv.ru/svoya_igra/rewind-3600.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="НТВ Своя Игра" tvg-logo="" group-title="RU🇷🇺/TV",НТВ Сериалы Следствие Вели
+https://cdn-dvr.ntv.ru/sledstvie/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Моя планета" tvg-logo="" group-title="RU🇷🇺/TV", Моя планета
 https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Viju Nature" tvg-logo="" group-title="RU🇷🇺/TV",Viju Nature
@@ -5616,7 +5633,7 @@ http://stream.mcquack.net/92/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bridge Russki Hit TV" tvg-logo="" group-title="RU🇷🇺/TV", Bridge Russki Hit TV
 http://stream.mcquack.net/320/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ты супер !" tvg-logo="https://i.ibb.co/CpYZFf54/image-38.png" group-title="RU🇷🇺/TV", Ты супер !
-https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
+https://cdn-dvr.ntv.ru/Super/rewind-3600.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Чип и Дейл" tvg-logo="" group-title="RU🇷🇺/TV",Чип и Дейл
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="СоюзМультфильм" tvg-logo="" group-title="RU🇷🇺/TV",СоюзМультфильм
