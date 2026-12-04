@@ -962,6 +962,20 @@ https://stream.smashmalta.com/live/webplayermt/livestream/12.m3u8
 https://stream.smashmalta.com/live/webplayermt/livestream/11.m3u8
 #EXTINF:-1 tvg-id="Smash.mt" tvg-name="Smash Radio 104.6FM" tvg-logo="https://i.imgur.com/Yg6ZWKu.png" group-title="MUSIC🎶📺/TV PACK",Smash Radio 104.6FM (Malta)
 https://stream.smashmalta.com/live/webplayer/livestream/3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",Juice TV
+https://gizmo2.cloudserver.nz/hls/Juice.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",J2 (Juice 2)
+https://gizmo2.cloudserver.nz/hls/J2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",Wildflower (Juice Country)
+https://gizmo2.cloudserver.nz/hls/bigrig.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",Melo (Juice Pop)
+https://gizmo2.cloudserver.nz/hls/Melo.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",The Groat (Juice Rock)
+https://gizmo2.cloudserver.nz/hls/GROAT.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",The Station (Juise New Release) (don't work)
+https://mood.cloudserver.nz/ICECAST/TheStation/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",EverGreen (Juice Retro ) (don't work)
+https://mood.cloudserver.nz/ICECAST/Radio2/playlist.m3u8
 
 
 
@@ -2444,14 +2458,14 @@ https://archive.org/download/g-3-live-in-denver/G3%20Live%20in%20Denver.mp4
 https://archive.org/download/m.-s.-g.-uk-london-hammersmith-odeon-rock-will-never-die-super-channel-1/M.S.G.%20-%20UK%2C%20London%2C%20Hammersmith%20Odeon%20%28Rock%20Will%20Never%20Die%29%20-%20Super%20Channel%201.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Live",M.S.G. - UK - London - Hammersmith Odeon (Rock Will Never Die) - Super Channel 2
 https://archive.org/download/m.-s.-g.-uk-london-hammersmith-odeon-rock-will-never-die-super-channel-2/M.S.G.%20-%20UK%2C%20London%2C%20Hammersmith%20Odeon%20%28Rock%20Will%20Never%20Die%29%20-%20Super%20Channel%202.mp4
-#EXTINF:-1 tvg-logo="" group-title="Rock Live",NIGHTWISH - The Wembley Show 2016 FHD
+#EXTINF:7583 tvg-type="movie" tvg-logo="" group-title="Rock Live",NIGHTWISH - The Wembley Show 2016 FHD
 https://archive.org/download/nightwish-the-wembley-show-2016/NIGHTWISH%20-%20The%20Wembley%20Show%202016.m4v
 #EXTINF:-1 tvg-logo="" group-title="Rock Live",NIGHTWISH - The Wembley Show 2016 SD
 https://archive.org/download/nightwish-the-wembley-show-2016/NIGHTWISH%20-%20The%20Wembley%20Show%202016.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Live",NIGHTWISH - Live In Buenos Aires 2019 SD
 https://archive.org/download/nightwish-live-in-buenos-aires-2019_202006/NIGHTWISH%20-%20Live%20in%20Buenos%20Aires%202019.mp4
-#EXTINF:-1 tvg-logo="" group-title="Rock Live",NIGHTWISH - Live In Buenos Aires 2019 FHD
-https://archive.org/download/nightwish-live-in-buenos-aires-2019_202006/NIGHTWISH%20-%20Live%20in%20Buenos%20Aires%202019.m4v#EXTINF:-1 tvg-logo="" group-title="Rock Live",
+#EXTINF:7900 tvg-type-"movie" tvg-logo="" group-title="Rock Live",NIGHTWISH - Live In Buenos Aires 2019 FHD
+https://archive.org/download/nightwish-live-in-buenos-aires-2019_202006/NIGHTWISH%20-%20Live%20in%20Buenos%20Aires%202019.m4v
 #EXTINF:-1 tvg-logo="" group-title="Rock Live",Nightwish - Concert At Arena Of Helsinki The 21 October 2005
 https://archive.org/download/nightwish-concert-at-arena-of-helsinki-the-21-october-2005/Nightwish%20-%20End%20Of%20An%20Era.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Live",Green Day - Live In Chicago (18-11-94))
