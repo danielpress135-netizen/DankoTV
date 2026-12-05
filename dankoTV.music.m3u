@@ -5,7 +5,7 @@ https://novastreaming.cloudns.info/nova12_music/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FolkKlubTV.au" tvg-name="Folk Klub" tvg-logo="" group-title="Ex-Yu/Music tv",Folk Klub (720p)
 http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
 #EXTINF:-1 tvg-id="INTVAustralia.au" tvg-name="INTV Australia" tvg-logo="" group-title="Ex-Yu/Music tv",INTV Australia (720p)
-http://tv1.intv.mk:1935/live/intv/index.m3u
+http://tv1.intv.mk:1935/live/intv/index.m3u8
 #EXTINF:-1 tvg-id="SkyFolkTV.mk" tvg-name="Sky Folk" tvg-logo="https://i.imgur.com/xRw4Hmu.png" group-title="Ex-Yu/Music tv",Sky Folk
 https://skyfolk.mk/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sky Folk TV" tvg-logo="" group-title="Ex-Yu/Music tv",Sky Folk TV
@@ -97,6 +97,8 @@ https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
 https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
 #EXTINF:-1 tvg-id="FolkTV.mk" tvg-name="Folk TV" tvg-logo="https://i.imgur.com/4b9aZ9P.png" group-title="Ex-Yu/Music tv",Folk TV (mk)
 https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="RTV 101" tvg-logo="" group-title="Ex-Yu/Music tv",Extra tv 
+https://streaming.social3.hr/ExtraTVudzdhr5/uUankWqpXD/1.m3u8
 
 
 
@@ -370,6 +372,8 @@ https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 https://vdochile.com:3864/live/retrolive.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Retromusica Cile" tvg-logo="https://i.imgur.com/OG0RC2e.png" group-title="MUSIC🎶📺/TV CLASSIC",Retromusica Cile
 https://vdochile.com:3864/stream/play.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV CLASSIC",HITFM TV
+http://5db313b643fd8.streamlock.net:1935/HITTV/HITTV/playlist.m3u8
 
 
 
@@ -493,6 +497,8 @@ http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2aa
 http://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="V2 Beat TV" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",V2 Beat TV
 http://abr.de1se01.v2beat.live/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="V2 Beat TV" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",V2 Beat TV
+https://abr.de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="XPTV POP WORLD" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",XPTV POP WORLD
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 #EXTINF:-1 tvg-id="7RadioVisione.it@HD" tvg-name="RadioVisione" tvg-logo="https://radio7note.com/img/favicon/android-icon-192x192.png" group-title="MUSIC🎶📺/TV MIX",7 RadioVisione (720p)
@@ -641,6 +647,16 @@ https://cityeden.catcast.tv/content/34364/index.m3u8
 https://cityeden.catcast.tv/content/47400/index.m3u8
 #EXTINF:-1 tvg-id="CityEdenSirtakiTV.ru@HD" tvg-name="Сити Эдем Сиртаки ТВ" tvg-logo="https://i.imgur.com/V3MTfyc.png" group-title="MUSIC🎶📺/TV MIX",Сити Эдем Сиртаки ТВ [Not 24/7]
 https://cityeden.catcast.tv/content/46421/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Foxmix
+https://panel.tvstream.cl:1936/8040/8040/chunklist_w656246624.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Fresh TV
+https://freshtv-live.ru/FreshTV/tracks-v1a1/index.m3u8?token=livestream
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",88 STEREO
+http://68.235.48.51:1935/CableLatino/88stereo/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",1 TV Belarus
+http://rtmp.one.by:1300
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",1 TV Russian
+http://rtmp.one.by:2300
 
 
 
@@ -976,6 +992,25 @@ https://gizmo2.cloudserver.nz/hls/GROAT.m3u8
 https://mood.cloudserver.nz/ICECAST/TheStation/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",EverGreen (Juice Retro ) (don't work)
 https://mood.cloudserver.nz/ICECAST/Radio2/playlist.m3u8
+#EXTINF:-1 tvg-id="Sláger.TV.cz" tvg-name="Šlágr 1" tvg-logo="https://i.postimg.cc/Zq0Pgw0V/image-2025-07-10-T175018-580.png" group-title="MUSIC🎶📺/TV PACK", Šlágr 1
+https://stream-13.mazana.tv/slagroriginal.m3u8s
+#EXTINF:-1 tvg-id="Šlágr.Muzika.cz" tvg-name="Šlágr 2" tvg-logo="https://i.postimg.cc/Zq0Pgw0V/image-2025-07-10-T175018-580.png" group-title="MUSIC🎶📺/TV PACK", Šlágr 2
+https://stream-23.mazana.tv/slagrmuzika.m3u8s
+#EXTINF:-1 tvg-id="Šlágr.Originál.cz" tvg-name="Slager Premium" tvg-logo="https://i.postimg.cc/Zq0Pgw0V/image-2025-07-10-T175018-580.png" group-title="MUSIC🎶📺/TV PACK", Slager Premium
+https://stream-17.mazana.tv/slagrpremium.m3u8s
+#EXTINF:-1 tvg-id="Óčko.cz" tvg-name="Óčko" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png" group-title="MUSIC🎶📺/TV PACK",Óčko (540p)
+https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Óčko.cz" tvg-name="Óčko" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%93%C4%8Dko_logo_2012.png/960px-%C3%93%C4%8Dko_logo_2012.png" group-title="MUSIC🎶📺/TV PACK",Óčko (540p)
+http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_hq.m3u8
+#EXTINF:-1 tvg-id="Óčko.Expres.cz" tvg-name="Óčko Expres" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/%C3%93%C4%8Dko_Expres_logo.png/960px-%C3%93%C4%8Dko_Expres_logo.png" group-title="MUSIC🎶📺/TV PACK",Óčko Expres (540p)
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
+#EXTINF:-1 tvg-id="Óčko.Star.cz" tvg-name="Óčko Gold" tvg-logo="https://i.imgur.com/nrWNyLc.jpg" group-title="MUSIC🎶📺/TV PACK",Óčko Gold (540p)
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8
+#EXTINF:-1 tvg-id="Óčko.Star.cz" tvg-name="Óčko Gold" tvg-logo="https://i.imgur.com/nrWNyLc.jpg" group-title="MUSIC🎶📺/TV PACK",Óčko Gold (540p)
+http://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
+#EXTINF:-1 tvg-id="Óčko.Black.cz" tvg-name="Ocko Black" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",Ocko Black
+https://dash2.antik.sk/live/test_ocko_black/playlist.m3u8
+
 
 
 
