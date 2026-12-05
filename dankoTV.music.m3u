@@ -30,6 +30,8 @@ https://radio.serv.si/AktualTV/tracks-v1a1/mono.m3u8
 https://radio.serv.si/BestTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TOP.TV.rs" tvg-name="Top TV" tvg-logo="https://i.ibb.co/rKf5jmNt/image-100.png" group-title="Ex-Yu/Music tv", Top TV
 http://74.208.199.212:8081/TopTV/live/chunks.m3u8
+#EXTINF:-1 tvg-id="TOP.TV.rs" tvg-name="Top TV" tvg-logo="https://i.ibb.co/rKf5jmNt/image-100.png" group-title="Ex-Yu/Music tv", Top TV
+http://74.208.199.212:8081/TopTV/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio S TV" tvg-logo="https://i.ibb.co/3yPKqWqp/image-2025-09-01-T195635-215.png" group-title="Ex-Yu/Music tv", Radio S TV
 https://sradio.ipradio.rs/sradio/radiostv/chunklist_w799893154.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio S TV" tvg-logo="https://i.ibb.co/3yPKqWqp/image-2025-09-01-T195635-215.png" group-title="Ex-Yu/Music tv", Radio S TV
@@ -657,6 +659,12 @@ http://68.235.48.51:1935/CableLatino/88stereo/playlist.m3u8
 http://rtmp.one.by:1300
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",1 TV Russian
 http://rtmp.one.by:2300
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",TMF (rU)
+https://tmf-rus.ru/iptv.m3u
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",TMF (rU)
+https://tmf-rus.ru/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",
+
 
 
 
