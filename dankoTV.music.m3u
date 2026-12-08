@@ -2400,6 +2400,9 @@ http://croonerradio_julioiglesias.ice.infomaniak.ch/croonerradio-julioiglesias-m
 http://croonerradio_michaelbuble.ice.infomaniak.ch/croonerradio-michaelbuble-midfi.mp3
 #EXTINF:-1 group-title="World-Mix+/Radio",ABradio Depeche Mode
 https://ice4.abradio.cz/depeche128.mp3
+
+
+
 #EXTINF:-1 group-title="World-Mix+/Radio",Vagalume.FM - O Melhor de Ed Sheeran
 https://stream.vagalume.fm/hls/1495569735124775/aac.m3u8
 #EXTINF:-1 group-title="World-Mix+/Radio",Vagalume.FM - O Melhor de Katy Perry
@@ -2549,7 +2552,18 @@ https://archive.org/download/kissology-vol-1-2-3/KISSOLOGY%20VOL%203%20DISC%202.
 https://archive.org/download/kissology-vol-1-2-3/KISSOLOGY%20VOL%203%20DISC%203.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Live",Kissology-3/4
 https://archive.org/download/kissology-vol-1-2-3/KISSOLOGY%20VOL%203%20DISC%204.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Live",Judas Priest - 30 Years of British Steel - Live in Hollywood Seminole Hard Rock Arena 2010
+https://archive.org/download/Judas-Priest_30-Years-of-British-Steel_Live-in-Hollywood-Seminole-Hard-Rock-Arena-2010/Judas-Priest_30-Years-of-British-Steel_Live-in-Hollywood_Seminole-Hard-Rock-Arena_2010.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Live",Motorhead - 25 & Alive Boneshaker 2001
+https://archive.org/download/videoplayback-12_202409/videoplayback%20%2812%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Live",ALESTORM - live at Graspop Metal Meeting 2025
+https://archive.org/download/alestorm-live-at-graspop-metal-meeting-2025-full-concert-livestream/ALESTORM%20live%20at%20Graspop%20Metal%20Meeting%202025%20%28Full%20concert%20livestream%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Live",Avantasia - Full Show - Wacken Open Air 2011
+https://archive.org/download/avantasia-live-wacken-2011/Avantasia%20live%20Wacken%202011.mp4.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Live",
+#EXTINF:-1 tvg-logo="" group-title="Rock Live",
+
+
 
 
 
@@ -2606,6 +2620,10 @@ https://archive.org/download/alice-cooper-the-ultimate-clip-collection/Alice%20C
 https://archive.org/download/thepolicemusicvideocollection/The%20Police%20-%20Music%20Video%20Collection.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Videos",Pat Benatar - Video Collection Choice Cuts
 https://archive.org/download/patbenatarvideocollectionchoicecutsemifilmsdvdrip/Pat%20Benatar%20-%20Video%20Collection%20Choice%20Cuts%20%28EMI%20Films%20DVD%20Rip%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Videos",Megadeth - Capital Records Music Video Demo Tape
+https://archive.org/download/megadeth-capital-records-music-video-demo-tape/Megadeth%20-%20Capital%20Records%20Music%20Video%20Demo%20Tape.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Videos",Megadeth - Rusted Pieces ( 1991)
+https://archive.org/download/megadeth-rusted-pieces-1991/Megadeth%20Rusted%20Pieces%2FMegadeth%20Rusted%20Pieces%20%281991%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Videos",Electric Light Orchestra - Video Collection
 https://archive.org/download/electriclightorchestra.videocollection/Electric%20Light%20Orchestra.VideoCollection.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Videos",MEAT LOAF - BAT OUT OF HELL II PICTURE SHOW (1994 MCA MUSIC VIDEO VHS RIP)
@@ -2618,6 +2636,10 @@ https://archive.org/download/chrisreavideocollection1/Chris%20Rea%20Video%20Coll
 https://archive.org/download/chrisreavideocollection1/Chris%20Rea%20Video%20Collection%202.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Videos",Aerosmith - Video Collection
 https://archive.org/download/aerosmithvideocollection/Aerosmith%20-%20Video%20Collection.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Videos",Motley Crue - Uncensored (1986)
+https://archive.org/download/motley-crue-uncensored-1986/Motley%20Crue%20-%20Uncensored%20%28480p%2060fps%29%20%281986%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Videos",Motley Crue - The John Corabi Years (1994)
+https://archive.org/download/motley-crue-the-john-corabi-years-1994/Motley%20Crue%20-%20The%20John%20Corabi%20Years%20%28Original%20Source%20DVD%29%20%281994%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Videos",Rock Hard 80s
 https://archive.org/download/rock-hard-80s/Rock%20Hard%2080s.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Videos",MTV Germany - MTV All Nighter - Hard 'N' Heavy (Music Videos) 2024
@@ -2798,6 +2820,8 @@ https://archive.org/download/axel-rudi-pell-the-temple-of-the-king/Axel%20Rudi%2
 https://archive.org/download/love-is-on-the-way-saigon-kick-official-video-w-lyrics/Ballads%2Fblack%20crowes%20-%20she%20talks%20to%20angels.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Ballads",Black Sabbath - Feels Good Me
 https://archive.org/download/black-sabbath-feels-good-me-vh-1-classic/Black%20Sabbath%20-%20Feels%20Good%20Me%20%28VH1%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Ballads",Black Sabbath & Tony Iommi - No Stranger To Love
+https://archive.org/download/black-sabbath-tony-iommi-no-stranger-to-love/Black%20Sabbath%20%26%20Tony%20Iommi%20-%20No%20Stranger%20To%20Love.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Ballads",Black Stone Cherry - Stay
 https://archive.org/download/love-is-on-the-way-saigon-kick-official-video-w-lyrics/Ballads%2FBlack%20Stone%20Cherry%20-%20Stay%20%28Audio%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Ballads",Bon Jovi & Le Ann Rimes -Til We Ain't Strangers Anymore
@@ -2896,6 +2920,8 @@ https://archive.org/download/love-is-on-the-way-saigon-kick-official-video-w-lyr
 https://archive.org/download/m.-s.-g.-anytime-1989-mtv/M.S.G.%20-%20Anytime%20%281989%29%20MTV.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Ballads",M.S.G. - Rock Will Never Die (VH1 Classic)
 https://archive.org/download/m.-s.-g.-rock-will-never-die-vh-1-classic/M.S.G.%20-%20Rock%20Will%20Never%20Die%20%28VH1%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Ballads",MARKO HIETALA - Roses from the Deep
+https://archive.org/download/marko-hietala-roses-from-the-deep-official-music-video/MARKO%20HIETALA%20-%20Roses%20from%20the%20Deep%20%28OFFICIAL%20MUSIC%20VIDEO%29.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Ballads",Megadeth - A Tout Le Monde
 https://archive.org/download/anthrax-in-my-world-mtv-classic_202604/Megadeth%20-%20A%20Tout%20Le%20Monde%20%28MTV%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Ballads",Metal Church - Watch The Children Pray
@@ -3046,6 +3072,8 @@ https://archive.org/download/wheatus-teenage-dirtbag_202202/Shania%20Twain%20-%2
 
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",3 Days Grace - I Hate Everything About You
 https://archive.org/download/wheatus-teenage-dirtbag_202202/3%20Days%20Grace%20-%20I%20Hate%20Everything%20About%20You.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Alice In Chains - Grind
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F15.%20Alice%20In%20Chains%20-%20Grind.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Alien Ant Farm - Smooth Criminal
 https://archive.org/download/Vh1MusicVideos/Alien%20Ant%20Farm%20-%20Smooth%20Criminal.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Avril Lavigne - Don't Tell Me
@@ -3054,6 +3082,10 @@ https://archive.org/download/wheatus-teenage-dirtbag_202202/Avril%20Lavigne%20-%
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Avril_Lavigne_-_Hot.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Avril Lavigne - Smile
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Avril.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Babylon Zoo - Spaceman
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F37.%20Babylon%20Zoo%20-%20Spaceman.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Bif Naked - Daddy's Getting Married
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F34.%20Bif%20Naked%20-%20Daddy%27s%20Getting%20Married.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Biohazard - Punishment
 https://archive.org/download/ratt-wanted-man-mtv-classic/Biohazard%20-%20Punishment%20%28MTV%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Blink 182 - Another Girl Another Planet
@@ -3062,10 +3094,26 @@ https://archive.org/download/wheatus-teenage-dirtbag_202202/Blink_182_-_Another_
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Blink%20182%20-%20Dammit.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Blur - Song 2
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Blur%20-%20Song%202.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Bush - Little Things
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F19.%20Bush%20-%20Little%20Things.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Cyco Mico - Lost My Brain
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F03.%20Cyco%20Mico%20-%20Lost%20My%20Brain.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",DAD - Reconstrucdead
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F13.%20DAD%20-%20Reconstrucdead.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Dog Eat Dog - No Fronts
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F21.%20Dog%20Eat%20Dog%20-%20No%20Fronts.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Down - Stone The Crow
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F14.%20Down%20-%20Stone%20The%20Crow.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Deep Blue Something - Breakfast At Tiffany
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Deep%20Blue%20Something%20-%20Breakfast%20At%20Tiffany%27s.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Deftones - My Own Summer
 https://archive.org/download/ratt-wanted-man-mtv-classic/Deftones%20-%20My%20Own%20Summer%20%28MTV%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Extreme - Hip Today
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F29.%20Extreme%20-%20Hip%20Today.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Faith No More - Evidence
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F41.%20Faith%20No%20More%20-%20Evidence.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Foo Filter - Dose
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F39.%20Filter%20-%20Dose.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Foo Fighters - No Way Back
 https://archive.org/download/wheatus-teenage-dirtbag_202202/FOO%20FIGHTERS%20-%20NO%20WAY%20BACK%20%28RTL%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Garbage - I Think I'm Paranoid
@@ -3074,12 +3122,20 @@ https://archive.org/download/wheatus-teenage-dirtbag_202202/Garbage%20-%20I%20Th
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Green%20Day%20-%20Boulevard%20Of%20Broken%20Dreams.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Guano Apes - Sunday Lover
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Guano%20Apes%20-%20Sunday%20Lover.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Gun - Word
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F32.%20Gun%20-%20Word%20Up.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",H-Blockx - Move
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F01.%20H-Blockx%20-%20Move.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Helmet - Milktoast
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F11.%20Helmet%20-%20Milktoast.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Him - Killing Loneliness
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Him%20-%20Killing%20Loneliness.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Hollywood Undead - Everywhere
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Hollywood%20Undead%20-%20Everywhere%20I%20Go.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Hollywood Undead - Undead
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Hollywood%20Undead%20-%20Undead.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Infections Grooves - Therapy (feat Ozzy)
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F04.%20Infections%20Grooves%20-%20Therapy%20%28Feat.%20Ozzy%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Incubus - Promises Promises
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Incubus%20-%20Promises%2C%20Promises.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Korn - Got The Life
@@ -3094,6 +3150,8 @@ https://archive.org/download/wheatus-teenage-dirtbag_202202/Limp%20Bizkit%20-%20
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Linkin%20Park%20burning%20-%20In%20The%20Skies.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Linkin Park - The Catalyst
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Linkin%20Park%20-%20The%20Catalyst.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Lofofora - Holiday In France
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F27.%20Lofofora%20-%20Holiday%20In%20France.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Madball - Heaven-Hell
 https://archive.org/download/ratt-wanted-man-mtv-classic/Madball%20-%20Heaven-Hell%20%28MTV%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",New Radicals - You Get What You Give
@@ -3114,6 +3172,10 @@ https://archive.org/download/wheatus-teenage-dirtbag_202202/Paramore%20-%20Playi
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Pearl%20Jam%20-%20The%20Fixer.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Pink - U + Ur Hand
 https://archive.org/download/wheatus-teenage-dirtbag_202202/P%21nk%20-%20U%20%2B%20Ur%20Hand.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Pop Will Eat Itself - No Relation
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F09.%20Pop%20Will%20Eat%20Itself%20-%20No%20Relation.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Primus - Winonas Big Brown
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F16.%20Primus%20-%20Winonas%20Big%20Brown.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Prong - Prove You Wrong
 https://archive.org/download/prong-prove-you-wrong-vh-1-classic/Prong%20-%20Prove%20You%20Wrong%20%28VH1%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Rammstein - Amerika
@@ -3124,6 +3186,12 @@ https://archive.org/download/wheatus-teenage-dirtbag_202202/The%20Red%20Hot%20Ch
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Red%20Hot%20Chili%20Peppers%20-%20The%20Adventures%20of%20Rain%20Dance%20Maggie.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Red Hot Chili Peppers  - Under The Bridge
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Red%20Hot%20Chili%20Peppers%20-%20Under%20The%20Bridge.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Red Hot Chili Peppers  - Warped
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F23.%20Red%20Hot%20Chili%20Peppers%20-%20Warped.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Scunk Anansie - Selling Jesus
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F02.%20Scunk%20Anansie%20-%20Selling%20Jesus.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Scunk Anansie - I Can Dream
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F22.%20Scunk%20Anansie%20-%20I%20Can%20Dream.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Serj Tankian - Empty Walls 
 https://archive.org/download/wheatus-teenage-dirtbag_202202/SERJ-TANKIAN---EMPTY-WALLS.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Serj Tankian - Lie Lie Lie
@@ -3132,10 +3200,20 @@ https://archive.org/download/wheatus-teenage-dirtbag_202202/SERJ_TANKIAN_-_Lie_L
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Serj%20Tankian%20-%20Sky%20Is%20Over.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Shinedown - Bully
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Shinedown%20-%20Bully.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Silmaris - Mackina
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F24.%20Silmaris%20-%20Mackina.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Silverchair - Tomorrow
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F07.%20Silverchair%20-%20Tomorrow.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Smash Mouth - I'm A Believer
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Smashmouth%20-%20I%27m%20A%20Believer.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Smashing Pumpkins - Bullet With Wings
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F06.%20Smashing%20Pumpkins%20-%20Bullet%20With%20Wings.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Static X - So
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Static-X%20-%20So.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Sugar Ray - Mean Machine
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F10.%20Sugar%20Ray%20-%20Mean%20Machine.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Sugar Ray - Iron Mic
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F28.%20Sugar%20Ray%20-%20Iron%20Mic.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Sum 41 - Still Waiting
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Sum%2041%20-%20Still%20Waiting.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",System Of A Down - Boom
@@ -3150,16 +3228,24 @@ https://archive.org/download/wheatus-teenage-dirtbag_202202/The%20Bloodhound%20G
 https://archive.org/download/wheatus-teenage-dirtbag_202202/The_Vines_-_Get_Free.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",The Vines - Ride
 https://archive.org/download/wheatus-teenage-dirtbag_202202/The_Vines_-_Ride.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Therapy - Diane
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F33.%20Therapy%20-%20Diane.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Therapy - Die Laughing
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F43.%20Therapy%20-%20Die%20Laughing.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",U2 - Magnificent
 https://archive.org/download/wheatus-teenage-dirtbag_202202/U2%20-%20Magnificent.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",U2 - Sweetest Thing
 https://archive.org/download/wheatus-teenage-dirtbag_202202/U2%20-%20Sweetest%20Thing.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",U2 - Vertigo
 https://archive.org/download/wheatus-teenage-dirtbag_202202/U2%20-%20Vertigo.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Ugly Mustard - High
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F25.%20Ugly%20Mustard%20-%20High.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Weezer - Buddy Holly 
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Weezer%20-%20Buddy%20Holly.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Weezer - Pork And Beans
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Weezer%20-%20Pork%20And%20Beans.mp4
+#EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Whatever - Hooked On Monday
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F44.%20Whatever%20-%20Hooked%20On%20Monday.mp4
 #EXTINF:-1 tvg-logo="" group-title="Alternative-Core",Wheatus - Teenage Dirtbag
 https://archive.org/download/Vh1MusicVideos/Wheatus%20-%20Teenage%20Dirtbag.mp4
 
@@ -3168,8 +3254,8 @@ https://archive.org/download/Vh1MusicVideos/Wheatus%20-%20Teenage%20Dirtbag.mp4
 
 
 
-
-
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",AC/DC -Hail Caeser
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F12.%20AC-DC%20-%20Hail%20Caesar.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",AC/DC -You Shook Me All Night Long
 https://archive.org/download/wheatus-teenage-dirtbag_202202/ACDC%20-%20You%20Shook%20Me%20All%20Night%20Long.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Accept - Balls To The Wall
@@ -3200,6 +3286,32 @@ https://archive.org/download/ace-frehley-rock-soldier-vh-1-classic/Ace%20Frehley
 https://archive.org/download/aerosmith-walk-on-water-1994-vh-1-rocks/Aerosmith%20-%20Walk%20On%20Water%20%281994%29%20%28Vh1%20Rocks%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Aerosmith feat Run DMC - Walk This
 https://archive.org/download/wheatus-teenage-dirtbag_202202/RUN-DMC%20-%20Walk%20This%20Way.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM ft. PATTY GURDY - Voyage Of The Dead Marauder
+https://archive.org/download/alestorm-ft.-patty-gurdy-voyage-of-the-dead-marauder-official-video-napalm-records/ALESTORM%20ft.%20PATTY%20GURDY%20-%20Voyage%20Of%20The%20Dead%20Marauder%20%28Official%20Video%29%20_%20Napalm%20Records.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - Cannonball
+https://archive.org/download/alestorm-cannonball-official-sing-along-video/ALESTORM%20-%20Cannonball%20%28Official%20Sing-Along%20Video%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - Fannybaws
+https://archive.org/download/alestorm-fannybaws-official-video-napalm-records/ALESTORM%20-%20Fannybaws%20%28Official%20Video%29%20_%20Napalm%20Records.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - Frozen Piss 2
+https://archive.org/download/alestorm-frozen-piss-2-official-video-napalm-records/ALESTORM%20-%20Frozen%20Piss%202%20%28Official%20Video%29%20_%20Napalm%20Records.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - Killed to Death by Piracy
+https://archive.org/download/alestorm-killed-to-death-by-piracy-official-video-napalm-records/ALESTORM%20-%20Killed%20to%20Death%20by%20Piracy%20%28Official%20Video%29%20_%20Napalm%20Records.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - Magellan's Expedition
+https://archive.org/download/alestorm-magellans-expedition-official-video-napalm-records/ALESTORM%20-%20Magellan%27s%20Expedition%20%28Official%20Video%29%20_%20Napalm%20Records.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - Mega-Supreme Treasure of the Eternal Thunderfist
+https://archive.org/download/alestorm-mega-supreme-treasure-of-the-eternal-thunderfist-official-video/ALESTORM%20-%20Mega-Supreme%20Treasure%20of%20the%20Eternal%20Thunderfist%20%28Official%20Video%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - Seventh Rum of a Seventh Rum
+https://archive.org/download/alestorm-seventh-rum-of-a-seventh-rum-official-video-napalm-records/ALESTORM%20-%20Seventh%20Rum%20of%20a%20Seventh%20Rum%20%28Official%20Video%29%20_%20Napalm%20Records.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - The Battle of Cape Fear River
+https://archive.org/download/alestorm-the-battle-of-cape-fear-river-official-video-napalm-records/ALESTORM%20-%20The%20Battle%20of%20Cape%20Fear%20River%20%28Official%20Video%29%20-%20Napalm%20Records.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - The Last Saskatchewan Pirate
+https://archive.org/download/alestorm-the-last-saskatchewan-pirate-official-video/ALESTORM%20-%20The%20Last%20Saskatchewan%20Pirate%20%28Official%20Video%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - The Storm
+https://archive.org/download/alestorm-the-storm-official-video-napalm-records/ALESTORM%20-%20The%20Storm%20%28Official%20Video%29%20-%20Napalm%20Records.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - Uzbekistan
+https://archive.org/download/alestorm-uzbekistan-official-video-napalm-records/ALESTORM%20-%20Uzbekistan%20%28Official%20Video%29%20_%20Napalm%20Records.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ALESTORM - Zombies Ate My Pirate Ship
+https://archive.org/download/alestorm-zombies-ate-my-pirate-ship-official-video-napalm-records/ALESTORM%20-%20Zombies%20Ate%20My%20Pirate%20Ship%20%28Official%20Video%29%20_%20Napalm%20Records.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Alice Cooper - Bed of Nails
 https://archive.org/download/washyourbrainhollywoodmindcontrol/01.%20ALICE%20COOPER%20-%20Bed%20Of%20Nails-new.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Alice Cooper - Hey Stoopid
@@ -3214,6 +3326,8 @@ https://archive.org/download/alice-cooper-poison-1989-vh-1-classic-dvd-2nafish/A
 https://archive.org/download/alice-cooper-the-man-behind-the-mask-vh-1-classic-metal-mania/Alice%20Cooper%20-%20The%20Man%20Behind%20The%20Mask%20%28VH1%20Classic%20Metal%20Mania%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Anthrax - Antisocial
 https://archive.org/download/anthrax-antisocial/Anthrax%20-%20Antisocial.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Anthrax - Fueled
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F17.%20Anthrax%20-%20Fueled.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Anthrax - Got The Time
 https://archive.org/download/ratt-wanted-man-mtv-classic/Anthrax%20-%20Got%20The%20Time%20%28MTV%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Anthrax - I Am The Law
@@ -3232,6 +3346,10 @@ https://archive.org/download/anthrax-only-mtv-classic/As%20I%20Lay%20Dying%20-%2
 https://archive.org/download/judas-priest-painkiller-mtv-classic_202603/As%20I%20Lay%20Dying%20-%20Through%20Struggle%20%28MTV%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Autograph - Blondes In Black Cars
 https://archive.org/download/autograph-blondes-in-black-cars-vh-1-classic/Autograph%20-%20Blondes%20In%20Black%20Cars%20%28VH1%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",AVANTASIA - Creepshow
+https://archive.org/download/avantasia-creepshow-official-video-napalm-records/AVANTASIA%20-%20Creepshow%20%28Official%20Video%29%20_%20Napalm%20Records.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",AVANTASIA - The Witch (feat. Tommy Karevik)
+https://archive.org/download/avantasia-the-witch-feat.-tommy-karevik-official-video-napalm-records/AVANTASIA%20-%20The%20Witch%20%28feat.%20Tommy%20Karevik%29%20%28Official%20Video%29%20-%20Napalm%20Records.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Axel Rudi Pell - Casbah
 https://archive.org/download/axel-rudi-pell-casbah/Axel%20Rudi%20Pell%20-%20Casbah.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Axel Rudi Pell - Cry Of The Gypsy
@@ -3250,6 +3368,16 @@ https://archive.org/download/bad-company-no-smoke-without-a-fire-1988-vh-1/Bad%2
 https://archive.org/download/belinda-carlisle-heaven-is-a-place-on-earth_202101/Belinda%20Carlisle%20-%20Heaven%20Is%20A%20Place%20On%20Earth.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Billy Talaent - Viking Death March
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Billy%20Talent%20-%20Viking%20Death%20March.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Black Crowes - High Head Blies
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F18.%20Black%20Crowes%20-%20High%20Head%20Blues.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Black Sabbath - Headless Cross
+https://archive.org/download/black-sabbath-headless-cross_202205/Black%20Sabbath%20-%20Headless%20Cross.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Black Sabbath - Heaven And Hell
+https://archive.org/download/black-sabbath-heaven-and-hell_202205/Black%20Sabbath%20-%20Heaven%20and%20Hell.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Black Sabbath - The Hand That Rocks The Cradle
+https://archive.org/download/black-sabbath-the-hand-that-rocks-the-cradle/y2mate.com%20-%20BLACK%20SABBATH%20%20The%20Hand%20That%20Rocks%20The%20Cradle%201994_480p.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Black Sabbath - The Shining
+https://archive.org/download/black-sabbath-the-shining/Black%20Sabbath%20-%20The%20Shining.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Bon Jovi - In And Out Of Love
 https://archive.org/download/bon-jovi-in-and-out-of-love/Bon%20Jovi%20-%20In%20And%20Out%20Of%20Love.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Bon Jovi - Its My Life
@@ -3284,6 +3412,8 @@ https://archive.org/download/celtic-frost-cherry-orchards-vh-1-classic/Celtic%20
 https://archive.org/download/ratt-wanted-man-mtv-classic/Danger%20Danger%20-%20Bang%20Bang%20%28MTV%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Dangerous Toys - Scared 
 https://archive.org/download/judas-priest-painkiller-mtv-classic_202603/Dangerous%20Toys%20-%20Scared%20%28MTV%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",David Lee Roth - Just Luce Paradise
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F40.%20David%20Lee%20Roth%20-%20Just%20Luce%20Paradise.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Def Leppard - Make Love Like A Man
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Def%20Leppard%20-%20Make%20Love%20Like%20A%20Man.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Dokken - Breaking The Chains
@@ -3297,10 +3427,11 @@ https://archive.org/download/dokken-heaven-sent-hbb-us/Dokken%20-%20Heaven%20Sen
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Dokken - It's Not Love (1985)
 https://archive.org/download/dokken-its-not-love-1985-rock-america-aor-september-1986/Dokken%20-%20It%27s%20Not%20Love%20%281985%29%20%28Rock%20America%20AOR%20September%201986%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Dokken - The Hunter
+https://archive.org/download/eluveitie-premonition-official-music-video/ELUVEITIE%20-%20Premonition%20%28OFFICIAL%20MUSIC%20VIDEO%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ELUVEITIE - Premonition
 https://archive.org/download/ratt-wanted-man-mtv-classic/Dokken%20-%20The%20Hunter%20%28MTV%20Classic%29.mp4
-#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Enuff Z'Nuff - New Thing (1989)
-https://archive.org/download/enuff-z-nuff-new-thing-1989-vh-1-classic-metal-mania-dvd-2nafish/Enuff%20Z%27Nuff%20-%20New%20Thing%20%281989%29%20%28Vh1%20Classic%20%27%27Metal%20Mania%
-27%27%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ELUVEITIE - The Prodigal Ones
+https://archive.org/download/eluveitie-the-prodigal-ones-official-music-video/ELUVEITIE%20-%20The%20Prodigal%20Ones%20%28OFFICIAL%20MUSIC%20VIDEO%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Faster Pussycat - Bathroom Wall (1987) 
 https://archive.org/download/faster-pussycat-bathroom-wall-1987-vh-1-metal-mania/Faster%20Pussycat%20-%20Bathroom%20Wall%20%281987%29%20%28Vh1%20%27%27Metal%20Mania%27%27%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Fastway - Say What You Will
@@ -3359,6 +3490,8 @@ https://archive.org/download/helloween-this-is-tokyo-official-music-video/HELLOW
 https://archive.org/download/house-of-lords-i-wanna-be-loved-vh-1-classic/House%20Of%20Lords%20-%20I%20Wanna%20Be%20Loved%20%28VH1%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Iron Maiden - Flight of Icarus
 https://archive.org/download/FlightOfIcarusIronMaiden/Flight%20Of%20Icarus%20-%20Iron%20Maiden.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Jackyl - The Lumber Jack
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F36.%20Jackyl%20-%20The%20Lumber%20Jack.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Jailhouse - Modern Girl (1989) 
 https://archive.org/download/jailhouse-modern-girl-1989-vh-1-classic-metal-mania/Jailhouse%20-%20Modern%20Girl%20%281989%29%20%28Vh1Classic%20-%20Metal%20Mania%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Jailhouse - Please Come Back (1989)
@@ -3371,6 +3504,8 @@ https://archive.org/download/jon-bon-jovi-queen-of-new-orleans/Jon%20Bon%20Jovi%
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Journey%20-%20Don%27t%20Stop%20Believin.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Judas Priest - Painkiller
 https://archive.org/download/judas-priest-painkiller-mtv-classic_202603/Judas%20Priest%20-%20Painkiller%20%28MTV%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Judas Priest - War Pigs (Black Sabbath cover)
+https://archive.org/download/judas-priest-war-pigs/Judas%20Priest%20-%20War%20Pigs.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Keel - Because The Night
 https://archive.org/download/keel-because-the-night-vh-1-classic/Keel%20-%20Because%20The%20Night%20%28VH1%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Keel - The Right To Rock
@@ -3391,14 +3526,33 @@ https://archive.org/download/lita-ford-dressed-to-kill-1984-vh-1-classic/Lita%20
 https://archive.org/download/lita-ford-out-for-blood-1983-vh-1-metal-mania/Lita%20Ford%20-%20Out%20For%20Blood%20%281983%29%20%28Vh1%20%27%27Metal%20Mania%27%27%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Loudness - Crazy Nights
 https://archive.org/download/ratt-wanted-man-mtv-classic/Loudness%20-%20Crazy%20Nights%20%28MTV%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",LUCA TURILLI'S RHAPSODY - Dark Fate Of Atlantis 
+https://archive.org/download/rhapsody-dark-fate-of-atlantis-official-music-video/RHAPSODY%20-%20Dark%20Fate%20Of%20Atlantis%20%28OFFICIAL%20MUSIC%20VIDEO%29.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",M.S.G. - Gimme Your Love (1987) SKY
 https://archive.org/download/m.-s.-g.-gimme-your-love-1987-sky/M.S.G.%20-%20Gimme%20Your%20Love%20%281987%29%20SKY.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",M.S.G. - Love Is Not A Game (1987) SKY
 https://archive.org/download/m.-s.-g.-love-is-not-a-game-1987-sky/M.S.G.%20-%20Love%20Is%20Not%20A%20Game%20%281987%29%20SKY.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Machine Head - Davidian
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F42.%20Machine%20Head%20-%20Davidian.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Mama's Boys - Mama We're All Crazy Now
 https://archive.org/download/mamas-boys-mama-were-all-crazy-now-vh-1-classic/Mama%27s%20Boys%20-%20Mama%20We%27re%20All%20Crazy%20Now%20%28VH1%20Classic%29.mp4
+
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",MARKO HIETALA - Frankenstein's Wife
+https://archive.org/download/marko-hietala-frankensteins-wife-official-music-video/MARKO%20HIETALA%20-%20Frankenstein%27s%20Wife%20%28OFFICIAL%20MUSIC%20VIDEO%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",MARKO HIETALA - Impatient Zero
+https://archive.org/download/marko-hietala-impatient-zero-official-music-video/MARKO%20HIETALA%20-%20Impatient%20Zero%20%28OFFICIAL%20MUSIC%20VIDEO%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",MARKO HIETALA - Left On Mars (feat. Tarja Turunen)
+https://archive.org/download/marko-hietala-left-on-mars-feat.-tarja-turunen-official-music-video/MARKO%20HIETALA%20-%20Left%20On%20Mars%20%28feat.%20Tarja%20Turunen%29%20%28OFFICIAL%20MUSIC%20VIDEO%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Meat Loaf - I'd Lie For You
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F35.%20Meat%20Loaf%20-%20I%27d%20Lie%20For%20You.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Megadeth - Hanger 18 (Long Version)
 https://archive.org/download/Megadeth_Hanger_18_Long_Version/Megadeth_Hanger_18_Long_Version.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Megadeth - Anarchy In The U.K. (1988) (The Video Pool UK March 1988)
+https://archive.org/download/megadeth-anarchy-in-the-u.-k.-1988-the-video-pool-uk-march-1988/Megadeth%20-%20Anarchy%20In%20The%20U.K.%20%281988%29%20%28The%20Video%20Pool%20UK%20March%201988%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Megadeth - Megadeth - Crush 'Em (YLE)
+https://archive.org/download/megadeth-crush-em-yle/Megadeth%20-%20Crush%20%27Em%20%28YLE%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Megadeth - No More Mr. Nice Guy (1989)
+https://archive.org/download/megadeth-no-more-mr.-nice-guy-1989/Megadeth%20-%20No%20More%20Mr.%20Nice%20Guy%20%281989%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Megadeth - Peace Sells (1986)
 https://archive.org/download/MEGADETH_Peace_Sells_1986/MEGADETH_Peace_Sells_1986.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Megadeth - Symphony Of Destruction (1992)
@@ -3423,6 +3577,8 @@ https://archive.org/download/in-shot-20250609-082116492/InShot_20250609_08211649
 https://archive.org/download/in-shot-20250906-200237133/InShot_20250906_200237133.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Motorhead - Angel City 
 https://archive.org/download/motorhead-angel-city-vh-1-classic/Motorhead%20-%20Angel%20City%20%28VH1%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Motorhead - God Save The Queen
+https://archive.org/download/motorhead-god-save-the-queen_202101/MOTORHEAD%20%28God%20Save%20the%20Queen%29.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Nelson - After The Rain (1990)
 https://archive.org/download/nelson-after-the-rain-1990-vh-1-classic-tuesday-two-play-dvd-2nafish/Nelson%20-%20After%20The%20Rain%20%281990%29%20%28Vh1%20Classic%20%27%27Tuesday%20Two%20Play%27%27%29%20%28dvd-2nafish%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Night Ranger - Don't Tell Me You Love Me
@@ -3439,19 +3595,44 @@ https://archive.org/download/anthrax-in-my-world-mtv-classic_202604/Nuclear%20As
 https://archive.org/download/judas-priest-painkiller-mtv-classic_202603/Opeth%20-%20Windowpane%20%28MTV%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Ozzy Osbourne - Crazy Train 1980
 https://archive.org/download/Ozzy_Osbourne_-_Crazy-Train-1980-MV/Ozzy_Osbourne_-_Crazy%20Train%201980%20MV.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Ozzy Osbourne - Perry Mason
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F05.%20Ozzy%20Osbourne%20-%20Perry%20Mason.mp4
 
 
 
 
-
-
-
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Pantera - 5 Minutes Alone
+https://archive.org/download/pantera-5-minutes-alone-official-music-video-4-k-remaster/Pantera%20-%205%20Minutes%20Alone%20%28Official%20Music%20Video%29%20%5B4K%20Remaster%5D.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Pantera - Cowboys From Hell
+https://archive.org/download/pantera-cowboys-from-hell-official-music-video-4-k-remaster/Pantera%20-%20Cowboys%20From%20Hell%20%28Official%20Music%20Video%29%20%5B4K%20Remaster%5D.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Pantera - I'm Broken
+https://archive.org/download/pantera-im-broken-official-music-video-4-k-remaster/Pantera%20-%20I%27m%20Broken%20%28Official%20Music%20Video%29%20%5B4K%20Remaster%5D.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Pantera - Mouth For War
+https://archive.org/download/jjjoghj/Pantera%20-%20Mouth%20For%20War.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Pantera - Psycho Holiday
+https://archive.org/download/pantera-psycho-holiday-official-music-video/Pantera%20-%20Psycho%20Holiday%20%28Official%20Music%20Video%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Paradise Lost - Forever Failure
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F08.%20Paradise%20Lost%20-%20Forever%20Failure.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Patty Gurdy - I Am With You feat. Marko Hietala
+https://archive.org/download/patty-gurdy-i-am-with-you-feat.-marko-hietala-official-music-video/Patty%20Gurdy%20-%20I%20Am%20With%20You%20feat.%20Marko%20Hietala%20%28Official%20Music%20Video%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Patty Gurdy - Peg Leg Silly-Billy feat. Christopher Bowes
+https://archive.org/download/patty-gurdy-peg-leg-silly-billy-feat.-christopher-bowes-official-music-video-tavern-album/Patty%20Gurdy%20-%20Peg%20Leg%20Silly-Billy%20feat.%20Christopher%20Bowes%20%28Official%20Music%20Video%2C%20Tavern%20Album%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Poison - What I Like About You
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Poison%20-%20What%20I%20Like%20About%20You.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Princess Pang - Trouble In Paradise (1989)
 https://archive.org/download/princess-pang-trouble-in-paradise-1989-vh-1/Princess%20Pang%20-%20Trouble%20in%20Paradise%20%281989%29%20%28Vh1%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Quiet Riot - Bang Your Head
+https://archive.org/download/fyjggjhjj/25.%20Quiet%20Riot%20-%20Bang%20Your%20Head%20%28Metal%20Health%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Quiet Riot - Bang Your Head  - Mental Heath (Laserdisc)
+https://archive.org/download/quiet-riot-bang-thy-head-mental-heath/Quiet%20Riot%20-%20Bang%20Thy%20Head%20-%20Mental%20Heath%201080p24.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Quiet Riot - Bang Your Head  - Feel The Noize (Laserdisc)
+https://archive.org/download/quiet-riot-feel-the-noize/Quiet%20Riot%20-%20Feel%20The%20Noize%201080p24.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Quiet Riot - Cum On Feel The Noize
+https://archive.org/download/fhfnjnjj/18.%20Quiet%20Riot%20-%20Cum%20On%20Feel%20The%20Noize.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Quiet Riot - Twilight Hotel
 https://archive.org/download/anthrax-in-my-world-mtv-classic_202604/Quiet%20Riot%20-%20Twilight%20Hotel%20%28MTV%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Rainbow - Ariel
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F26.%20Rainbow%20-%20Ariel.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Ratt - Wanted Man
 https://archive.org/download/ratt-wanted-man-mtv-classic/Ratt%20-%20Wanted%20Man%20%28MTV%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Raven - On And On
@@ -3486,6 +3667,12 @@ https://archive.org/download/sabatonthelaststandmusicvideo_201908/Sabaton%20The%
 https://archive.org/download/youtube-kZN5bw3wg9g/kZN5bw3wg9g.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Saigon Kick - What You Say
 https://archive.org/download/saigon-kick-what-you-say-vh-1-classic/Saigon%20Kick%20-%20What%20You%20Say%20%28VH1%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Saxon - 1066
+https://archive.org/download/saxon-1066-official-video/Saxon%20-%201066%20%28Official%20Video%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Saxon - I Can't Wait Anymore (1988)
+https://archive.org/download/saxon-i-cant-wait-anymore-1988/Saxon%20-%20I%20Can%27t%20Wait%20Anymore%20%281988%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Saxon - Ride Like The Wind (1988) 
+https://archive.org/download/saxon-ride-like-the-wind-1988/Saxon%20-%20Ride%20Like%20The%20Wind%20%281988%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Scorpions - Bad Boys Running Wild
 https://archive.org/download/hyojjjjn/Scorpions%20-%20Bad%20Boys%20Running%20Wild.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Scorpions - Bad Boys Running Wild (Berlin 1991 live)
@@ -3520,6 +3707,10 @@ https://archive.org/download/scorpions-rock-you-like-a-hurricane-1984_202602_v01
 https://archive.org/download/Scorpions_The_Zoo_Berlin_1991/Scorpions_The_Zoo_Berlin_1991.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Scorpions - We Built This House
 https://archive.org/download/ScorpionsWeBuiltThisHouseUpFilm720p/Scorpions%20-%20We%20Built%20This%20House%20%5BUpFilm%5D%20%281080p%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Slave New World
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F20.%20Sepultura%20-%20Slave%20New%20World.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Roots Bloody Roots
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F45.%20Sepultura%20-%20Roots%20Bloody%20Roots.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Shadow King - I Want You (1991)
 https://archive.org/download/shadow-king-i-want-you-1991-vh-1/Shadow%20King%20-%20I%20Want%20You%20%281991%29%20%28Vh1%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sirenia - My Mind's Eye
@@ -3534,6 +3725,20 @@ https://archive.org/download/skid-row-youth-gone-wild-1989-vh-1-classic-the-rock
 https://archive.org/download/anthrax-in-my-world-mtv-classic_202604/Slaughter%20-%20Fly%20To%20The%20Angels%20%28MTV%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Slaughter - Mad About You (1990) 
 https://archive.org/download/slaughter-mad-about-you-1990-vh-1-classic-metal-mania/Slaughter%20-%20Mad%20About%20You%20%281990%29%20%28Vh1%20Classic%20%27%27Metal%20Mania%27%27%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",SONATA ARCTICA - Angel Defiled
+https://archive.org/download/sonata-arctica-angel-defiled-official-music-video/SONATA%20ARCTICA%20-%20Angel%20Defiled%20%28Official%20Music%20Video%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",SONATA ARCTICA - California
+https://archive.org/download/sonata-arctica-california-official-music-video/SONATA%20ARCTICA%20-%20California%20%28Official%20Music%20Video%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",SONATA ARCTICA - Cold
+https://archive.org/download/sonata-arctica-cold-official-video/SONATA%20ARCTICA%20-%20Cold%20%28OFFICIAL%20VIDEO%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",SONATA ARCTICA - Life
+https://archive.org/download/sonata-arctica-life-official-music-video/SONATA%20ARCTICA%20-%20Life%20%28Official%20Music%20Video%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",SONATA ARCTICA - Paid In Full
+https://archive.org/download/sonata-arctica-paid-in-full-official-music-video/SONATA%20ARCTICA%20-%20Paid%20In%20Full%20%28Official%20Music%20Video%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",SONATA ARCTICA - Who Failed The Most
+https://archive.org/download/sonata-arctica-who-failed-the-most-official-music-video/SONATA%20ARCTICA%20-%20Who%20Failed%20The%20Most%20%28Official%20Music%20Video%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Steve Vai - Down Deep
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F31.%20Steve%20Vai%20-%20Down%20Deep.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Steven Tyler - It Feels So Good
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Steven%20Tyler%20-%20%28It%29%20Feels%20So%20Good.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Stryper - Divider
@@ -3563,6 +3768,8 @@ https://archive.org/download/tyketto-wings-1991-vh-1-rocks/Tyketto%20-%20Wings%2
 https://archive.org/download/uriah-heep-thats-the-way-that-it-is-vh-1-classic-1982/Uriah%20Heep%20-%20That%27s%20The%20Way%20That%20It%20Is%20%28VH1%20Classic%29%20%281982%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Van Halen - Jump
 https://archive.org/download/wheatus-teenage-dirtbag_202202/Van%20Halen%20-%20Jump.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Van Halen - Poundcake
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F30.%20Van%20Halen%20-%20Poundcake.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Van Halen - (Oh) Pretty Woman (1982)
 https://archive.org/download/van-halen-oh-pretty-woman-1982-vh-1-rock-fest/Van%20Halen%20-%20%28Oh%29%20Pretty%20Woman%20%281982%29%20%28Vh1%20%27%27Rock%20Fest%27%27%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Van Halen - So This Is Love (1981)
@@ -3579,6 +3786,8 @@ https://archive.org/download/vixen-love-made-me-alt.-version-1988-vh-1/Vixen%20-
 https://archive.org/download/w.-a.-s.-p.-i-wanna-be-somebody-vh-1-classic-metal-mania/W.A.S.P.%20-%20I%20wanna%20be%20somebody%20%28VH1%20Classic%20Metal%20Mania%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",W.A.S.P. - Sunset & Babylon (1993)
 https://archive.org/download/w.-a.-s.-p.-sunset-babylon-1993-vh-1-rocks/W.A.S.P.%20-%20Sunset%20%26%20Babylon%20%281993%29%20%28Vh1%20Rocks%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",W.A.S.P. - Wild Child
+https://archive.org/download/mkyilhjlk/14.%20W.A.S.P.%20-%20Wild%20Child-new.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Warlock - All We Are
 https://archive.org/download/warlock-all-we-are-vh-1-classic/Warlock%20-%20All%20We%20Are%20%28VH1%20Classic%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Warlock - Fight For Rock
@@ -4397,8 +4606,13 @@ https://archive.org/download/youtube-TYVqlPA2dQM/TYVqlPA2dQM.mp4
 https://archive.org/download/youtube-BIsxV6u2k38/BIsxV6u2k38.mp4
 #EXTINF:-1 tvg-logo="" group-title="Full Album Rock",SABATON - Attero Dominatus
 https://archive.org/download/youtube-YVFuBGCsdeQ/YVFuBGCsdeQ.mp4
+#EXTINF:-1 tvg-logo="" group-title="Full Album Rock",ELUVEITIE - Ànv
+https://archive.org/download/eluveitie-anv-full-album-stream/ELUVEITIE%20-%20%C3%80nv%20%28FULL%20ALBUM%20STREAM%29.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Full Album Rock",ELUVEITIE - Ategnatos Deluxe
+https://archive.org/download/eluveitie-ategnatos-deluxe-full-album-stream/ELUVEITIE%20-%20Ategnatos%20Deluxe%20%28FULL%20ALBUM%20STREAM%29.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="Full Album Rock",
 #EXTINF:-1 tvg-logo="" group-title="Full Album Rock",
+
 
 
 
