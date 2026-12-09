@@ -88,8 +88,8 @@ http://ua.online24.pm/play/6877/747C36CA0A3B034/video.m3u8
 #EXTINF:0 tvg-id="XMax.Sport.4.bg" tvg-name="Max Sport 4 HD" tvg-logo="https://iptv.pm/images/ico/max4.png" , Max Sport 4 HD
 #EXTGRP:БЪЛГАРИЯ
 http://ua.online24.pm/play/6878/747C36CA0A3B034/video.m3u8
-
-
+#EXTINF:-1 group-title="БЪЛГАРИЯ",MAX ONE
+http://92.247.25.42:11175
 #EXTINF:-1 group-title="БЪЛГАРИЯ",EUROSPORT 1 BG
 http://45.84.187.172:3001/udp/224.156.69.106:5000
 #EXTINF:-1 group-title="БЪЛГАРИЯ",EUROSPORT 2 BG
@@ -196,6 +196,22 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport5/live_fullhd
 #EXTINF:-1 group-title="Чехия",NOVA SPORT 6 HD
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport6/live_fullhd
 
+#EXTINF:-1 group-title="Чехия",ONEPLAY1-kolo
+http://45.129.141.180:9981/stream/channelid/177253733?profile=pass
+#EXTINF:-1 group-title="Чехия",ONEPLAY2-kolo
+http://45.129.141.180:9981/stream/channelid/1716506983?profile=pass
+#EXTINF:-1 group-title="Чехия",ONEPLAY3-kolo
+http://45.129.141.180:9981/stream/channelid/1597775099?profile=pass
+#EXTINF:-1 group-title="Чехия",EUROSPORT1-ali3
+http://45.129.141.180:9981/stream/channelid/718615486?profile=pass
+#EXTINF:-1 group-title="Чехия",EUROSPORT2-ali3
+http://45.129.141.180:9981/stream/channelid/737993602?profile=pass
+#EXTINF:-1 group-title="Чехия",PREMIER SPORT1
+http://45.129.141.180:9981/stream/channelid/2020429400?profile=pass
+#EXTINF:-1 group-title="Чехия",PREMIER SPORT2
+http://45.129.141.180:9981/stream/channelid/877537711?profile=pass
+
+
 
 #EXTINF:-1 group-title="Словакия",SPORT 1
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport1-sk/live_fullhd
@@ -245,7 +261,34 @@ http://92.114.85.87:8002/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Полша",TVP SPORT HD
 http://92.114.85.87:8009/play/a007/index.m3u8
 
+#EXTINF:-1 group-title="Полша",Polsat Sport Premium 1 HD PL
+http://46.149.222.219:18002/polsatsportpremium1
+#EXTINF:-1 group-title="Полша",Polsat Sport Premium 2 HD PL
+http://46.149.222.219:18002/polsatsportpremium2
 
+#EXTINF:-1 group-title="Полша",nsport
+http://91.226.96.110:5555/nsport/index.m3u8
+#EXTINF:-1 group-title="Полша",tvp sport
+http://91.226.96.110:5555/tvpsport/index.m3u8
+
+
+
+#EXTINF:-1 group-title="Latino",ESPN HD
+http://190.60.39.219:8000/play/a06g/index.m3u8
+#EXTINF:-1 group-title="Latino",ESPN 2 HD
+http://190.60.39.219:8000/play/a06l/index.m3u8
+#EXTINF:-1 group-title="Latino",ESPN 3 HD
+http://190.60.39.219:8000/play/a06e/index.m3u8
+#EXTINF:-1 group-title="Latino",ESPN 4 HD
+http://190.60.39.219:8000/play/a075/index.m3u8
+#EXTINF:-1 group-title="Latino",ESPN 5 HD
+http://190.60.39.219:8000/play/a069/index.m3u8
+#EXTINF:-1 group-title="Latino",ESPN 6 HD
+http://190.60.39.219:8000/play/a062/index.m3u8
+#EXTINF:-1 group-title="Latino",ESPN 7 HD
+http://190.60.39.219:8000/play/a06z/index.m3u8
+#EXTINF:-1 group-title="Latino",ESPN Premium HD
+http://190.60.39.219:8000/play/a06q/index.m3u8
 
 
 

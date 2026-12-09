@@ -588,6 +588,8 @@ http://212.25.55.242:9094/at/b3e62ae990f9544bbb17a8be3a76b3ac/1707803848/bnt1.ts
 
 
 
+
+
 #EXTINF:-1 tvg-name="CCTV-1 综合" tvg-logo="https://i.imgur.com/uHU6Vc0.png" tvg-id="CCTV1.cn" tvg-chno="1" tvg-country="CN" group-title="China/TV TEST",CCTV-1 综合
 http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-2 财经" tvg-logo="https://i.imgur.com/6C9JEYt.png" tvg-id="CCTV2.cn" tvg-chno="2" tvg-country="CN" group-title="China/TV TEST",CCTV-2 财经
