@@ -243,6 +243,16 @@ https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fu
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="РУМЪНИЯ",PRIMA SPORT 5 HD
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk5%2Fusergen0grnd8l2y6gw-got.htm
 
+#EXTINF:-1 tvg-id="Digi.Sport.1.HD.ro" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="РУМЪНИЯ",Digi Sport 1 HD
+http://92.83.151.161:8808/play/a041/index.m3u8
+#EXTINF:-1 group-title="РУМЪНИЯ" tvg-id="2906" tvg-logo="http://epg.one/img2/2906.png" tvg-rec="3",DIGI Sport 2 HD RO
+http://92.83.151.161:8808/play/a046/index.m3u8
+#EXTINF:-1 group-title="РУМЪНИЯ" tvg-id="2908" tvg-logo="http://epg.one/img2/2908.png" tvg-rec="3",DIGI Sport 3 HD RO
+http://92.83.151.161:8808/play/a048/index.m3u8
+#EXTINF:-1 group-title="РУМЪНИЯ" tvg-id="2922" tvg-logo="http://epg.one/img2/2922.png" tvg-rec="3",DIGI Sport 4 HD RO
+http://92.83.151.161:8808/play/a04d/index.m3u8
+
+
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="УНГАРИЯ",M4 SPORT
 http://142.132.200.37:9000/M4HD
@@ -273,25 +283,73 @@ http://91.226.96.110:5555/tvpsport/index.m3u8
 
 
 
-#EXTINF:-1 group-title="Latino",ESPN HD
+#EXTINF:-1 group-title="Латино",ESPN HD
 http://190.60.39.219:8000/play/a06g/index.m3u8
-#EXTINF:-1 group-title="Latino",ESPN 2 HD
+#EXTINF:-1 group-title="Латино",ESPN 2 HD
 http://190.60.39.219:8000/play/a06l/index.m3u8
-#EXTINF:-1 group-title="Latino",ESPN 3 HD
+#EXTINF:-1 group-title="Латино",ESPN 3 HD
 http://190.60.39.219:8000/play/a06e/index.m3u8
-#EXTINF:-1 group-title="Latino",ESPN 4 HD
+#EXTINF:-1 group-title="Латино",ESPN 4 HD
 http://190.60.39.219:8000/play/a075/index.m3u8
-#EXTINF:-1 group-title="Latino",ESPN 5 HD
+#EXTINF:-1 group-title="Латино",ESPN 5 HD
 http://190.60.39.219:8000/play/a069/index.m3u8
-#EXTINF:-1 group-title="Latino",ESPN 6 HD
+#EXTINF:-1 group-title="Латино",ESPN 6 HD
 http://190.60.39.219:8000/play/a062/index.m3u8
-#EXTINF:-1 group-title="Latino",ESPN 7 HD
+#EXTINF:-1 group-title="Латино",ESPN 7 HD
 http://190.60.39.219:8000/play/a06z/index.m3u8
-#EXTINF:-1 group-title="Latino",ESPN Premium HD
+#EXTINF:-1 group-title="Латино",ESPN Premium HD
 http://190.60.39.219:8000/play/a06q/index.m3u8
 
+#EXTINF:-1 group-title="Латино",Claro Sports 1 HD
+http://181.78.106.127:5000/play/a0ok/index.m3u8
+#EXTINF:-1 group-title="Латино",Claro Sports 1 SD
+http://181.78.106.127:5000/play/a0rc/index.m3u8
+#EXTINF:-1 group-title="Латино",Claro Sports 2 HD
+http://181.78.106.127:5000/play/ca037/index.m3u8
+#EXTINF:-1 group-title="Латино",Claro Sports 2 SD
+http://181.78.106.127:5000/play/a0se/index.m3u8
+#EXTINF:-1 group-title="Латино",Deportes TVC - HON
+http://181.78.106.127:5000/play/a0pt/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN
+http://181.78.106.127:5000/play/a0qf/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 1 SUR
+http://181.78.106.127:5000/play/a00h/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN HD
+http://181.78.106.127:5000/play/ca033/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 2
+http://181.78.106.127:5000/play/a0qg/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 2 HD
+http://181.78.106.127:5000/play/ca034/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 2 SUR
+http://181.78.106.127:5000/play/a00i/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 3
+http://181.78.106.127:5000/play/a0sf/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 3 HD
+http://181.78.106.127:5000/play/ca035/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 3 SUR
+http://181.78.106.127:5000/play/a00g/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 4
+http://181.78.106.127:5000/play/a0sg/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN  4 HD
+http://181.78.106.127:5000/play/a0ph/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 5
+http://181.78.106.127:5000/play/a0rd/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 5  HD
+http://181.78.106.127:5000/play/a0rn/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 6
+http://181.78.106.127:5000/play/a0p8/index.m3u8
+#EXTINF:-1 group-title="Латино",ESPN 6 HD
+http://181.78.106.127:5000/play/a0rq/index.m3u8
+#EXTINF:-1 group-title="Латино",Latin America Sport
+http://181.78.106.127:5000/play/a0si/index.m3u8
 
 
+
+
+#EXTINF:0 group-title="Турция",TRT SPOR HD
+http://176.65.153.35:6001/play/a020/index.m3u8
+#EXTINF:0 group-title="Турция",TRT SPOR YILDIZ
+http://176.65.153.35:6001/play/a01x/index.m3u8
 
 
 
