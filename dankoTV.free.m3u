@@ -4258,6 +4258,8 @@ https://live1.mediadesk.al/oranews.m3u8
 https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
 #EXTINF:-1 tvg-id="ZjarrTV.al" tvg-name="" tvg-logo="" group-title="Albania - TV",Zjarr TV
 https://zjarr.future.al/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="KTV.al" tvg-name="" tvg-logo="" group-title="Albania - TV",ktv (kOHA tv)
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/index.m3u8
 #EXTINF:-1 tvg-id="ATV.xk" tvg-name="ATV" tvg-logo="https://i.imgur.com/lX6sekx.png" group-title="Albania - TV",ATV  Kosovo
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/0nj-g63-92x-few/index.m3u8
 #EXTINF:-1 tvg-id="ATV.xk" tvg-name="ATV" tvg-logo="https://i.imgur.com/lX6sekx.png" group-title="Albania - TV",ATV  Kosovo
@@ -4296,6 +4298,12 @@ https://live20.bozztv.com/giatv/giatv-tv2gostivar/tv2gostivar/chunks.m3u8
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 #EXTINF:-1 tvg-id="ZICOTV.rs" tvg-name="ZICO TV" tvg-logo="https://i.imgur.com/8wbTnNW.png" group-title="Albania - TV",ZICO TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="RTV.xk" tvg-name="" tvg-logo="" group-title="Albania - TV",RTV 21
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/index.m3u8
+#EXTINF:-1 tvg-id="RTV.xk" tvg-name="" tvg-logo="" group-title="Albania - TV",RTV 21
+https://rtv21.tv/api/live/cdn/rtv21/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="BESATV.xk" tvg-name="BESA TV" tvg-logo="" group-title="Albania - TV",BESA TV
+https://gjirafa-video-live.gjirafa.net/gjvideo-live-n1/ehn-g2o-v7w-nh4/index.m3u8
 
 
 

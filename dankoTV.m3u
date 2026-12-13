@@ -6829,7 +6829,23 @@ https://hugh.cdn.rumble.cloud/video/s8/2/o/8/p/r/o8prk.caa.mp4
 https://hugh.cdn.rumble.cloud/video/s8/2/H/O/G/_/HOG_p.caa.mp4
 #EXTINF:-1 group-title="BG Rumble Films Test",
 #EXTINF:-1 group-title="BG Rumble Films Test",
-#EXTINF:-1 group-title="BG Rumble Films Test",
+
+
+
+
+#EXTINF:-1 group-title="BG Sub Docu  Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/uIDCDgAQZRG4tim4Vs5p6F4ztOQ.jpg",Occupied / Окупирани (2024)
+https://archive.org/download/bez-tsenzura-occupied/%40bez_tsenzura-Occupied.ia.mp4
+#EXTINF:-1 group-title="BG Sub Docu  Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8JsyixMw0i6wVWKToBbRyKZXNJg.jpg",Да манипулираш демокрацията - Hacking Democracy (2006)
+https://archive.org/download/210601.hacking-democracy/210601.hacking-democracy.ia.mp4
+#EXTINF:-1 group-title="BG Sub Docu  Films Test" tvg-logo="",
+#EXTINF:-1 group-title="BG Sub Docu  Films Test" tvg-logo="",
+#EXTINF:-1 group-title="BG Sub Docu  Films Test" tvg-logo="",
+
+
+
+
+
+
 
 #EXTINF:-1 group-title="Mix Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/731NMB4a85McIYcftPtbH4D3l5x.jpg",The Fast and the Furious (1954 colorized) action
 https://archive.org/download/the-fast-and-the-furious-1954-colorized-movie-576p-sd_202509/the%20fast%20and%20the%20furious-1954-colorized%20movie-576p-sd.mp4
@@ -6837,6 +6853,22 @@ https://archive.org/download/the-fast-and-the-furious-1954-colorized-movie-576p-
 https://archive.org/download/a-touch-of-larceny-1959-colorized-movie-576p-sd/a%20touch%20of%20larceny-1959-colorized%20movie-576p-sd.mp4
 #EXTINF:-1 group-title="Mix Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/eslDNzf0LF1m9GsgUXlmyfTcC6Y.jpg",The Day the Earth Stood Still (1951 colorized) sci-fi
 https://archive.org/download/the-day-the-earth-stood-still-colorized-movie-720p-hd_202404/the%20day%20the%20earth%20stood%20still-colorized%20movie-720p-hd.mp4
+#EXTINF:-1 group-title="Mix Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/seHT6m2304GMW0bQFtfjgaw9QwF.jpg",Most (Hajrudin Krvavac  1969)
+#EXTVLCOPT:sub-file="https://github.com/danielpress135-netizen/DankoTV/raw/refs/heads/main/sub/Most%20(Hajrudin%20Krvavac,%201969).bulgarian-dvd%20rip%20xvid.srt" 
+https://archive.org/download/most-hajrudin-krvavac-1969.bulgarian-dvd-rip-xvid/Most%20%28Hajrudin%20Krvavac%2C%201969%29.bulgarian-dvd%20rip%20xvid.mp4
+#EXTINF:-1 group-title="Mix Films Test" tvg-logo="",Teroristkata ( 1993)
+https://archive.org/download/teroristkata-1993/Teroristkata%20%281993%29.mp4
+#EXTINF:-1 group-title="Mix Films Test" tvg-logo="",
+#EXTINF:-1 group-title="Mix Films Test" tvg-logo="",
+
+
+
+
+
+
+
+
+
 
 
 #EXTINF:-1 group-title="Charlie Chaplin Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/ekwUtoOmV1ujA5bCOsNAseEg6gf.jpg",Mabel's Married Life ( 1914)
@@ -7219,32 +7251,6 @@ https://archive.org/download/a.-fistful.of.-dollars.-1964.-remastered.-1080p.-bl
 https://archive.org/download/terence-hill-comedy-a-genius-two-partners-and-a-dupe-full-movie.bg/Terence%20Hill%20Comedy%20A%20Genius%20Two%20Partners%20and%20a%20Dupe%20Full%20Movie.bg.ia.mp4
 #EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
 #EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
 
 
 
@@ -7315,6 +7321,358 @@ https://archive.org/download/first-strike-1996-1080p/First.Strike.1996.1080p.Blu
 
 
 
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S01E01
+https://archive.org/download/sonik-praim/Sonic.Prime.S01E01.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S01E02
+https://archive.org/download/sonik-praim/Sonic.Prime.S01E02.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S01E03
+https://archive.org/download/sonik-praim/Sonic.Prime.S01E03.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S01E04
+https://archive.org/download/sonik-praim/Sonic.Prime.S01E04.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S01E07
+https://archive.org/download/sonik-praim/Sonic.Prime.S01E07.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S01E08
+https://archive.org/download/sonik-praim/Sonic.Prime.S01E08.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S02E01
+https://archive.org/download/sonik-praim/Sonic.Prime.S02E01.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S02E02.
+https://archive.org/download/sonik-praim/Sonic.Prime.S02E02.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S02E03
+https://archive.org/download/sonik-praim/Sonic.Prime.S02E03.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S02E04
+https://archive.org/download/sonik-praim/Sonic.Prime.S02E04.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S02E05
+https://archive.org/download/sonik-praim/Sonic.Prime.S02E05.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S02E06
+https://archive.org/download/sonik-praim/Sonic.Prime.S02E06.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S02E07
+https://archive.org/download/sonik-praim/Sonic.Prime.S02E07.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S02E08
+https://archive.org/download/sonik-praim/Sonic.Prime.S02E08.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S03E02
+https://archive.org/download/sonik-praim/Sonic.Prime.S03E02.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S03E03
+https://archive.org/download/sonik-praim/Sonic.Prime.S03E03.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S03E04
+https://archive.org/download/sonik-praim/Sonic.Prime.S03E04.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S03E05
+https://archive.org/download/sonik-praim/Sonic.Prime.S03E05.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S03E06
+https://archive.org/download/sonik-praim/Sonic.Prime.S03E06.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S03E07
+https://archive.org/download/sonik-praim/Sonic.Prime.S03E07.576p.SDTV.AAC.BG-GeraldGSD.mp4
+#EXTINF:-1 group-title="Sonic Prime" tvg-logo="",
+
+
+
+
+
+
+
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/dZ6axE1DWfEH2t4qODtHBVtIVHf.jpg",Козият Рог The Goat Horn (1994)
+https://archive.org/download/the-goat-horn-1994/%D0%9A%D0%BE%D0%B7%D0%B8%D1%8F%D1%82%20%D1%80%D0%BE%D0%B3%20%20The%20Goat%20horn%20%281994%29.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/g6TqCZGcUF3EfMFe3LgxqrParal.jpg",Козият Рог The Goat Horn (1972)
+https://archive.org/download/the.-goat.-horn.-1972.-drama-bulgarian.-720p.x-264-classics/The.Goat.Horn.1972.%28Drama-Bulgarian%29.720p.x264-Classics.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/zNUDj3Xd1tQESXHtqub31As8BQf.jpg",Баща (1989)
+https://archive.org/download/fater-1989-tv-rip-1-29.10.2016/%D0%91%D0%B0%D1%89%D0%B0%201989%20Tv%20Rip%20%D0%91%D0%BD%D1%82%201%2029.10.2016.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/z56PcawEJgJEDOz74LJNkuZEOCw.jpg",Героите на Шипка - България (1954)
+https://archive.org/download/geroi.-shipki.-1954.-dvdrip-x-264.-ac-3.-st-67/Geroi.Shipki.1954.DVDRip%20x264.AC3.ST-67.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8fefVBs0Fqr6g5sdTyqcYQUv52Y.jpg",Привързаният Балон (The Tied Up Balloon 1967)
+https://archive.org/download/the-tied-up-balloon-bulgarian/The%20Tied%20Up%20Balloon%20%281967%29%201080p%20WEBRip.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/x6SiOve1fukEB4EUg57tDJrmjV1.jpg",Маргаритка (1965)
+https://archive.org/download/margarita-the-daisy/Margarita%20%28The%20Daisy%29.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/4Mly4y4ZUw1ovpSb568JgF2x8KA.jpg",ЛЮБИМЕЦ 13
+https://archive.org/download/lubimec-13/Lubimec%2013.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8pO42B9T3NpsUe5PbrZWPTFDXz2.jpg",Войната на Таралежите 1 Част
+https://archive.org/download/voinata-na-taralejite.-xvi-d.cd-1/Voinata%20na%20Taralejite.XviD.cd1.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/kseT7B6hBGGkrQtoxrCazcFD0zr.jpg",Всички и никой - България (1978)
+https://archive.org/download/1978_20210422/%D0%92%D1%81%D0%B8%D1%87%D0%BA%D0%B8%20%D0%B8%20%D0%BD%D0%B8%D0%BA%D0%BE%D0%B9%20%281978%29.ia.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/1SM5LkDJ3UMWMOMiDQeDRFIOcjf.jpg",Специалист по всичко (1962)
+https://archive.org/download/specialist-po-vsichko/Specialist%20Po%20Vsichko.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Телевизионен театър - Рози за доктор Шомов  (България 1984)
+https://archive.org/download/rozi-za-doktor-shomov-1984/Rozi%20za%20doktor%20Shomov%20%281984%29.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/jWTshk0oUPTqrXUOveTYDiAHnW1.jpg",Тайната вечеря на седмаците - България (1957)
+https://archive.org/download/taynata.vecherya.na.sedmacite.-1957.-dvbrip.x-264.-aac.-bgaudi-o-4-play/Taynata.vecherya.na.sedmacite.1957.DVBRip.x264.AAC.BGAUDiO-4PLAY.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/oiNwjuhBznfGKXFZfkLrYe2fHoe.jpg",Черните лебеди - България (1984)
+https://archive.org/download/chernite-lebedi/Chernite%20Lebedi.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Компарсита - България (1978)
+https://archive.org/download/komparsita-1978/Komparsita%201978.ia.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/iR0Coky9So6hdfdCY73BJRq1ynL.jpg",Трудна любов / Hard love ( 1974)
+https://archive.org/download/trudna-luybov-1974/Trudna%20luybov%20%281974%29.ia.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/jWhC4oUkT09tG2swM0rzjrQHmnM.jpg",Последно лято  - България (1974)
+https://archive.org/download/posledno-liato/Posledno%20Liato.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/aZfTJpZdacpanHorqxO67QkiJZe.jpg",Под игото / Under the yoke (1952)
+https://archive.org/download/pod-igoto-dvd-rip/Pod%20igoto%20-%20DVD%20rip.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/crNPbEiK7co9jI88vJYNo7HwCFD.jpg",Черешова градина - България (1979)
+https://archive.org/download/Chereshova.gradina.Bulgaria.1979/%D0%A7%D0%B5%D1%80%D0%B5%D1%88%D0%BE%D0%B2%D0%B0%20%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/d0wb11H3Jj14NeZcrdwtKVwJo8u.jpg",Земя / Earth - България / Bulgaria (1957)
+https://archive.org/download/zemya-1957-bulgaria/Zemya%20%281957%29%20TVRip.XviD-CoveR.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/ot8rUxnnLPqg3eFdoIayGOxGzvf.jpg",Златната река - България (1983)
+https://archive.org/download/zlatnata-reka-1983/Zlatnata%20reka%20%281983%29.ia.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/Av46CMYfhWsi4zQTVSERNzUAIMZ.jpg",Отвъд хоризонта   (1960)
+https://archive.org/download/otvad-horizonta-1960/Otvad%20horizonta%20%281960%29.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Арис - България (1983)
+https://archive.org/download/aris.-bg.-1984.-tvri-p/Aris.BG.1984.TVRiP.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/sM55orBJ0HV2aMSZNd5m9KLGR3W.jpg",Нощта срещу 13-ти (1961)
+https://archive.org/download/noshtta-sreshtu-13-i-1961/Noshtta%20sreshtu%2013-i%20%281961%29.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/xEMqKS7oq171xmEadmzPEaiYEy3.jpg",Sledite Ostavat ( 1956)
+https://archive.org/download/sledite-ostavat-1956/Sledite%20Ostavat%20%281956%29.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/9PjeA78nx33iWfWymYlTdCiAreJ.jpg",Това се случи на улицата (1956)
+https://archive.org/download/tova-se-sluchi-na-ulicata/Tova%20se%20sluchi%20na%20ulicata.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Господин Мортагон ( 1987) Част 1+ 2
+https://archive.org/download/1987-1-2-4x-3.x-264-aac/%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B8%D0%BD%20%D0%9C%D0%BE%D1%80%D1%82%D0%B0%D0%B3%D0%BE%D0%BD%20%281987%29%20%D1%87%D0%B0%D1%81%D1%821%2B2%20%3D%20%D0%91%D0%9D%D0%A24x3%D0%B0%D0%BF%D0%B8%D1%81.x264-AAC_%D0%91%D0%93%20%D0%B0%D1%83%D0%B4%D0%B8%D0%BE.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Светъл пример - България (1976)
+https://archive.org/download/svetal-primer-bg/Svetal%20primer-BG.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/l6DOmqcmHN6r8q4cBKm9LkAj7Km.jpg",Чалга / Chalga (2023)
+https://archive.org/download/chalga_2023/Chalga.2023.1080p.WEBRip.x265.AAC-SiSO.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Живи хора - България (1978)
+https://archive.org/download/jivi-hora-1978/Jivi%20hora%20%281978%29.ia.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Сбогом  любов / Goodbye Love - еп.1  България / Bulgaria (1974)
+https://archive.org/download/sbogom-lubov-1974-tvrip-e-01/Sbogom%2C%20lubov%20%281974%29%20%5BTVRip%5D%20E01.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Сбогом  любов / Goodbye Love - еп.2  България / Bulgaria (1974)
+https://archive.org/download/sbogom-lubov-1974-tvrip-e-02/Sbogom%2C%20lubov%20%281974%29%20%5BTVRip%5D%20E02.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Приятели за вечеря / Friends for dinner
+https://archive.org/download/priqteli-za-vecherya/Priqteli%20Za%20Vecherya.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/vscASJtUIhm91lG8YEVglRR84FG.jpg",Търновската царица (1981)
+https://archive.org/download/tarnovskata.tzaritza.-1981.-pdtv/Tarnovskata.tzaritza.1981.PDTV.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/fuI8dEPvNiXx8y6ldv4Ygc41pW2.jpg",Вечен календар - България (1966)
+https://archive.org/download/vechen.-kalendar.-1966.-dvbrip.-576i.x-264.-aac.-bgaudi-o-4-play/Vechen.Kalendar.1966.DVBRip.576i.x264.AAC.BGAUDiO-4PLAY.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/fO6s0Z3OzIiLZD9S2K8tCeVHqY7.jpg",Бъди щастлива  Ани ( 1961)
+https://archive.org/download/badi-shtastliva-ani-1961/Badi%20shtastliva%2C%20Ani%21%20%281961%29.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/bhiHIaMVbUatQ4LceY4uw3oK9j3.jpg",Гераците  (Geracite) - България  (Bulgaria 1957)
+https://archive.org/download/geracite-1957-bulgaria/Geracite%20%281957%29%20%5BBGAudio.TVRip%5D-Planet.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Телевизионен театър - Искрици от огнището  (България 1967)
+https://archive.org/download/iskrici-ot-ognishteto-1967-tvrip.-xvi-d-cove-r/Iskrici%20ot%20ognishteto%20%281967%29%20TVRip.XviD-CoveR.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/xAGj96FNr2iaQnyQkvC0NwrgfzB.jpg",Тютюн  (България  1961)
+https://archive.org/download/Tiutiun/Tiutiun.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/mHkhmKyGEstXnZk5aY5FdjqcN8z.jpg",Сиромашка радост  (България  1958)
+https://archive.org/download/siromashka-radost/Siromashka%20radost.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/xZnAlBKIArDuBiuAvzwJ0Un21xv.jpg",Слънцето и сянката  (1962)
+https://archive.org/download/slunceto-i-sqnkata/Slunceto%20i%20Sqnkata.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",Защитете дребните животни - България (1988)
+https://archive.org/download/Zashtitete.drebnite.zhivotni-Bulgaria.1988/Zashtitete%20drebnite%20zhivotni%20%281988%29.mp4
+#EXTINF:-1 group-title="BG Films Test" tvg-logo="",
+
+
+
+
+
+
+
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E01
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E01.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E02
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E02.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E03
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E03.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E04
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E04.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E05
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E05.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E06
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E06.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E07
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E07.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E08
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E08.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E09
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E09.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E10
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E10.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E11
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E11.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E12
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E12.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E13
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E13.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E14
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E14.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E15
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E15.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E16
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E16.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E17
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E17.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E18
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E18.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E19
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E19.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E20
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E20.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E21
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E21.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E22
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E22.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E23
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E23.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E24
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E24.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E25
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E25.2002.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S01E26
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S01E26.2002.DVBRip.XviD-bTVComedy.ia.mp4
+
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E01
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E01.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E02
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E02.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E03
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E03.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E04
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E04.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E05
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E05.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E06
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E06.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E07
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E07.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E08
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E08.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E09
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E09.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E10
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E10.2003.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E11
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E11.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E12
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E12.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E13
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E13.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E14
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E14.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E15
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E15.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E16
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E16.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E17
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E17.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E18
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E18.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E19
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E19.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E20
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E20.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E21
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E21.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E22.
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E22.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E23
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E23.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E24
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E24.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E25
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E25.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S02E26
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S02E26.2004.DVBRip.XviD-bTVComedy.ia.mp4
+
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E01
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E01.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E02
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E02.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E03
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E03.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E04
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E04.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E05
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E05.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E06
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E06.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E07
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E07.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E08
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E08.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E09
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E09.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E10
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E10.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E11
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E11.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E12
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E12.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E13
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E13.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E14
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E14.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E15
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E15.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E16
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E16.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E17
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E17.2005.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E18
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E18.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E19
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E19.2004.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E20
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E20.2005.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E21
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E21.2005.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E22
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E22.2005.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E23
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E23.2005.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E24
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E24.2005.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E25
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E25.2005.DVBRip.XviD-bTVComedy.ia.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S03E26
+https://archive.org/download/tya-i-toy_202310/Tya.i.Toy.S03E26.2005.DVBRip.XviD-bTVComedy.ia.mp4
+
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E01
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E01.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E02
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E02.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E03
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E03.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E05
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E05.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E06
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E06.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E08
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E08.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E09
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E09.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E10
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E10.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E11
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E11.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E12
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E12.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E13
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E13.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E14
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E14.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E15
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E15.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E16
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E16.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E18
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E18.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E19
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E19.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E20
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E20.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E21
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E21.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E22
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E22.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E23
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E23.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E24
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E24.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04E25
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04E25.mp4
+#EXTINF:-1 group-title="BG Films Тя и Той Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8srE3YED6R8lKtvwL8QZXNyY5eP.jpg",S04EXX
+https://archive.org/download/tya-i-toy_202310/%D0%A2%D1%8F%20%D0%B8%20%D0%A2%D0%BE%D0%B9%20S04EXX.ia.mp4
+
+
+
+
+
+
+
+
+
 
 #EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/iNi4fFpq5dM83SeUWb1QrLhH6mw.jpg",Total Recall (1990)
 https://archive.org/download/total.-recall.-1990.-bdrip.-xvi-d.-bgaudio-sdti-n/Total.Recall.1990.BDRip.XviD.BGaudio-SDTiN.mp4
@@ -7348,7 +7706,45 @@ https://archive.org/download/extractbgaudio/extractbgaudio.mp4
 https://archive.org/download/2026-compressed/%D0%A5%D0%BE%D0%BF%D1%8A%D1%80%D0%B8%202026%20%D0%91%D0%B3%20%D0%B0%D1%83%D0%B4%D0%B8%D0%BE-compressed.mp4
 #EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/rtqbg1CKR4dFdmHxmsiM3u9n71I.jpg",You  Me and Dupree (2006)
 https://archive.org/download/rflx-ymadupree/rflx-ymadupree.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/rP8fqGqx1klI4hlCkkQDlC0DpKN.jpg",Flash Gordon (1982)
+https://archive.org/download/Semeistvo.Meizga.BGAudio/Semeistvo.Meizga.1x02.TVRip.BGAudio-REDNECK.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/wkIiBvnzwQ85AYYGviLoTZ83Vqn.jpg",Flash Gordon (TCM)
+https://archive.org/download/2010-2014_202203/Flash%20Gordon%20VhsRip%20by%20TCM.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/oNrh4qp6qY3TAZA1riJybYLJzAm.jpg",Аз Проклетникът (2010)
+https://archive.org/download/2010-2014_202203/%D0%90%D0%B7%2C%20%D0%BF%D1%80%D0%BE%D0%BA%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D0%BA%D1%8A%D1%82%20%282010%29%202017.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/5aeeRRIdZ7WxBb1ap1uh3ZW2LXX.jpg",Миньоните (2015)
+https://archive.org/download/2010-2014_202203/%D0%9C%D0%B8%D0%BD%D1%8C%D0%BE%D0%BD%D0%B8%D1%82%D0%B5%20%282015%29.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/alDnwQ75JZu3V3aoa4F5w7LoyL7.jpg",Yogi Bear - Hoodwinked Bear
+https://archive.org/download/Yogi-Bear-Hoodwinked-Bear-Bulgarian-Dub-80s/The%20Yogi%20Bear%20Show%20%281958%29%20S01E29%20Hoodwinked%20Bear%20%281080p%20HMAX%20Webrip%20x265%2010bit%20AC3%202.0%20-%20Goki%29%5BTAoE%5D.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/w3DYewGFmciJ63SSMBfJgktE77A.jpg",Спирит ( 2002)
+https://archive.org/download/2002-tv-rip-kino-nova-28.09.2014/%D0%A1%D0%BF%D0%B8%D1%80%D0%B8%D1%82%20%282002%29%20%28%D0%B1%D0%B3%20%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%29%20TV%20Rip%20KinoNova%2028.09.2014.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/4GcRLFjPSxqmpBztswIlsRGMSpi.jpg",Maximum Overdrive
+https://archive.org/download/maximum-overdrive.-vhs.-rip.-bgaudio.-thm/Maximum%20Overdrive.VHS.RIP.BGAUDIO.THM.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/ut0oj4YrmWaG4rbvMpD52GJO2lN.jpg",Ледена Епоха ( 2002)
+https://archive.org/download/2002-vhs-rip-2003/%D0%9B%D0%B5%D0%B4%D0%B5%D0%BD%D0%B0%20%D0%B5%D0%BF%D0%BE%D1%85%D0%B0%20%282002%29%20%28%D0%B1%D0%B3%20%D0%B0%D1%83%D0%B4%D0%B8%D0%BE%29%20VHS%20Rip%20%D0%9C%D0%B5%D0%B9%D1%81%D1%82%D0%B0%D1%80%20%D1%84%D0%B8%D0%BB%D0%BC%202003.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/w2oR94v3YRm3ichGshTGcrsT3Nx.jpg",Дивите Котки (Wildcats 1986)
+https://archive.org/download/wildcats-1986-vhsrip-bg-audio/Wildcats%20%281986%29%20VHSRip%20BG%20Audio.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/6hEdKZ1fPA9C8AaImMUMArLaTb9.jpg",Бинки Бил - Палавата Коала
+https://archive.org/download/vts-01-1_20220131_2301/VTS_01_1.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/6cP0hIurnC3TQTd9i9cnZ44kRdL.jpg",Завръщането на северния вятър
+https://archive.org/download/zavrashtaneto-na-severnia-viatar/ZAVRASHTANETO_Title2_2.ia.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/tACBfEWRH5RcAXdXAr6ffxLXcOj.jpg",Casablanca - (1942 In Color)
+https://archive.org/download/casablanca.-1942.-in.-color.-dvdrip.x-264.-bg.-audio.-b-666-m-1/Casablanca.%201942.In.Color.DVDRip.x264.BG.Audio.B666-M1.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/n6BFaobIdGWQhYI1uiq9gmY4FBq.jpg",Beethoven (2007)
+https://archive.org/download/beethoven.-tvrip.-xvi-d-zamunda-tv/Beethoven.TVRip.XviD-ZamundaTV.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/4MkeXCPwuFqNeuU4nT0FPAal2VY.jpg",Смърфовете Забравеното Селце 2017 (Smurfs The Lost Village)
+https://archive.org/download/smurfs-the-lost-village-2017_202610/Smurfs%20The%20Lost%20Village%20%D0%A1%D0%BC%D1%8A%D1%80%D1%84%D0%BE%D0%B2%D0%B5%D1%82%D0%B5%20%D0%97%D0%B0%D0%B1%D1%80%D0%B0%D0%B2%D0%B5%D0%BD%D0%BE%D1%82%D0%BE%20%D1%81%D0%B5%D0%BB%D1%86%D0%B5%202017%20%D1%84%D0%B8%D0%BB%D0%BC%20%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%20%D0%B1%D0%B5%D0%B7%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/2Vcr7nT12pKumxhhszUVqHLgSzX.jpg",Never  Say  Never  Again  (1983)
+https://archive.org/download/never.-say.-never.-again.-1983/Never.Say.Never.Again.1983.ia.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/zfrH8FWjSfAuhZl4y22nxjpg7s1.jpg",Тримата от Простоквашино
+https://archive.org/download/trimata_ot_prostokvashino_1_2_3/trimata_ot_prostokvashino_1_2_3.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/7WeEfndwBLcKgYcZ1yxbXAjnByk.jpg",Снежанка И Седемте Джудета (1937)
+https://archive.org/download/1937_20220505/%D0%A1%D0%BD%D0%B5%D0%B6%D0%B0%D0%BD%D0%BA%D0%B0%20%D0%B8%20%D1%81%D0%B5%D0%B4%D0%B5%D0%BC%D1%82%D0%B5%20%D0%B4%D0%B6%D1%83%D0%B4%D0%B5%D1%82%D0%B0%20%281937%29.mp4
+#EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/pcl1WBaa2VaoI1z2Ej2y0gcqU04.jpg",Патешки истории - Малките каубои (VHS Rip)
+https://archive.org/download/vhsrip-bg-audio/%D0%9F%D0%B0%D1%82%D0%B5%D1%88%D0%BA%D0%B8%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20-%20%D0%9C%D0%B0%D0%BB%D0%BA%D0%B8%D1%82%D0%B5%20%D0%BA%D0%B0%D1%83%D0%B1%D0%BE%D0%B8%20-%20VHSRip-BG%20Audio%20%28%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%BC%D0%B8%D1%80%20%D0%94%D1%8F%D0%BA%D0%BE%D0%B2%29.mp4
 #EXTINF:-1 group-title="BG Audio Test" tvg-logo="",
+
+
 
 
 
@@ -7851,6 +8247,46 @@ https://archive.org/download/tom-and-jerry-hann-barbera/112%20The%20Vanishing%20
 https://archive.org/download/tom-and-jerry-hann-barbera/113%20Robin%20Hoodwinked%20%5B1958%5D.mp4
 #EXTINF:-1 group-title="Tom and Jerry HB Classic Test" tvg-logo="https://image.tmdb.org/t/p/w1280/41EWXLXTZO4MLb2BL28mWZuydyq.jpg",114-Tot Watchers (1958)
 https://archive.org/download/tom-and-jerry-hann-barbera/114%20Tot%20Watchers%20%5B1958%5D.mp4
+
+
+
+
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",01
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe1.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",02
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe2.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",03
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe3.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",04
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe4.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",05
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe5.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",06
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe6.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",07
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe7.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",08
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe8.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",09
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe9.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",10
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe10.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",11
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe11.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",12
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe12.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",13
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe13.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",14
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe14.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",15a
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe15a.mp4
+#EXTINF:-1 group-title="Tom and Jerry Comedy Show RU 1980 Test" tvg-logo="https://image.tmdb.org/t/p/w1280/gFHmSEznBF0jQuh3jvDFMc2XBZ7.jpg",15b
+https://archive.org/download/rutracker-2156087-2/Tom%20and%20Jerry%20comedy%20show%2Fe15b%2Cc.mp4
+
+
+
+
 
 
 
@@ -9583,377 +10019,391 @@ https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1959E23.%20People%20Are%20Bunny%20%28Bugs%2C%20Daffy%29%28855%29%5BHD%5D.ia.mp4
 
 
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Fastest With The Mostest
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Fastest With The Mostest
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E01.%20Fastest%20With%20The%20Mostest%20%28Wile%20E%2C%20Road%20Runner%29%28856%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-West of the Pesos 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-West of the Pesos 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E02.%20West%20of%20the%20Pesos%20%28Speedy%2C%20Sylvester%29%28857%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Horse Hare 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Horse Hare 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E03.%20Horse%20Hare%20%28Bugs%2C%20Sam%29%28858%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Wild Wild World 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Wild Wild World 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E04.%20Wild%20Wild%20World%20%28859%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Goldimouse And The Three Cats
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Goldimouse And The Three Cats
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E05.%20Goldimouse%20And%20The%20Three%20Cats%20%28Sylvester%2C%20Sylvester%20Jr.%29%28860%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Person To Bunny 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Person To Bunny 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E06.%20Person%20To%20Bunny%20%28Bugs%2C%20Daffy%2C%20Elmer%29%28861%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Who Scent You 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Who Scent You 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E07.%20Who%20Scent%20You%20%28Pep%C3%A9%29%28862%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Hyde And Go Tweet
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Hyde And Go Tweet
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E08.%20Hyde%20And%20Go%20Tweet%20%28Sylvester%2C%20Tweety%29%28863%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Rabbits Feat Bugs 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Rabbits Feat Bugs 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E09.%20Rabbits%20Feat%20%28Bugs%2C%20Wile%20E%29%28864%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Crockett-Doodle-Do
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Crockett-Doodle-Do
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E10.%20Crockett-Doodle-Do%20%28Foghorn%29%28865%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Mouse And Garden 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Mouse And Garden 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E11.%20Mouse%20And%20Garden%20%28Sylvester%2C%20Sam%20Cat%29%28866%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Ready Woolen & Able
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Ready Woolen & Able
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E12.%20Ready%2C%20Woolen%20%26%20Able%20%28Ralph%2C%20Sam%29%28867%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Mice Follies 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Mice Follies 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E13.%20Mice%20Follies%20%28Honey-Mousers%29%28868%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-From Hare To Heir 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-From Hare To Heir 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E14.%20From%20Hare%20To%20Heir%20%28Bugs%2C%20Sam%29%28869%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-The Dixie Freyer 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-The Dixie Freyer 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E15.%20The%20Dixie%20Fryer%20%28Foghorn%29%28870%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Hopalong Casuality
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Hopalong Casuality
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E16.%20Hopalong%20Casualty%20%28Wile%20E%2C%20Road%20Runner%29%28871%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Trip For Tat
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Trip For Tat
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E17.%20Trip%20For%20Tat%20%28Sylvester%2C%20Tweety%2C%20Granny%29%28872%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Dog Gone People
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Dog Gone People
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E18.%20Dog%20Gone%20People%20%28Elmer%29%28873%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-High Note 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-High Note 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E19.%20High%20Note%20%28874%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Lighter Than Hare
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1960-Lighter Than Hare
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1960E20.%20Lighter%20Than%20Hare%20%28Bugs%2C%20Sam%29%28875%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Cannery Woe 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Cannery Woe 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E01.%20Cannery%20Woe%20%28Speedy%2C%20Sylvester%29%28876%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Zip N Short
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Zip N Short
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E02.%20Zip%20N%20Short%20%28Wile%20E%2C%20Road%20Runner%29%28877%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Hoppy Daze
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Hoppy Daze
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E03.%20Hoppy%20Daze%20%28Hippety%2C%20Sylvester%29%28878%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Mouse On 57th Street
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Mouse On 57th Street
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E04.%20The%20Mouse%20On%2057th%20Street%20%28879%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Strangled Eggs 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Strangled Eggs 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E05.%20Strangled%20Eggs%20%28Foghorn%2C%20Henery%2C%20Prissy%29%28880%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Birds of a Father
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Birds of a Father
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E06.%20Birds%20of%20a%20Father%20%28Sylvester%2C%20Sylvester%20Jr.%29%28881%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Fightin Ones 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Fightin Ones 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E07.%20D%20Fightin%20Ones%20%28Sylvester%29%28882%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Abominable Snow Rabbit
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Abominable Snow Rabbit
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E08.%20The%20Abominable%20Snow%20Rabbit%20%28Bugs%2C%20Daffy%29%28883%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Lickety-Splat
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Lickety-Splat
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E09.%20Lickety-Splat%20%28Wile%20E%2C%20Road%20Runner%29%28884%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-A Scent of the Matterhorn
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-A Scent of the Matterhorn
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E10.%20A%20Scent%20of%20the%20Matterhorn%20%28Pep%C3%A9%2C%20Penelope%29%28885%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Rebel Without Claws
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Rebel Without Claws
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E11.%20The%20Rebel%20Without%20Claws%20%28Sylvester%2C%20Tweety%29%28886%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Compressed Hare 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Compressed Hare 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E12.%20Compressed%20Hare%20%28Bugs%2C%20Wile%20E%29%28887%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Pied Piper of Guadalupe
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Pied Piper of Guadalupe
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E13.%20The%20Pied%20Piper%20of%20Guadalupe%20%28Speedy%2C%20Sylvester%29%28888%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Prince Varmint 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Prince Varmint 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E14.%20Prince%20Varmint%20%28Bugs%2C%20Sam%29%28889%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Daffys Inn Trouble
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Daffys Inn Trouble
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E15.%20Daffys%20Inn%20Trouble%20%28Daffy%2C%20Porky%29%28890%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-What's My Lion
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-What's My Lion
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E16.%20What%27s%20My%20Lion%20%28Elmer%2C%20Pete%29%28891%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Beep Prepared 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Beep Prepared 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E17.%20Beep%20Prepared%20%28Wile%20E%2C%20Road%20Runner%29%28892%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Last Hungry Cat
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-The Last Hungry Cat
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E18.%20The%20Last%20Hungry%20Cat%20%28Sylvester%2C%20Tweety%29%28893%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Nelly's Folly
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1961-Nelly's Folly
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1961E19.%20Nelly%27s%20Folly%20%28894%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Wet Hare 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Wet Hare 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E01.%20Wet%20Hare%20%28Bugs%29%28895%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-A Sheep in the Deep
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-A Sheep in the Deep
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E02.%20A%20Sheep%20in%20the%20Deep%20%28Ralph%2C%20Sam%29%28896%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Fish And Slips
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Fish And Slips
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E03.%20Fish%20And%20Slips%20%28Sylvester%2C%20Sylvester%20Jr%29%28897%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Quackodile Tears
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Quackodile Tears
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E04.%20Quackodile%20Tears%20%28Daffy%29%28898%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Crows' Feat
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Crows' Feat
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E05.%20Crows%27%20Feat%20%28Jose%2C%20Manuel%29%28899%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Mexican Boarders 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Mexican Boarders 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E06.%20Mexican%20Boarders%20%28Speedy%2C%20Sylvester%29%28900%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Bill Of Hare
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Bill Of Hare
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E07.%20Bill%20Of%20Hare%20%28Bugs%2C%20Taz%29%28901%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Zoom at the Top
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Zoom at the Top
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E08.%20Zoom%20at%20the%20Top%20%28Wile%20E%2C%20Road%20Runner%29%28902%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-The Slick Chick
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-The Slick Chick
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E09.%20The%20Slick%20Chick%20%28Foghorn%29%28903%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Louvre Come Back To Me
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Louvre Come Back To Me
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E10.%20Louvre%20Come%20Back%20to%20Me%20%28Pep%C3%A9%2C%20Penelope%2C%20Claude%29%28904%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Honeys Money 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Honeys Money 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E11.%20Honeys%20Money%20%28Sam%29%28905%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-The Jet Cage 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-The Jet Cage 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E12.%20The%20Jet%20Cage%20%28Sylvester%2C%20Tweety%2C%20Granny%29%28906%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Mother Was a Rooster
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Mother Was a Rooster
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E13.%20Mother%20Was%20a%20Rooster%20%28Foghorn%29%28907%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Good Noose 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Good Noose 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E14.%20Good%20Noose%20%28Daffy%29%28908%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Shishkabugs 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Shishkabugs 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E15.%20Shishkabugs%20%28Bugs%2C%20Sam%29%28909%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Martian Through Georgia
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1962-Martian Through Georgia
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1962E16.%20Martian%20Through%20Georgia%20%28910%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-I Was a Teenage Thumb
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-I Was a Teenage Thumb
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E01.%20I%20Was%20a%20Teenage%20Thumb%20%28Bust%20Now%20I%20Ain%27t%29%20%28911%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Devils Feud Cake 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Devils Feud Cake 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E02.%20Devils%20Feud%20Cake%20%28Bugs%2C%20Sam%29%28912%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Fast Buck Duck
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)"" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Fast Buck Duck
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E03.%20Fast%20Buck%20Duck%20%28Daffy%29%28913%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-The Million Hare
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-The Million Hare
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E04.%20The%20Million%20Hare%20%28Bugs%2C%20Daffy%29%28914%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Mexican Cat Dance 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Mexican Cat Dance 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E05.%20Mexican%20Cat%20Dance%20%28Speedy%2C%20Sylvester%29%28915%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Now Hear This
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Now Hear This
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E06.%20Now%20Hear%20This%20%28916%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Woolen Under Where
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Woolen Under Where
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E07.%20Woolen%20Under%20Where%20%28Ralph%2C%20Sam%29%28917%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Hare-Breadth Hurry
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Hare-Breadth Hurry
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E08.%20Hare-Breadth%20Hurry%20%28Bugs%2C%20Wile%20E%29%28918%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Banty Raids
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Banty Raids
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E09.%20Banty%20Raids%20%28Foghorn%29%28919%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Chili Weather
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Chili Weather
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E10.%20Chili%20Weather%20%28Speedy%2C%20Sylvester%29%28920%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-The Unmentionables
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-The Unmentionables
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E11.%20The%20Unmentionables%20%28Bugs%2C%20Rocky%2C%20Mugsy%29%28921%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Aqua Duck
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Aqua Duck
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E12.%20Aqua%20Duck%20%28Daffy%29%28922%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Mad As A Mars Hare 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Mad As A Mars Hare 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E13.%20Mad%20As%20A%20Mars%20Hare%20%28Bugs%2C%20Marvin%29%28923%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Claws in the Lease 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Claws in the Lease 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E14.%20Claws%20in%20the%20Lease%20%28Sylvester%2C%20Sylvester%20Jr%29%28924%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Transylvania
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-Transylvania
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E15.%20Transylvania%206-5000%20%28Bugs%29%28925%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-To Beep or Not to Beep
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1963-To Beep or Not to Beep
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1963E16.%20To%20Beep%20or%20Not%20to%20Beep%20%28Wile%20E%2C%20Road%20Runner%29%28926%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Dumb Patrol
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Dumb Patrol
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E01.%20Dumb%20Patrol%20%28Bugs%2C%20Sam%29%28927%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-A Message to Gracias
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-A Message to Gracias
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E02.%20A%20Message%20to%20Gracias%20%28Speedy%2C%20Sylvester%29%28928%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Bartholomew Versus The Wheel
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Bartholomew Versus The Wheel
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E03.%20Bartholomew%20Versus%20The%20Wheel%20%28929%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Freudy Cat 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Freudy Cat 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E04.%20Freudy%20Cat%20%28Hippety%2C%20Sylvester%2C%20Sylvester%20Jr.%29%28930%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Dr Devil And Mr Hare
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Dr Devil And Mr Hare
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E05.%20Dr.%20Devil%20And%20Mr.%20Hare%20%28Bugs%2C%20Taz%29%28931%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Nuts And Volts
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Nuts And Volts
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E06.%20Nuts%20and%20Volts%20%28Speedy%2C%20Sylvester%29%28932%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-The Iceman Ducketh
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-The Iceman Ducketh
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E07.%20The%20Iceman%20Ducketh%20%28Bugs%2C%20Daffy%29%28933%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-War and Pieces
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-War and Pieces
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E08.%20War%20and%20Pieces%20%28Wile%20E%2C%20Road%20Runner%29%28934%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Hawaiian Aye Aye 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Hawaiian Aye Aye 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E09.%20Hawaiian%20Aye%20Aye%20%28Sylvester%2C%20Tweety%2C%20Granny%29%28935%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-False Hare
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-False Hare
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E10.%20False%20Hare%20%28Bugs%29%28936%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Senorella And The Glass Huarache 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Senorella And The Glass Huarache 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E11.%20Senorella%20And%20The%20Glass%20Huarache%20%28937%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Pancho's Hideaway
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Pancho's Hideaway
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E12.%20Pancho%27s%20Hideaway%20%28Speedy%2C%20Sylvester%29%28938%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Road To Andalay
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1964-Road To Andalay
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1964E13.%20Road%20To%20Andalay%20%28Speedy%2C%20Sylvester%29%28939%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Zip Zip Hooray
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Zip Zip Hooray
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E01.%20Zip%20Zip%20Hooray%20%28Wile%20E%2C%20Road%20Runner%2C%20Ralph%29%28NA%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Its Nice To Have A Mouse Around The House
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Its Nice To Have A Mouse Around The House
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E02.%20Its%20Nice%20To%20Have%20A%20Mouse%20Around%20The%20House%20%28Daffy%2C%20Granny%2C%20Speedy%2C%20Sylvester%29%28940%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Cats And Bruises
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Cats And Bruises
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E03.%20Cats%20And%20Bruises%20%28Speedy%2C%20Sylvester%29%28941%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Road Runner A Go Go
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Road Runner A Go Go
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E04.%20Road%20Runner%20A%20Go%20Go%20%28Wile%20E%2C%20Road%20Runner%29%28NA%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-The Wild Chase
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-The Wild Chase
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E05.%20The%20Wild%20Chase%20%28Wile%20E%2C%20Road%20Runner%2C%20Speedy%2C%20Sylvester%29%28942%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Moby Duck
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Moby Duck
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E06.%20Moby%20Duck%20%28Daffy%2C%20Speedy%29%28943%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Assault And Peppered
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Assault And Peppered
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E07.%20Assault%20And%20Peppered%20%28Daffy%2C%20Speedy%29%28944%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Well Worn Daffy
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Well Worn Daffy
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E08.%20Well%20Worn%20Daffy%20%28Daffy%2C%20Speedy%29%28945%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Suppressed Duck
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Suppressed Duck
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E09.%20Suppressed%20Duck%20%28Daffy%29%28946%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Corn On The Cop
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Corn On The Cop
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E10.%20Corn%20On%20The%20Cop%20%28Daffy%2C%20Granny%2C%20Porky%29%28947%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Rushing Roulette 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Rushing Roulette 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E11.%20Rushing%20Roulette%20%28Wile%20E%2C%20Road%20Runner%29%28948%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Run Run Sweet Road Runner
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Run Run Sweet Road Runner
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E12.%20Run%2C%20Run%20Sweet%20Road%20Runner%20%28Wile%20E%2C%20Road%20Runner%29%28949%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Tease For Two
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Tease For Two
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E13.%20Tease%20For%20Two%20%28Daffy%2C%20Gophers%29%28950%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Tired And Feathered
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Tired And Feathered
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E14.%20Tired%20And%20Feathered%20%28Wile%20E%2C%20Road%20Runner%29%28951%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Boulder Wham 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Boulder Wham 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E15.%20Boulder%20Wham%20%28Wile%20E%2C%20Road%20Runner%29%28952%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Chili Con Corny
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Chili Con Corny
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E16.%20Chili%20Con%20Corny%20%28Daffy%2C%20Speedy%29%28953%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Just Lane Beep
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Just Lane Beep
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E17.%20Just%20Plane%20Beep%20%28Wile%20E%2C%20Road%20Runner%29%28954%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Hairied And Hurried
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Hairied And Hurried
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E18.%20Hairied%20And%20Hurried%20%28Wile%20E%2C%20Road%20Runner%29%28955%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Go Go Amigo
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Go Go Amigo
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E19.%20Go%20Go%20Amigo%20%28Daffy%2C%20Speedy%29%28956%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Highway Runnery
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Highway Runnery
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E20.%20Highway%20Runnery%20%28Wile%20E%2C%20Road%20Runner%29%28957%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Chaser On The Rocks
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1965-Chaser On The Rocks
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1965E21.%20Chaser%20On%20The%20Rocks%20%28Wile%20E%2C%20Road%20Runner%29%28958%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-The Astroduck 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-The Astroduck 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E01.%20The%20Astroduck%20%28Daffy%2C%20Speedy%29%28959%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Shot And Bothered 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Shot And Bothered 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E02.%20Shot%20And%20Bothered%20%28Wile%20E%2C%20Road%20Runner%29%28960%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Out And Out Rout
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Out And Out Rout
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E03.%20Out%20And%20Out%20Rout.%20%28Wile%20E%2C%20Road%20Runner%29%28961%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Muchos  Locos
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Muchos  Locos
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E04.%20Muchos%20Locos%20%28Daffy%2C%20Speedy%29%28962%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-The Solid Tin Coyote
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-The Solid Tin Coyote
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E05.%20The%20Solid%20Tin%20Coyote%20%28Wile%20E%2C%20Road%20Runner%29%28963%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Mexican Mousepiece
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Mexican Mousepiece
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E06.%20Mexican%20Mousepiece%20%28Daffy%2C%20Speedy%29%28964%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Clippety Clobbered
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Clippety Clobbered
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E07.%20Clippety%20Clobbered%20%28Wile%20E%2C%20Road%20Runner%29%28965%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Daffy Rents 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Daffy Rents 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E08.%20Daffy%20Rents%20%28Daffy%2C%20Speedy%29%28966%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-A-Haunting We Will Go
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-A-Haunting We Will Go
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E09.%20A-Haunting%20We%20Will%20Go%20%28Daffy%2C%20Speedy%2C%20Witch%29%28967%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Snow Excuse
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Snow Excuse
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E10.%20Snow%20Excuse%20%28Daffy%2C%20Speedy%29%28968%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-A Squeak in the Deep
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-A Squeak in the Deep
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E11.%20A%20Squeak%20in%20the%20Deep%20%28Daffy%2C%20Speedy%29%28969%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Feather Fingers
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Feather Fingers
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E12.%20Feather%20Fingers%20%28Daffy%2C%20Speedy%29%28970%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Swing Ding Amigos
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Swing Ding Amigos
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E13.%20Swing%20Ding%20Amigos%20%28Daffy%2C%20Speedy%29%28971%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Sugar and Spies 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-Sugar and Spies 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E14.%20Sugar%20and%20Spies%20%28Wile%20E%2C%20Road%20Runner%29%28972%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-A Taste of Catnip
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1966-A Taste of Catnip
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1966E15.%20A%20Taste%20of%20Catnip%20%28Daffy%2C%20Speedy%2C%20Sylvester%29%28973%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Daffy's Diner 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Daffy's Diner 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E01.%20Daffy%27s%20Diner%20%28Daffy%2C%20Speedy%29%28974%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Quacker Trackers
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Quacker Trackers
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E02.%20Quacker%20Trackers%20%28Daffy%2C%20Speedy%29%28975%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-The Music Mice-Tro
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-The Music Mice-Tro
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E03.%20The%20Music%20Mice-Tro%20%28Daffy%2C%20Speedy%29%28976%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-The Spy Swatter 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-The Spy Swatter 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E04.%20The%20Spy%20Swatter%20%28Daffy%2C%20Speedy%2C%20Sam%20Cat%29%28977%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Speedy Ghost to Town
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Speedy Ghost to Town
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E05.%20Speedy%20Ghost%20to%20Town%20%28Daffy%2C%20Speedy%29%28978%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Rodent to Stardom
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Rodent to Stardom
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E06.%20Rodent%20to%20Stardom%20%28Daffy%2C%20Speedy%29%28979%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Go Away Stowaway
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Go Away Stowaway
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E07.%20Go%20Away%20Stowaway%20%28Daffy%2C%20Speedy%29%28980%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Cool Cat Cool Cat
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Cool Cat Cool Cat
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E08.%20Cool%20Cat%20%28Cool%20Cat%2C%20Colonel%29%28981%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Merlin The Magic Mouse
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Merlin The Magic Mouse
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E09.%20Merlin%20the%20Magic%20Mouse%20%28Merlin%2C%20Second%2C%20Sam%29%28982%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Fiesta Fiasco
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1967-Fiesta Fiasco
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1967E10.%20Fiesta%20Fiasco%20%28Daffy%2C%20Speedy%29%28983%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Hocus Pocus Pow Wow
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Hocus Pocus Pow Wow
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E01.%20Hocus%20Pocus%20Pow%20Wow%20%28Merlin%2C%20Second%29%28984%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Norman Normal
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Norman Normal
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E02.%20Norman%20Normal%20%28985%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Big Game Haunt 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Big Game Haunt 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E03.%20Big%20Game%20Haunt%20%28Cool%20Cat%2C%20Colonel%29%28986%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Skyscraper Caper 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Skyscraper Caper 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E04.%20Skyscraper%20Caper%20%28Daffy%2C%20Speedy%29%28987%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Hippydrome Tiger 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Hippydrome Tiger 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E05.%20Hippydrome%20Tiger%20%28Cool%20Cat%2C%20Colonel%29%28988%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Feud With a Dude
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Feud With a Dude
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E06.%20Feud%20with%20a%20Dude%20%28989%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-See Ya Later Gladiator
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-See Ya Later Gladiator
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E07.%20See%20Ya%20Later%20Gladiator%20%28Daffy%2C%20Speedy%29%28990%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Ring Wing Ding
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Ring Wing Ding
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E08.%203%20Ring%20Wing%20Ding%20%28Cool%20Cat%2C%20Colonel%29%28991%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Flying Circus
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Flying Circus
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E09.%20Flying%20Circus%20%28992%29.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Chimp and Zee
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Chimp and Zee
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E10.%20Chimp%20and%20Zee%20%28993%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Bunny and Claude (We Rob Carrot Patches)
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1968-Bunny and Claude (We Rob Carrot Patches)
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1968E11.%20Bunny%20and%20Claude%20%28We%20Rob%20Carrot%20Patches%29%20%28Bunny%2C%20Claude%29%28994%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-The Great Carrot-Train Robbery
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-The Great Carrot-Train Robbery
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1969E01.%20The%20Great%20Carrot-Train%20Robbery%20%28Bunny%2C%20Claude%29%28995%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Fistic Mysric 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Fistic Mysric 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1969E02.%20Fistic%20Mystic%20%28Merlin%2C%20Second%29%28996%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Rabbit Stew and Rabbits Too 
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Rabbit Stew and Rabbits Too 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1969E03.%20Rabbit%20Stew%20and%20Rabbits%20Too%20%28Rapid%2CQuick%29%28997%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Shamrock and Roll
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Shamrock and Roll
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1969E04.%20Shamrock%20and%20Roll%20%28998%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Bugged by a Bee
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Bugged by a Bee
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1969E05.%20Bugged%20by%20a%20Bee%20%28Cool%20Cat%29%28999%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (1960-1970) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Injun Trouble
+#EXTINF:-1 group-title="Looney Tunes (1960-1970)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1969-Injun Trouble
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1969E06.%20Injun%20Trouble%20%28Cool%20Cat%29%281000%29.ia.mp4
 
 
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1979-Christmas Carol
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1979-Christmas Carol
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201979PC01.%20Bugs%20Bunny%27s%20Christmas%20Carol.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1979-Freeze Frame
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1979-Freeze Frame
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201979PC02.%20Freeze%20Frame.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1979-Fright Before Christmas
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1979-Fright Before Christmas
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201979PC03.%20Fright%20Before%20Christmas.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-The Chocolate Chase
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-The Chocolate Chase
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201980PC01.%20The%20Chocolate%20Chase.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-Daffy Flies North
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-Daffy Flies North
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201980PC02.%20Daffy%20Flies%20North.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-The Yolks on You
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-The Yolks on You
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201980PC03.%20The%20Yolks%20on%20You.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-Portrait of the Artist as a Young Bunny
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-Portrait of the Artist as a Young Bunny
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201980PC04.%20Portrait%20of%20the%20Artist%20as%20a%20Young%20Bunny.ia.mp4
 #EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-Spaced Out Bunny
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201980PC05.%20Spaced%20Out%20Bunny.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-Soup or Sonic
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-Soup or Sonic
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201980PC06.%20Soup%20or%20Sonic.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-Duck Dodgers And The Return of The 24_5 Century
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1980-Duck Dodgers And The Return of The 24_5 Century
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201980PC07.%20Duck%20Dodgers%20And%20The%20Return%20Of%20The%2024.5th%20Century%20%28Daffy%2C%20Marvin%2C%20Porky%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1988-The Night of the Living Duck
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1988-The Night of the Living Duck
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201988PC01.%20The%20Night%20of%20the%20Living%20Duck%20%28Daffy%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1988-The Duxorcist
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1988-The Duxorcist
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201988PC02.%20The%20Duxorcist%20%28Daffy%29%5BHQ%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1991-Box Office Bunny 
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1991-Box Office Bunny 
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201991PC.%20Box%20Office%20Bunny%20%28Bugs%2C%20Daffy%2C%20Elmer%29%5BHD%5D.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1992-Invasion of the Bunny Snatchers
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1992-Invasion of the Bunny Snatchers
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201992PC.%20Invasion%20of%20the%20Bunny%20Snatchers.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1994-Chariots of Fur
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1994-Chariots of Fur
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201994PC.%20Chariots%20of%20Fur.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1995-Carrotblanca
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1995-Carrotblanca
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201995PC01.%20Carrotblanca.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1995-Another Froggy Evening
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1995-Another Froggy Evening
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201995PC02.%20Another%20Froggy%20Evening.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1996-Marvin the Martian in the Third Dimension
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1996-Marvin the Martian in the Third Dimension
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201996PC01.%20Marvin%20the%20Martian%20in%20the%20Third%20Dimension.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1996-Superior Duck
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1996-Superior Duck
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201996PC02.%20Superior%20Duck.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1997-Pullet Surprise
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1997-Pullet Surprise
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201997PC01.%20Pullet%20Surprise.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1997-Blooper Bunny
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1997-Blooper Bunny
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201997PC02.%20%28Blooper%29%20Bunny.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1997-From Hare to Eternity
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1997-From Hare to Eternity
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201997PC03.%20From%20Hare%20to%20Eternity.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1997-Father of the Bird
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",1997-Father of the Bird
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%201997PC04.%20Father%20of%20the%20Bird.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2000-Little Go Beep
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2000-Little Go Beep
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202000PC.%20Little%20Go%20Beep.ia.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2003-Whizzard of Ow
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2003-Whizzard of Ow
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202003PC.%20Whizzard%20of%20Ow.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-Museum Scream
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-Museum Scream
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202004PC01.%20Museum%20Scream.mp4
 #EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-Hare and Loathing in Las Vegas
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202004PC02.%20Hare%20and%20Loathing%20in%20Las%20Vegas.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-Attack of the Drones
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-Attack of the Drones
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202004PC03.%20Attack%20of%20the%20Drones.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-Cock-a-Doodle Duel
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-Cock-a-Doodle Duel
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202004PC04.%20Cock-a-Doodle%20Duel.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-My Generation G...G...Gap
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-My Generation G...G...Gap
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202004PC05.%20My%20Generation%20G...G...%20Gap.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-Daffy Duck for President
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2004-Daffy Duck for President
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202004PC06.%20Daffy%20Duck%20for%20President.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2010-Coyote Falls
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2010-Coyote Falls
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202010PC01.%20Coyote%20Falls.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2010-Fur of Flying
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2010-Fur of Flying
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202010PC02.%20Fur%20of%20Flying.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2010-Rabid Rider
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2010-Rabid Rider
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202010PC03.%20Rabid%20Rider.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2011-Tawt I Taw a Puddy Tat
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2011-Tawt I Taw a Puddy Tat
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202011PC.%20I%20Tawt%20I%20Taw%20a%20Puddy%20Tat.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2012-Daffy's Rhapsody
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2012-Daffy's Rhapsody
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202012PC.%20Daffy%27s%20Rhapsody.mp4
-#EXTINF:-1 group-title="Looney Tunes (Post Classics) tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2014-Flash in the Pain
+#EXTINF:-1 group-title="Looney Tunes (Post Classics)" tvg-logo="https://image.tmdb.org/t/p/w1280/zp81PwSlnShuBe9q6TJZEs6ZW2Y.jpg",2014-Flash in the Pain
 https://archive.org/download/1930-e-01.-sinkin-in-the-bathtub-bosko-honey-1-hq/1970-Present%20%28Post-Classics%29%202014PC.%20Flash%20in%20the%20Pain.mp4
 
+
+
+
+
+#EXTINF:-1 group-title="Комедиини Предавания" tvg-logo="",Ретро следобед 2013 - Ку-Ку 
+https://archive.org/download/retro_sledobed_ku-ku/Retro%20Sledobed%202013_09_00%20-%20Ku-Ku.mp4
+#EXTINF:-1 group-title="Комедиини Предавания" tvg-logo="",Ретро следобед 2013 - Ку-Ку
+https://archive.org/download/retro_sledobed_ku-ku/Retro%20Sledobed%202013_09_11%20-%20Ku-Ku.mp4 
+#EXTINF:-1 group-title="Комедиини Предавания" tvg-logo="",Ретро следобед 2013 - Ку-Ку
+https://archive.org/download/retro_sledobed_ku-ku/Retro%20Sledobed%202013_09_18%20-%20Ku-Ku.mp4 
+#EXTINF:-1 group-title="Комедиини Предавания" tvg-logo="",Ретро следобед 2013 - Ку-Ку
+https://archive.org/download/retro_sledobed_ku-ku/Retro%20Sledobed%202014_10_25%20-%20Ku-Ku%20-%20Progress%20Television%20%281993%29.mp4
+#EXTINF:-1 group-title="Комедиини Предавания" tvg-logo="",Каналето (17_11_1996)
+https://archive.org/download/kanaleto-1996-11-17/%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%D0%B5%D1%82%D0%BE%2017.11.1996.mp4 
 
 
 
