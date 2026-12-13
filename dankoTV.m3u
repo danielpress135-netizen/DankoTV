@@ -6342,7 +6342,6 @@ http://102.129.186.182:81/dmax/index.m3u8
 http://102.129.186.182:81/discovery/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TEST",Comedy Central  (it)
 http://102.129.186.182:81/comedy/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TEST",
 
 
 
@@ -6813,10 +6812,6 @@ https://hugh.cdn.rumble.cloud/video/s8/2/C/m/M/5/CmM5h.caa.mp4
 https://hugh.cdn.rumble.cloud/video/s8/2/I/4/K/5/I4K5h.caa.mp4
 #EXTINF:-1 group-title="BG Rumble docu Test",ПЛАНДЕМИК  ГОЛЯМОТО ПРОБУЖДАНЕ
 https://hugh.cdn.rumble.cloud/video/s8/2/o/8/p/r/o8prk.caa.mp4
-#EXTINF:-1 group-title="BG Rumble docu Test",
-#EXTINF:-1 group-title="BG Rumble docu Test",
-#EXTINF:-1 group-title="BG Rumble docu Test",
-#EXTINF:-1 group-title="BG Rumble docu Test",
 
 
 
@@ -6827,8 +6822,6 @@ https://hugh.cdn.rumble.cloud/video/s8/2/o/8/p/r/o8prk.caa.mp4
 
 #EXTINF:-1 group-title="BG Rumble Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/ccsQwYG7elIMPuemZAuqu3ltwMD.jpg",ЗАМИСЪЛ - 2019г. (Не е обикновен игрален филм)
 https://hugh.cdn.rumble.cloud/video/s8/2/H/O/G/_/HOG_p.caa.mp4
-#EXTINF:-1 group-title="BG Rumble Films Test",
-#EXTINF:-1 group-title="BG Rumble Films Test",
 
 
 
@@ -6837,9 +6830,6 @@ https://hugh.cdn.rumble.cloud/video/s8/2/H/O/G/_/HOG_p.caa.mp4
 https://archive.org/download/bez-tsenzura-occupied/%40bez_tsenzura-Occupied.ia.mp4
 #EXTINF:-1 group-title="BG Sub Docu  Films Test" tvg-logo="https://image.tmdb.org/t/p/w1280/8JsyixMw0i6wVWKToBbRyKZXNJg.jpg",Да манипулираш демокрацията - Hacking Democracy (2006)
 https://archive.org/download/210601.hacking-democracy/210601.hacking-democracy.ia.mp4
-#EXTINF:-1 group-title="BG Sub Docu  Films Test" tvg-logo="",
-#EXTINF:-1 group-title="BG Sub Docu  Films Test" tvg-logo="",
-#EXTINF:-1 group-title="BG Sub Docu  Films Test" tvg-logo="",
 
 
 
@@ -6858,8 +6848,6 @@ https://archive.org/download/the-day-the-earth-stood-still-colorized-movie-720p-
 https://archive.org/download/most-hajrudin-krvavac-1969.bulgarian-dvd-rip-xvid/Most%20%28Hajrudin%20Krvavac%2C%201969%29.bulgarian-dvd%20rip%20xvid.mp4
 #EXTINF:-1 group-title="Mix Films Test" tvg-logo="",Teroristkata ( 1993)
 https://archive.org/download/teroristkata-1993/Teroristkata%20%281993%29.mp4
-#EXTINF:-1 group-title="Mix Films Test" tvg-logo="",
-#EXTINF:-1 group-title="Mix Films Test" tvg-logo="",
 
 
 
@@ -7193,13 +7181,11 @@ https://archive.org/download/laurel_and_hardy_202604/Laurel%20%26%20Hardy%2FDisc
 https://archive.org/download/laurel_and_hardy_202604/Laurel%20%26%20Hardy%2FDisc%2021%2FG1_t03.ia.mp4
 #EXTINF:-1 group-title="Laurel-Hardy Test" tvg-logo="https://image.tmdb.org/t/p/w1280/ncFCTBDppYNHA3I4tyK3JdNklV6.jpg",Fluttering Hearts 1927
 https://archive.org/download/laurel_and_hardy_202604/Laurel%20%26%20Hardy%2FDisc%2021%2FH1_t04.ia.mp4
-#EXTINF:-1 group-title="Laurel-Hardy Test" tvg-logo="",
 
 
 
 
 
-#EXTINF:-1 group-title="Comedy Classic Films Test" tvg-logo="",
 
 
 
@@ -7249,8 +7235,6 @@ https://archive.org/download/a.-fistful.of.-dollars.-1964.-remastered.-1080p.-bl
 #EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="https://image.tmdb.org/t/p/w1280/sHG1OsmRYHYrwjtiXyNPN0VJzKv.jpg",A Genius Two Partners and a Dupe (1975)
 #EXTVLCOPT:sub-file="https://github.com/danielpress135-netizen/DankoTV/raw/refs/heads/main/sub/Bud%20Spencer/Un%20Genio,%20Due%20Compari,%20Un%20Pollo%20(1975).srt"
 https://archive.org/download/terence-hill-comedy-a-genius-two-partners-and-a-dupe-full-movie.bg/Terence%20Hill%20Comedy%20A%20Genius%20Two%20Partners%20and%20a%20Dupe%20Full%20Movie.bg.ia.mp4
-#EXTINF:-1 group-title="Terence Hill and Bud Spencer Test" tvg-logo="",
-#EXTVLCOPT:sub-file=""
 
 
 
@@ -7280,7 +7264,6 @@ https://archive.org/download/Semeistvo.Meizga.BGAudio/Semeistvo.Meizga.1x11.TVRi
 https://archive.org/download/Semeistvo.Meizga.BGAudio/Semeistvo.Meizga.1x12.TVRip.BGAudio-REDNECK.mp4
 #EXTINF:-1 group-title="Semeistvo Mezga Test" tvg-Logo="",Semeistvo.Meizga.1x13
 https://archive.org/download/Semeistvo.Meizga.BGAudio/Semeistvo.Meizga.1x13.TVRip.BGAudio-REDNECK.mp4
-#EXTINF:-1 group-title="Semeistvo Mezga Test" tvg-Logo="",
 
 
 
@@ -7361,7 +7344,6 @@ https://archive.org/download/sonik-praim/Sonic.Prime.S03E05.576p.SDTV.AAC.BG-Ger
 https://archive.org/download/sonik-praim/Sonic.Prime.S03E06.576p.SDTV.AAC.BG-GeraldGSD.mp4
 #EXTINF:-1 group-title="Sonic Prime" tvg-logo="https://image.tmdb.org/t/p/w1280/iEBJOgEOz0y8M7pUNGsOiRtZh5v.jpg",S03E07
 https://archive.org/download/sonik-praim/Sonic.Prime.S03E07.576p.SDTV.AAC.BG-GeraldGSD.mp4
-#EXTINF:-1 group-title="Sonic Prime" tvg-logo="",
 
 
 
@@ -7451,7 +7433,6 @@ https://archive.org/download/siromashka-radost/Siromashka%20radost.mp4
 https://archive.org/download/slunceto-i-sqnkata/Slunceto%20i%20Sqnkata.mp4
 #EXTINF:-1 group-title="BG Films Test" tvg-logo="",Защитете дребните животни - България (1988)
 https://archive.org/download/Zashtitete.drebnite.zhivotni-Bulgaria.1988/Zashtitete%20drebnite%20zhivotni%20%281988%29.mp4
-#EXTINF:-1 group-title="BG Films Test" tvg-logo="",
 
 
 
@@ -7742,7 +7723,6 @@ https://archive.org/download/trimata_ot_prostokvashino_1_2_3/trimata_ot_prostokv
 https://archive.org/download/1937_20220505/%D0%A1%D0%BD%D0%B5%D0%B6%D0%B0%D0%BD%D0%BA%D0%B0%20%D0%B8%20%D1%81%D0%B5%D0%B4%D0%B5%D0%BC%D1%82%D0%B5%20%D0%B4%D0%B6%D1%83%D0%B4%D0%B5%D1%82%D0%B0%20%281937%29.mp4
 #EXTINF:-1 group-title="BG Audio Test" tvg-logo="https://image.tmdb.org/t/p/w1280/pcl1WBaa2VaoI1z2Ej2y0gcqU04.jpg",Патешки истории - Малките каубои (VHS Rip)
 https://archive.org/download/vhsrip-bg-audio/%D0%9F%D0%B0%D1%82%D0%B5%D1%88%D0%BA%D0%B8%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20-%20%D0%9C%D0%B0%D0%BB%D0%BA%D0%B8%D1%82%D0%B5%20%D0%BA%D0%B0%D1%83%D0%B1%D0%BE%D0%B8%20-%20VHSRip-BG%20Audio%20%28%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%BC%D0%B8%D1%80%20%D0%94%D1%8F%D0%BA%D0%BE%D0%B2%29.mp4
-#EXTINF:-1 group-title="BG Audio Test" tvg-logo="",
 
 
 
