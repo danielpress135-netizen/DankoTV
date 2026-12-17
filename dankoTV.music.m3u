@@ -1174,8 +1174,6 @@ https://stream.metaltv.live/live/death/stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://metaltv.live/core
 https://stream.metaltv.live/live/core/stream.m3u8
-#EXTINF:-1 tvg-id="RockTV.mk" tvg-name="Rock TV" tvg-logo="https://i.imgur.com/Y9miDQo.png" group-title="MUSIC🎶📺/TV🎸ROCK",Rock TV (mk)
-https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="MUSIC🎶📺/TV🎸ROCK", WOX TV
 https://www.woxtv.net/senal/woxtv.m3u8
 
