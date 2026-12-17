@@ -58,12 +58,6 @@ https://streaming.ataxmedia.com/hls/playM/main_stream.m3u8
 https://streaming.ataxmedia.com/hls/reverbE/main_stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="PAN DA! TV" tvg-logo="" group-title="Ex-Yu/Music tv",PAN DA! TV
 https://183.giatvcdn.com/ssh101/ssh101/rtvpanda/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Jupok Radio" tvg-logo="" group-title="Ex-Yu/Music tv",Jupok Radio
-https://lbgo.bozztv.com/ssh101/ssh101/jupokradio/playlist.m3u8
-#EXTINF:-1 tvg-id="ADRIA.MUSIC.TELEVISION.ch" tvg-name="Adria" tvg-logo="" group-title="Ex-Yu/Music tv",Adria
-https://adriaapp.b-cdn.net/master.m3u8
-#EXTINF:-1 tvg-id="One.music.cz" tvg-name="ONE 1 Adria" tvg-logo="" group-title="Ex-Yu/Music tv",ONE 1 Adria
-https://oneadriaapp.b-cdn.net/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Gornji Milanovac" tvg-logo="" group-title="Ex-Yu/Music tv",Gornji Milanovac
 https://6069699a9e3f3.streamlock.net/gmpluscable/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Pink.Koncert.(RS).rs" tvg-name="Pink Koncert" tvg-logo="" group-title="Ex-Yu/Music tv",Pink Koncert
@@ -78,10 +72,6 @@ http://5.57.74.130:8000/play/a0dx/index.m3u8
 http://5.57.74.130:8000/play/a0cb/index.m3u8
 #EXTINF:-1 tvg-id="RTV.KISS.rs" tvg-name="RTV Kiss" tvg-logo="" group-title="Ex-Yu/Music tv",RTV Kiss
 http://5.57.74.130:8000/play/a0a2/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV 4S" tvg-logo="" group-title="Ex-Yu/Music tv",TV 4S
-http://5.57.74.130:8000/play/a0e3/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TV Diskos" tvg-logo="" group-title="Ex-Yu/Music tv",TV Diskos
-http://5.57.74.130:8000/play/a0bz/index.m3u8
 #EXTINF:-1 tvg-id="Power.tv.sr" tvg-name="Power tv" tvg-logo="" group-title="Ex-Yu/Music tv",Power tv
 https://media2.streambrothers.com:1936/8168/8168/playlist.m3u8
 #EXTINF:-1 tvg-id="Power.tv.rs" tvg-name="Power tv" tvg-logo="" group-title="Ex-Yu/Music tv",Power tv
@@ -101,6 +91,29 @@ https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
 https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RTV 101" tvg-logo="" group-title="Ex-Yu/Music tv",Extra tv 
 https://streaming.social3.hr/ExtraTVudzdhr5/uUankWqpXD/1.m3u8
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="" tvg-name="Reverb E" tvg-logo="" group-title="DANCE🎶/Music TV",Reverb E
+https://streaming.ataxmedia.com/hls/reverbE/main_stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VANTAGE DANCE" tvg-logo="https://i.ibb.co/cc3v2v7Z/image-11.png" group-title="DANCE🎶/Music TV",VANTAGE DANCE
+https://hls.lulzy.eu/vdance_720/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DanceHits80" tvg-logo="https://i.imgur.com/uMw3kks.png" group-title="DANCE🎶/Music TV",DanceHits80
+http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:-1 tvg-id="Deejay.TV.ch" tvg-name="Deejay TV" tvg-logo="https://i.imgur.com/rlaKH6k.png" tvg-id="DeejayTV.it" group-title="DANCE🎶/Music TV",Deejay TV
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NR1 DANCE" tvg-logo="" group-title="DANCE🎶/Music TV",NR1 DANCE
+http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2aa89e721.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="POWER DANCE" tvg-logo="" group-title="DANCE🎶/Music TV",POWER DANCE
+http://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
+
+
+
+
+
 
 
 
@@ -239,8 +252,6 @@ https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Altar TV" tvg-logo="https://i.ibb.co/PzPbS52M/image-11.png" group-title="MUSIC🎶📺/TV CHRISTIAN",Altar TV
 http://vidartv2.todostreaming.es/live/radiovida-altar724.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Gospel Music TV" tvg-logo="" group-title="MUSIC🎶📺/TV CHRISTIAN",Gospel Music TV
-http://stmv1.srvif.com/gmusic/gmusic/playlist.m3u8
 #EXTINF:-1 tvg-id="3ABN.Praise.Him.Music.us2" tvg-name="3ABN Praise Him Music Network" tvg-logo="https://i.ibb.co/1YBqKZPd/image-2025-09-01-T164205-206.png" group-title="MUSIC🎶📺/TV CHRISTIAN",3ABN Praise Him Music Network
 https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TOP MIX TV 2" tvg-logo="https://i.ibb.co/yBQgSMDd/image-26.png" group-title="MUSIC🎶📺/TV CHRISTIAN",TOP MIX TV 2
@@ -311,8 +322,6 @@ https://cdn-de1.lulzy.eu/vmusic_720/main_stream.m3u8
 https://hls.lulzy.eu/vclassic_720/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="VANTAGE ROCK" tvg-logo="https://i.ibb.co/v4C8YpbK/image-14.png" group-title="MUSIC🎶📺/TV CLASSIC",VANTAGE ROCK
 https://cdn-de1.lulzy.eu/vrock_720/main_stream.m3u8
-#EXTINF:-1 tvg-id="USBD3300004RH" tvg-name="XITE Hits" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300004RH_20241105T024203SQUARE.png" channel-id="SamsungTVPlus-USBD3300004RH" tvg-chno="4323" group-title="MUSIC🎶📺/TV CLASSIC",XITE Hits
-https://d726x48n2pd5h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-skxr1pazhltvp/XITE_Hits.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=USBD3300004RH
 #EXTINF:-1 tvg-id="XITE.Hits.DUMMY.us" tvg-name="XITE Hits" tvg-logo="https://i.ibb.co/p88DV2y/resize.png" group-title="MUSIC🎶📺/TV CLASSIC",XITE Hits
 https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8?ads.did=%7BPSID%7D&ads.dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.tc_string=%7BTC_STRING%7D&ads.coppa=0
 #EXTINF:-1 tvg-id="NOW.70s.uk" tvg-name="Now 70s" tvg-logo="https://i.ibb.co/XrBHVmjP/image-2025-09-02-T152927-117.png" group-title="MUSIC🎶📺/TV CLASSIC",Now 70s
@@ -329,13 +338,6 @@ http://dancehits80.denvs.ru:8080/index.m3u8
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="Thats80s.au" tvg-name="THAT'S 80S" tvg-logo="" group-title="MUSIC🎶📺/TV CLASSIC",THAT'S 80S
 https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 tvg-id="USBB320000647" tvg-name="XITE 80s Flashback" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB320000647_20240702T044851SQUARE.png" channel-id="SamsungTVPlus-USBB320000647" tvg-chno="4313" group-title="MUSIC🎶📺/TV CLASSIC",XITE 80s Flashback
-https://d1n314cytqn9r3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bklagqy82v0pr/XITE_80s_Flashback.m3u8?
-ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=USBB320000647
-#EXTINF:-1 tvg-id="XITE.80s.Flashback.DUMMY.us" tvg-name="XITE 80s Flashback" tvg-logo="https://i.ibb.co/p88DV2y/resize.png" group-title="MUSIC🎶📺/TV CLASSIC",XITE 80s Flashback
-https://d1n314cytqn9r3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bklagqy82v0pr/XITE_80s_Flashback.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE
-#EXTINF:-1 tvg-id="XITE.90s.Throwback.DUMMY.us" tvg-name="XITE 90's Throwback" tvg-logo="https://i.imgur.com/vwpOzuz.png" group-title="MUSIC🎶📺/TV CLASSIC",XITE 90's Throwback
-https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8
 #EXTINF:-1 tvg-id="NOW.90s.uk" tvg-name="NOW 90s" tvg-logo="https://i.ibb.co/7NrNgk7S/image-11.png" group-title="MUSIC🎶📺/TV CLASSIC",NOW 90s
 http://mains.services/live/0228902066/tc674KJ3du/c365fe14-2b94-47df-b40b-3c2cd47f8f43.m3u
 #EXTINF:-1 channel-id="5f32f26bcd8aea00071240e5-us" tvg-id="5f32f26bcd8aea00071240e5" tvg-chno="4640" tvg-name="Vevo '70s" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/colorLogoPNG.png" group-title="MUSIC🎶📺/TV CLASSIC",Vevo '70s
@@ -360,18 +362,16 @@ https://64b16f23efbee.streamlock.net/mitologytv/mitologytv/playlist.m3u8
 http://mains.services/live/0228902066/tc674KJ3du/db374815-34b2-49ed-b0cf-42415612058c.m3u
 #EXTINF:-1 tvg-id="" tvg-name="Radio Anni 80" tvg-logo="https://i.ibb.co/TB3NVWXP/image-2025-07-09-T095357-198.png" group-title="MUSIC🎶📺/TV CLASSIC", Radio Anni 80
 https://585b674743bbb.streamlock.net/9076/9076/chunklist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Bridge Classic" tvg-logo="https://epg.iptvx.one/picons/bridge-tv-classic.png" group-title="MUSIC🎶📺/TV CLASSIC",Bridge Classic  (AD)
-http://stream.mcquack.net/272/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Pluto TV MTV Classic" tvg-logo="https://i.imgur.com/NPavpts.png" group-title="MUSIC🎶📺/TV CLASSIC",Pluto TV MTV Classic
 https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="MUSIC🎶📺/TV CLASSIC", WOX TV
-https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8
+https://www.woxtv.net/senal/woxtv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="MUSIC🎶📺/TV CLASSIC", WOX TV
+https://vivatv.juanjuiserver.com:3594/live/woxtvlive.m3u8
 #EXTINF:-1 tvg-id="RadioZona903.cl@SD" tvg-name="Radio Zona 90.3" tvg-logo="https://cdn.m3u.cl/logo/1629_Radio_Zona_90_3.png" group-title="MUSIC🎶📺/TV CLASSIC",Radio Zona 90.3 (cile)
 https://live.tvcontrolcp.com:8081/radiozona/index.m3u8
 #EXTINF:-1 tvg-id="SensacionCosta.cl@SD" tvg-name="Sensacion Costa" tvg-logo="https://i.imgur.com/oYQoWAB.png" group-title="MUSIC🎶📺/TV CLASSIC"",Sensacion Costa
 https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Retro Musica Television Cile" tvg-logo="https://i.imgur.com/OG0RC2e.png" group-title="MUSIC🎶📺/TV CLASSIC",Retro Musica Television Cile
-https://vdochile.com:3864/live/retrolive.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Retromusica Cile" tvg-logo="https://i.imgur.com/OG0RC2e.png" group-title="MUSIC🎶📺/TV CLASSIC",Retromusica Cile
 https://vdochile.com:3864/stream/play.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV CLASSIC",HITFM TV
@@ -383,8 +383,6 @@ http://5db313b643fd8.streamlock.net:1935/HITTV/HITTV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="plex.tv.Qwest.TV.plex" tvg-name="Qwest TV" tvg-logo="" group-title="MUSIC🎶📺/TV CONCERTS",Qwest TV
 https://qwest-jazz-plex.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="Canal.Concert.Channel.sv" tvg-name="Concert Channel" tvg-logo="https://i.ibb.co/DhC4B9Z/image-19.png" group-title="MUSIC🎶📺/TV CONCERTS",Concert Channel
-http://45.5.117.99:8000/play/a02r/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="13 Festival" tvg-logo="https://i.ibb.co/mVzv8L8Q/image-2025-09-10-T051643-497.png" group-title="MUSIC🎶📺/TV CONCERTS",13 Festival
 https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #EXTINF:-1 tvg-id="Stingray.iConcerts.HD.ro" tvg-name="Stingray Iconcerts" tvg-logo="" group-title="MUSIC🎶📺/TV CONCERTS",Stingray Iconcerts
@@ -402,14 +400,10 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 
 
 
-#EXTINF:-1 tvg-id="StrykTV.us" tvg-name="Stryk TV" tvg-logo="https://i.imgur.com/rKkHhkX.png" group-title="MUSIC🎶📺/TV COUNTRY",Stryk TV
-https://fffffff110156200.tvustream.com:8298/ryfy.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Festiva Country Music" tvg-logo="https://i.ibb.co/tMNzw6Pq/image-2025-09-03-T213658-134.png" group-title="MUSIC🎶📺/TV COUNTRY",Festiva Country Music
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1275
 #EXTINF:-1 tvg-id="CMC.fr" tvg-name="CMC Music USA" tvg-logo="https://i.ibb.co/W47ZSSPq/image-40.png" group-title="MUSIC🎶📺/TV COUNTRY",CMC Music USA
 http://mediaplatform.streamingmediahosting.com/p/14215/sp/1421500/playManifest/entryId/0_obd393sh/format/applehttp/protocol/https/a.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Country Backroads TV" tvg-logo="https://i.ibb.co/tPq6LfmC/image-4.png" group-title="MUSIC🎶📺/TV COUNTRY",Country Backroads TV
-https://rpn.bozztv.com/gusa/gusa-ridgelinetv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 channel-id="5da0d75e84830900098a1ea0-us" tvg-id="5da0d75e84830900098a1ea0" tvg-chno="4700" tvg-name="Vevo Country" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/colorLogoPNG.png" group-title="MUSIC🎶📺/TV COUNTRY",Vevo Country
 https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.ibb.co/N65pQxzK/image-22.png" group-title="MUSIC🎶📺/TV COUNTRY", ACN American Country Network
@@ -452,7 +446,7 @@ https://live02-seg.msr.cdn.mediaset.net/live/ch-bb/bb-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="360TuneBox.cz" tvg-name="360 Tunebox" tvg-logo="https://i.ibb.co/fzHkCJnL/image-78.png" group-title="MUSIC🎶📺/TV MIX",360 Tunebox
 https://dash2.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Carina Tv" tvg-logo="https://i.imgur.com/FMGcm6I.jpg" group-title="MUSIC🎶📺/TV MIX",Carina Tv
-https://samson.streamerr.co:8081/carinatv/index.m3u8
+https://57068da1deb21.streamlock.net:443/radiocarina/radiocarina/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Company Tv" tvg-logo="https://i.imgur.com/IbabUDd.png" group-title="MUSIC🎶📺/TV MIX",Company Tv
 https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioZetaTV.it" tvg-name="Radio ZETA" tvg-logo="https://i.imgur.com/0MgCm1n.png" group-title="MUSIC🎶📺/TV MIX",Radio ZETA
@@ -467,8 +461,6 @@ https://router.xdevel.com/video0s975758-473/stream/playlist.m3u8
 https://str48.fluid.stream/RadioIbizaTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio Immagine Tv" tvg-logo="https://i.imgur.com/iQlXRAB.png" group-title="MUSIC🎶📺/TV MIX",Radio Immagine Tv
 https://media.velcom.it:8081/RadioImmagineTV/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Radio Italia Cina Tv" tvg-logo="https://i.imgur.com/QGkyrO3.png" group-title="MUSIC🎶📺/TV MIX",Radio Italia Cina Tv
-https://585b674743bbb.streamlock.net/9054/9054/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio m2o Tv" tvg-logo="https://i.imgur.com/wl30UFj.png" tvg-id="m2oTV.it" group-title="MUSIC🎶📺/TV MIX",Radio m2o Tv
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 #EXTINF:-1 tvg-id="Radionorba.TV.ch" tvg-name="Radio Norba Tv" tvg-logo="https://i.imgur.com/qftBPM9.png" group-title="MUSIC🎶📺/TV MIX",Radio Norba Tv
@@ -477,12 +469,6 @@ https://router.xdevel.com/video0s975885-462/stream/playlist_dvr.m3u8
 https://tvd-piter.fluid.stream/RadioPiterpanTV/livestream/chunklist_w1866496033.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Babayaga Tv Radio" tvg-logo="https://i.ibb.co/Rkc1Jxrq/image-2025-07-09-T013625-342.png" group-title="MUSIC🎶📺/TV MIX",Babayaga Tv Radio
 https://stream1.xdevel.com/video0s975770-326/stream/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Zerouno Tv Music" tvg-logo="https://i.imgur.com/r74lqW8.png" group-title="MUSIC🎶📺/TV MIX",Zerouno Tv Music
-https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Zerouno TV Music" tvg-logo="https://i.imgur.com/r74lqW8.png" group-title="MUSIC🎶📺/TV MIX",Zerouno TV Music
-https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/chunklist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Tilemousiki Greek Music TV" tvg-logo="https://i.ibb.co/7JWFjgyc/image-2025-08-31-T201409-004.png" group-title="MUSIC🎶📺/TV MIX",Tilemousiki Greek Music TV
-https://live20.bozztv.com/akamaissh101/ssh101/tilemousiki/chunks.m3u8
 #EXTINF:-1 tvg-id="Panik.TV.gr" tvg-name="" tvg-logo="https://i.ibb.co/LdL2yZ5S/image-33.png" group-title="MUSIC🎶📺/TV MIX", Panik TV
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Baraza Music TV Greek Hits" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Baraza Music TV Greek Hits
@@ -493,10 +479,6 @@ https://kisstv.siliconweb.com/kissfm/kisstv/chunks.m3u8
 http://streamyes.alsolnet.com/goodradio/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Euro Indie Music" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Euro Indie Music
 https://57068da1deb21.streamlock.net/euroindiemusic/euroindiemusic/chunklist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="NR1 DANCE" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",NR1 DANCE
-http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2aa89e721.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="POWER DANCE" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",POWER DANCE
-http://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="V2 Beat TV" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",V2 Beat TV
 http://abr.de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="V2 Beat TV" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",V2 Beat TV
@@ -507,8 +489,6 @@ https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DBM TV" tvg-logo="https://i.ibb.co/KpfrT3RY/image-27.png" group-title="MUSIC🎶📺/TV MIX",DBM TV
 http://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
-#EXTINF:-1 tvg-id="Deejay.TV.ch" tvg-name="Deejay TV" tvg-logo="https://i.ibb.co/CsYPWbzp/image-28.png" group-title="MUSIC🎶📺/TV MIX",Deejay TV
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 #EXTINF:-1 tvg-id="AvangTV.us@SD" tvg-name="Avang TV" tvg-logo="https://i.imgur.com/3I1n7fO.png" group-title="MUSIC🎶📺/TV MIX",Avang TV (1080p)
 https://hls.avang.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4Music.fr@SD" tvg-name="Persiana Music" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Persiana Music
@@ -628,7 +608,7 @@ https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manif
 #EXTINF:-1 tvg-id="HitFM.md" tvg-name="Hit FM" tvg-logo="https://i.imgur.com/QwqM5j6.png" group-title="MUSIC🎶📺/TV MIX",Hit FM
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 tvg-id="HypeVisualRadio.nl@SD" tvg-name="Hype Visual Radio" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png" group-title="MUSIC🎶📺/TV MIX",Hype Visual Radio (1080p)
-https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8
+https://stream.hyperadio.nl/tv/master.m3u8
 #EXTINF:-1 tvg-id="MusicTVGranada.es@SD" tvg-name="Music TV Granada" tvg-logo="https://i.ibb.co/Swd9NP7n/music-tv-granada.png" group-title="MUSIC🎶📺/TV MIX",Music TV Granada (1080p) [Not 24/7]
 https://cloudvideo.servers10.com:8081/8032/index.m3u8
 #EXTINF:-1 tvg-id="Muzvar.ua@SD" tvg-name="Muzvar" tvg-logo="https://i.imgur.com/Klu5k9U.png" group-title="MUSIC🎶📺/TV MIX",Muzvar (1080p) ua
@@ -659,8 +639,6 @@ http://68.235.48.51:1935/CableLatino/88stereo/playlist.m3u8
 http://rtmp.one.by:1300
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",1 TV Russian
 http://rtmp.one.by:2300
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",TMF (rU)
-https://tmf-rus.ru/iptv.m3u
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",TMF (rU)
 https://tmf-rus.ru/live/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",
@@ -2671,7 +2649,10 @@ https://archive.org/download/avantasia-live-wacken-2011/Avantasia%20live%20Wacke
 https://archive.org/download/alkatraz-concert-46-mins./Alkatraz%20concert%20%2846%20mins.%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Live",Alcatrazz - Live In Tokyo 1984
 https://archive.org/download/alcatrazz-live-in-tokyo-1984/Alcatrazz%20Live%20in%20Tokyo%201984.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Live",Dream Theatre - Tokyo Japan 24_01_1995
+https://archive.org/download/Dream_Theater_Tokyo_Japan_1995-01-24/Dream_Theater_Tokyo_Japan_1995-01-24.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Live",
+
 
 
 
@@ -3179,6 +3160,8 @@ https://archive.org/download/love-is-on-the-way-saigon-kick-official-video-w-lyr
 https://archive.org/download/nightwish-lanternlight-official-music-video/Nightwish%20-%20Lanternlight%20%28OFFICIAL%20MUSIC%20VIDEO%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Ballads",NIGHTWISH - Nemo
 https://archive.org/download/nightwish-nemo-hq-hd-4-k/NIGHTWISH%20-%20Nemo%20HQ%20HD%204K.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Ballads",NIGHTWISH - Sleeping Sun
+https://archive.org/download/MusicVideos_201312/Nightwish%20-%20Sleeping%20Sun.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Ballads",NIGHTWISH - The Islander
 https://archive.org/download/nightwish-the-islander-hq-hd-4-k/NIGHTWISH%20-%20The%20Islander%20HQ%20HD%204K.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Ballads",NIGHTWISH - While Your Lips Are Still Red
@@ -4015,9 +3998,15 @@ https://archive.org/download/dokken-heaven-sent-hbb-us/Dokken%20-%20Heaven%20Sen
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Dokken - It's Not Love (1985)
 https://archive.org/download/dokken-its-not-love-1985-rock-america-aor-september-1986/Dokken%20-%20It%27s%20Not%20Love%20%281985%29%20%28Rock%20America%20AOR%20September%201986%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Dokken - The Hunter
-https://archive.org/download/eluveitie-premonition-official-music-video/ELUVEITIE%20-%20Premonition%20%28OFFICIAL%20MUSIC%20VIDEO%29.mp4
-#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ELUVEITIE - Premonition
 https://archive.org/download/ratt-wanted-man-mtv-classic/Dokken%20-%20The%20Hunter%20%28MTV%20Classic%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Dream Theatr - Midnight Messiah
+https://archive.org/download/dream-theater-midnight-messiah-official-video/Dream%20Theater%20-%20Midnight%20Messiah%20%28Official%20Video%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Dream Theatr - Night Terror
+https://archive.org/download/dream-theater-night-terror-official-video/Dream%20Theater%20-%20Night%20Terror%20%28Official%20Video%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Dragonforce - Through the Fire and Flames
+https://archive.org/download/fire-flames_music_video/FIRE_FLAMES.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ELUVEITIE - Premonition
+https://archive.org/download/eluveitie-premonition-official-music-video/ELUVEITIE%20-%20Premonition%20%28OFFICIAL%20MUSIC%20VIDEO%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",ELUVEITIE - The Prodigal Ones
 https://archive.org/download/eluveitie-the-prodigal-ones-official-music-video/ELUVEITIE%20-%20The%20Prodigal%20Ones%20%28OFFICIAL%20MUSIC%20VIDEO%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Faster Pussycat - Bathroom Wall (1987) 
@@ -4150,7 +4139,6 @@ https://archive.org/download/m.-s.-g.-love-is-not-a-game-1987-sky/M.S.G.%20-%20L
 https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F42.%20Machine%20Head%20-%20Davidian.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",Mama's Boys - Mama We're All Crazy Now
 https://archive.org/download/mamas-boys-mama-were-all-crazy-now-vh-1-classic/Mama%27s%20Boys%20-%20Mama%20We%27re%20All%20Crazy%20Now%20%28VH1%20Classic%29.mp4
-
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",MARKO HIETALA - Frankenstein's Wife
 https://archive.org/download/marko-hietala-frankensteins-wife-official-music-video/MARKO%20HIETALA%20-%20Frankenstein%27s%20Wife%20%28OFFICIAL%20MUSIC%20VIDEO%29.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-1",MARKO HIETALA - Impatient Zero
@@ -4367,10 +4355,28 @@ https://archive.org/download/scorpions-rock-you-like-a-hurricane-1984_202602_v01
 https://archive.org/download/Scorpions_The_Zoo_Berlin_1991/Scorpions_The_Zoo_Berlin_1991.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Scorpions - We Built This House
 https://archive.org/download/ScorpionsWeBuiltThisHouseUpFilm720p/Scorpions%20-%20We%20Built%20This%20House%20%5BUpFilm%5D%20%281080p%29.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Attitude
+https://archive.org/download/sepulturavideos/Sepultura%20-%20Music%20Videos%2F03.%20Attitude.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Choke
+https://archive.org/download/sepulturavideos/Sepultura%20-%20Music%20Videos%2F04.%20Choke.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Dead Embryonic Cell
+https://archive.org/download/sepulturavideos/Sepultura%20-%20Music%20Videos%2F06.%20Dead%20Embryonic%20Cell.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Inner Self
+https://archive.org/download/sepulturavideos/Sepultura%20-%20Music%20Videos%2F07.%20Inner%20Self.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Orgasmatron
+https://archive.org/download/sepulturavideos/Sepultura%20-%20Music%20Videos%2F19.%20Orgasmatron.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Refuse Resist
+https://archive.org/download/sepulturavideos/Sepultura%20-%20Music%20Videos%2F10.%20Refuse%20Resist.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Roots Boody Roots
+https://archive.org/download/sepulturavideos/Sepultura%20-%20Music%20Videos%2F11.%20Roots%20Boody%20Roots.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Roots Bloody Roots 1996
+https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F45.%20Sepultura%20-%20Roots%20Bloody%20Roots.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Slave New World
 https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F20.%20Sepultura%20-%20Slave%20New%20World.mp4
-#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Roots Bloody Roots
-https://archive.org/download/various-artists-mcm-hard-n-heavy-1996/Various%20Artists%20-%20MCM%20Hard%20N%27%20Heavy%20-%201996%2F45.%20Sepultura%20-%20Roots%20Bloody%20Roots.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Territory
+https://archive.org/download/sepulturavideos/Sepultura%20-%20Music%20Videos%2F13.%20Territory.mp4
+#EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sepultura - Troops of doom
+https://archive.org/download/sepulturavideos/Sepultura%20-%20Music%20Videos%2F20.%20Troops%20of%20doom.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Shadow King - I Want You (1991)
 https://archive.org/download/shadow-king-i-want-you-1991-vh-1/Shadow%20King%20-%20I%20Want%20You%20%281991%29%20%28Vh1%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="HARD'N'METAL-CLIPS-2",Sirenia - My Mind's Eye
