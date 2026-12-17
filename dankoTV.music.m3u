@@ -690,10 +690,6 @@ https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8
 https://jmp2.uk/plu-5fd7bca3e0a4ee0007a38e8c.m3u8
 #EXTINF:-1 channel-id="61d4b38226b8a50007fe03a6-us" tvg-id="61d4b38226b8a50007fe03a6" tvg-chno="4740" tvg-name="Vevo Rock" tvg-logo="https://images.pluto.tv/channels/61d4b38226b8a50007fe03a6/colorLogoPNG_1748797615724.png" group-title="MUSIC🎶📺/TV PACK",Vevo Rock
 https://jmp2.uk/plu-61d4b38226b8a50007fe03a6.m3u8
-#EXTINF:-1 tvg-id="Vevo.Pop.us2" tvg-name="Vevo" tvg-logo="https://i.ibb.co/KxbZ3BNq/image-63.png" group-title="MUSIC🎶📺/TV PACK",Vevo
-https://amg00056-amg00056c26-rakuten-uk-3236.playouts.now.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="ES:.Vevo.Latino.be" tvg-name="Vevo Latino" tvg-logo="https://i.ibb.co/KxbZ3BNq/image-63.png" group-title="MUSIC🎶📺/TV PACK",Vevo Latino
-https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/720p/index.m3u8
 #EXTINF:-1 tvg-id="DE:.Vevo.Pop.be" tvg-name="Vevo Pop" tvg-logo="https://i.ibb.co/KxbZ3BNq/image-63.png" group-title="MUSIC🎶📺/TV PACK",Vevo Pop
 https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="IT:.Vevo.`70s.&.`80s.be" tvg-name="Vevo '70s & '80s" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD1900009UD_20250107T030827SQUARE.png" group-title="MUSIC🎶📺/TV PACK",Vevo '70s & '80s
@@ -710,8 +706,6 @@ https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
 https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="IT:.Vevo.Pop.be" tvg-name="Vevo Pop Italy" tvg-logo="https://i.ibb.co/KxbZ3BNq/image-63.png" group-title="MUSIC🎶📺/TV PACK",Vevo Pop Italy
 https://amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="UK:.Vevo.Pop.be" tvg-name="Vevo Pop UK" tvg-logo="https://i.ibb.co/KxbZ3BNq/image-63.png" group-title="MUSIC🎶📺/TV PACK",Vevo Pop UK
-https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/1080p/index.m3u8
 #EXTINF:-1 channel-id="61d4c2817a823d00070ba53e-us" tvg-id="61d4c2817a823d00070ba53e" tvg-chno="4720" tvg-name="Vevo True School Hip-Hop" tvg-logo="https://images.pluto.tv/channels/61d4c2817a823d00070ba53e/colorLogoPNG.png" group-title="MUSIC🎶📺/TV PACK",Vevo True School Hip-Hop
 https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
 #EXTINF:-1 channel-id="64d161c93c785e0008df575e-us" tvg-id="64d161c93c785e0008df575e" tvg-chno="4590" tvg-name="Vevo Íconos Latinos" tvg-logo="https://images.pluto.tv/channels/64d161c93c785e0008df575e/colorLogoPNG.png" group-title="MUSIC🎶📺/TV PACK",Vevo Íconos Latinos
@@ -720,38 +714,14 @@ https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
 https://amg00056-vevotv-vevoregionalmx-localnow-zoyae.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="XITE.nl" tvg-name="XITE" tvg-logo="https://i.imgur.com/jxuwGRi.png" group-title="MUSIC🎶📺/TV PACK",XITE (720p)
 https://xite-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="DE:.XITE.be" tvg-name="XITE Hits" tvg-logo="https://i.imgur.com/N51Rp7E.png" group-title="MUSIC🎶📺/TV PACK",XITE Hits (1080p)
-https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8
-#EXTINF:-1 tvg-id="DE:.XITE.be" tvg-name="XITE Hits Germany" tvg-logo="https://i.imgur.com/N51Rp7E.png" group-title="MUSIC🎶📺/TV PACK",XITE Hits Germany (1080p)
-https://d726x48n2pd5h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-skxr1pazhltvp/XITE_Hits.m3u8
-#EXTINF:-1 tvg-id="XITE.Just.Chill.DUMMY.us" tvg-name="XITE Just Chill" tvg-logo="https://provider-static.plex.tv/epg/cms/production/927dd614-017d-49dd-9eb9-0ed79d09084e/xitejustchill_logo_light_-_Arlette_FiranRDX.png" group-title="MUSIC🎶📺/TV PACK",XITE Just Chill (1080p)
-https://dvnftgdlbnemm.cloudfront.net/XITE_Just_Chill.m3u8
-#EXTINF:-1 tvg-id="XITE.Nuevo.Latino.DUMMY.us" tvg-name="XITE Nuevo Latino" tvg-logo="https://i.imgur.com/2qyl2y3.png" group-title="MUSIC🎶📺/TV PACK",XITE Nuevo Latino (1080p)
-https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8
-#EXTINF:-1 tvg-id="XITE.Rock.x.Metal.DUMMY.us" tvg-name="XITE Rock x Metal" tvg-logo="https://i.imgur.com/uIIUIuN.png" group-title="MUSIC🎶📺/TV PACK",XITE Rock x Metal (1080p)
-https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8
-#EXTINF:-1 tvg-id="XITE.Siempre.Latino.DUMMY.us" tvg-name="XITE Siempre Latino" tvg-logo="https://i.imgur.com/bwmIEgG.png" group-title="MUSIC🎶📺/TV PACK",XITE Siempre Latino (1080p)
-https://d1xc25jm9e0l4b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xplkt8i7m24dc/XITE_Siempre_Latino.m3u8
 #EXTINF:-1 tvg-id="XITE.nl" tvg-name="XITE DE" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",XITE DE
 https://xite-rakuten.amagi.tv/720p-vtt/index.m3u8
-#EXTINF:-1 tvg-id="XITE.80s.Flashback.DUMMY.us" tvg-name="XITE TV 80s Flashback" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",XITE TV 80s Flashback
-https://d1n314cytqn9r3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bklagqy82v0pr/XITE_80s_Flashback.m3u8
-#EXTINF:-1 tvg-id="XITE.Celebrates.DUMMY.us" tvg-name="XITE TV Celebrates" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",XITE TV Celebrates
-https://dt1s4l2cmiyit.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fcwpee1h7t5cs/XITE_Celebrates.m3u8
 #EXTINF:-1 tvg-id="XITE.Hits.DUMMY.us" tvg-name="XITE TV Hits" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",XITE TV Hits
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="XITE.Just.Chill.DUMMY.us" tvg-name="XITE TV Just Chill" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",XITE TV Just Chill
-https://dvnftgdlbnemm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-dh48uzd9o895t/XITE_Just_Chill.m3u8
-#EXTINF:-1 tvg-id="XITE.Rock.x.Metal.DUMMY.us" tvg-name="XITE TV Rock On" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",XITE TV Rock On
-https://d198ro05q94rc4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c5xdq9qwilrd2/XITE_Rock_On.m3u8
-#EXTINF:-1 tvg-id="XITE.90s.Throwback.DUMMY.us" tvg-name="XITE 90's Throwback" tvg-logo="https://i.imgur.com/vwpOzuz.png" group-title="MUSIC🎶📺/TV PACK",XITE 90's Throwback
-https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8
 #EXTINF:-1 channel-id="SamsungTVPlus-USBD3300011UT" tvg-name="XITE Classic Country" tvg-id="USBD3300011UT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300011UT_20240716T002641SQUARE.png" group-title="MUSIC🎶📺/TV PACK",XITE Classic Country
 https://d2xm7fwgbakh1x.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ltmgkaa20sgt9/XITE_Countrys_Finest.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.service_id=CABD1200023UJ
 #EXTINF:-1 channel-id="SamsungTVPlus-USBD3300006O3" tvg-name="XITE Country Today" tvg-id="USBD3300006O3" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300006O3_20240716T002639SQUARE.png" group-title="MUSIC🎶📺/TV PACK",XITE Country Today
 https://d1m3fs719k0oep.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-tno3apyunf3ts/XITE_Country_Today.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.service_id=CABD120001993
-#EXTINF:-1 channel-id="SamsungTVPlus-USBD350003932" tvg-name="XITE Celebrates" tvg-id="USBD350003932" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD350003932_20240702T044845SQUARE.png" group-title="MUSIC🎶📺/TV PACK",XITE Celebrates
-https://dt1s4l2cmiyit.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fcwpee1h7t5cs/XITE_Celebrates.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=USBD350003932
 #EXTINF:-1 tvg-id="plex.tv.XITE.Gospel.plex" tvg-name="XITE Gospel" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",XITE Gospel (720p)
 https://jmp2.uk/plu-623b93628e6ded0007337d4d.m3u8
 #EXTINF:-1 tvg-id="BBLACK.Africa.fr" tvg-name="BBlack Africa" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",BBlack Africa
@@ -973,10 +943,6 @@ https://gizmo2.cloudserver.nz/hls/bigrig.m3u8
 https://gizmo2.cloudserver.nz/hls/Melo.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",The Groat (Juice Rock)
 https://gizmo2.cloudserver.nz/hls/GROAT.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",The Station (Juise New Release) (don't work)
-https://mood.cloudserver.nz/ICECAST/TheStation/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV PACK",EverGreen (Juice Retro ) (don't work)
-https://mood.cloudserver.nz/ICECAST/Radio2/playlist.m3u8
 #EXTINF:-1 tvg-id="Sláger.TV.cz" tvg-name="Šlágr 1" tvg-logo="https://i.postimg.cc/Zq0Pgw0V/image-2025-07-10-T175018-580.png" group-title="MUSIC🎶📺/TV PACK", Šlágr 1
 https://stream-13.mazana.tv/slagroriginal.m3u8s
 #EXTINF:-1 tvg-id="Šlágr.Muzika.cz" tvg-name="Šlágr 2" tvg-logo="https://i.postimg.cc/Zq0Pgw0V/image-2025-07-10-T175018-580.png" group-title="MUSIC🎶📺/TV PACK", Šlágr 2
@@ -1030,8 +996,6 @@ https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m
 #EXTINF:-1 tvg-id="DroneTV.us@SD" tvg-name="Drone TV" tvg-logo="https://i.ibb.co/S71C9RJC/dronetv.webp" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="MUSIC🎶📺/TV RELAX",Drone TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Живая Природа" tvg-logo="" group-title="MUSIC🎶📺/TV RELAX",Живая Природа HD
-https://stream8.cinerama.uz/1411/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Камин" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00310.png" group-title="MUSIC🎶📺/TV RELAX",Камин
 http://iptv.prosto.tv:7000/ch318/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Огонь" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00504.jpg" group-title="MUSIC🎶📺/TV RELAX",Огонь
@@ -1083,7 +1047,7 @@ http://iptv.prosto.tv:7000/ch321/video.m3u8
 
 #EXTINF:-1 tvg-id="KaloopyTV.us@SD" tvg-name="Kaloopy" tvg-logo="https://i.imgur.com/XPyOTZF.jpeg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" group-title="MUSIC🎶📺/TV RELAXX",Kaloopy (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/tracks-v1a1/mono.ts.m3u8
+https://kaloopy-live.b-cdn.net/hls/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Infinity" tvg-logo="https://i.ibb.co/HfYXLCD7/image-16.png" group-title="MUSIC🎶📺/TV RELAXX",Infinity
 https://rpn3.bozztv.com/dvrfl07/ushba-t2/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Energy Music" tvg-logo="https://i.ibb.co/jmgCPJV/image-4.png" group-title="MUSIC🎶📺/TV RELAXX", Energy Music
@@ -1143,22 +1107,16 @@ https://lightning-now90s-samsungnz.amagi.tv/playlist720p.m3u8
 https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=0bWXsPFZm5w8jG58ikiKLg&e=2066519853&scheme=https
 #EXTINF:-1 tvg-id="ThatsRock.au" tvg-name="That's Rock" tvg-logo="https://i.ibb.co/ZpRXL3jP/image-4.png" group-title="MUSIC🎶📺/TV🎸ROCK",That's Rock
 https://bl.rutube.ru/livestream/047ba54d846ee185b4209a797a2ae138/index.m3u8?s=_zuuh0E6oXRXXKcD1dNi_g&e=2069285077&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="Pulse Rock" tvg-logo="https://i.ibb.co/6RMknsQ4/image-2025-07-09-T093355-862.png" group-title="MUSIC🎶📺/TV🎸ROCK",Pulse Rock (IT)(SWIS)
-https://dotfvxkfj90ca.cloudfront.net/programming/pulserocknew/chunklist.m3u8?token=27be3ad2-9e96-4704-9d1c-a14e39190f47&streamSessionId=e06bc853-bdf6-40a7-bd8b-1297e2edbf85&code=TELEATLANTIC&expires=1728345600000&playUrl=true&ctrl=34324b5f8f340cefa3c1da57608b92edc43a0146cfea4ec23f598d0f1d5425a88be9fc02fab522f5318ca0074bf2cb1eac38938bed55763bd6bc0a24854a140d
 #EXTINF:-1 tvg-id="" tvg-name="Eternal Metal" tvg-logo="https://cdn.m3u.cl/logo/1312_Eternal_Metal.png" group-title="MUSIC🎶📺/TV🎸ROCK", Eternal Metal (CILE)
 https://stmv7.voxtvhd.com.br/eternaltv/eternaltv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Eternal Metal" tvg-logo="https://cdn.m3u.cl/logo/1312_Eternal_Metal.png" group-title="MUSIC🎶📺/TV🎸ROCK", Eternal Metal (CILE)
 https://stmv7.voxtvhd.com.br/eternaltv/eternaltv/playlist.m3u8
 #EXTINF:-1 tvg-id="Rebel.cz" tvg-name="Rebel TV" tvg-logo="" group-title="MUSIC🎶📺/TV🎸ROCK",Rebel TV (CZES)
 https://dash3.antik.sk/live/test_rebel/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="NM Television" tvg-logo="https://i.ibb.co/wrzCGpqM/image-23.png" group-title="MUSIC🎶📺/TV🎸ROCK", NM Television
-https://tv.a21network.ru/stream/40650/index.m3u8
 #EXTINF:-1 tvg-id="UK:.Metal.Rocks.be" tvg-name="Metal_Rocks" tvg-logo="" group-title="MUSIC🎶📺/TV🎸ROCK",Metal_Rocks_(720p)pluto (INT.)
 https://amg00771-amg00771c5-rakuten-gb-9713.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-metalrocks-rakutengb/playlist.m3u8
 #EXTINF:-1 channel-id="61d4b38226b8a50007fe03a6-us" tvg-id="61d4b38226b8a50007fe03a6" tvg-chno="4740" tvg-name="Vevo Rock" tvg-logo="https://images.pluto.tv/channels/61d4b38226b8a50007fe03a6/colorLogoPNG_1748797615724.png" group-title="MUSIC🎶📺/TV🎸ROCK",Vevo Rock
 https://jmp2.uk/plu-61d4b38226b8a50007fe03a6.m3u8
-#EXTINF:-1 tvg-id="USBB2300004KV" tvg-name="XITE Rock x Metal" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300004KV_20240716T002654SQUARE.png" channel-id="SamsungTVPlus-USBB2300004KV" tvg-chno="4353" group-title="MUSIC🎶📺/TV🎸ROCK",XITE Rock x Metal (INT.)
-https://d198ro05q94rc4.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-c5xdq9qwilrd2/XITE_Rock_On.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=USBB2300004KV
 #EXTINF:-1 tvg-id="" tvg-name="Factoria TV HD" tvg-logo="" group-title="MUSIC🎶📺/TV🎸ROCK",Factoria TV HD (Latino)
 https://eu1.servers10.com:8081/8010/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="RadioU TV" tvg-logo="https://graph.facebook.com/RadioU/picture?width=200&height=200" group-title="MUSIC🎶📺/TV🎸ROCK",RadioU TV USA EN
@@ -1176,8 +1134,6 @@ http://194.26.229.213/chdtv_rock/index.m3u8
 http://194.26.229.213/chdtv_ru_rock/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="M2 Rock" tvg-logo="https://i.ibb.co/fGn7WGV5/image-69.png" group-title="MUSIC🎶📺/TV🎸ROCK", M2 Rock
 http://49.0.64.96:8007/M2ROCK
-#EXTINF:-1 tvg-id="" tvg-name="Музыка Рок" tvg-logo="https://i.ibb.co/n8LmW2bX/image-28.png" tvg-id="no_epg_sport" group-title="MUSIC🎶📺/TV🎸ROCK", Музыка Рок
-https://lbgo.bozztv.com/07/ushba-m2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="http://epg.one/img2/6188.png" tvg-id="0aff53edcbcf5111e3a2b47f80701b10_bridge-tv-rock" $ExtFilter="UFLTV" group-title="MUSIC🎶📺/TV🎸ROCK",Bridge Rock
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Lamore Rock Show WebTV" tvg-logo="https://s3minio.webativa.com.br/redeitv/lamore-rock-show-webtv.png" group-title="MUSIC🎶📺/TV🎸ROCK",Lamore Rock Show WebTV
