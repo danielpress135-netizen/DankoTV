@@ -590,7 +590,7 @@ http://68.235.48.51:1935/CableLatino/88stereo/playlist.m3u8
 https://5ce9406b73c33.streamlock.net/ONFM/livestream/chunklist_w1760042771.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Music Puq" tvg-logo="https://i.ibb.co/h1X3kwVW/image-24.png" group-title="MUSIC🎶📺/TV LATINO", Music Puq (Chile)
 https://vdochile.com:3131/live/redupxprlive.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Foxmix (Chile)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV LATINO",Foxmix (Chile)
 https://panel.tvstream.cl:1936/8040/8040/chunklist_w656246624.m3u8
 #EXTINF:-1 tvg-id="VisionTelevision.mx@SD" tvg-name="Visión Televisión" tvg-logo="https://i.imgur.com/HV5tgcM.png" group-title="MUSIC🎶📺/TV LATINO",Visión Televisión (Mexico)
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
