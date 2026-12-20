@@ -18,7 +18,7 @@ http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
 http://tv1.intv.mk:1935/live/intv/index.m3u8
 #EXTINF:-1 tvg-id="SkyFolkTV.mk" tvg-name="Sky Folk" tvg-logo="https://i.imgur.com/xRw4Hmu.png" group-title="MUSIC🎶📺/TV Balkan",Sky Folk (Makedonia)
 https://skyfolk.mk/live.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sky Folk TV" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Sky Folk TV (makedonia)
+#EXTINF:-1 tvg-id="" tvg-name="Sky Folk TV" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Sky Folk TV (Makedonia)
 http://eu.live.skyfolk.mk/live.m3u8
 #EXTINF:-1 tvg-id="Hugo2.mk" tvg-name="Хуго 2" tvg-logo="https://i.imgur.com/yb3xjOZ.png" group-title="MUSIC🎶📺/TV Balkan",Хуго 2 (Makedonia)
 http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
@@ -48,33 +48,33 @@ https://radio.serv.si/VeseljakGolicaTV/tracks-v1a1/mono.m3u8
 https://radio.serv.si/AktualTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio Best TV" tvg-logo="https://i.ibb.co/ZzDcSx4S/image-2025-07-09-T095211-583.png" group-title="MUSIC🎶📺/TV Balkan",Radio Best TV (Slovenija)
 https://radio.serv.si/BestTV/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="TV.Duga+.ch" tvg-name="Duga Plus" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Duga Plus (Srbia)
+#EXTINF:-1 tvg-id="TV.Duga+.ch" tvg-name="Duga Plus" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Duga Plus (Serbia)
 http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308_output_0.m3u8
-#EXTINF:-1 tvg-id="IDJTV.HD.rs" tvg-name="IDJ TV" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",IDJ TV (Srbia)
+#EXTINF:-1 tvg-id="IDJTV.HD.rs" tvg-name="IDJ TV" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",IDJ TV (Serbia)
 https://best-str.umn.cdn.united.cloud/stream?stream=hp1400&sp=idjtv&u=idjtv&p=In$trum300na765ta&channel=idjhd&player=m3u8
-#EXTINF:-1 tvg-id="TOP.TV.rs" tvg-name="Top TV" tvg-logo="https://i.ibb.co/rKf5jmNt/image-100.png" group-title="MUSIC🎶📺/TV Balkan", Top TV (Srbia)
+#EXTINF:-1 tvg-id="TOP.TV.rs" tvg-name="Top TV" tvg-logo="https://i.ibb.co/rKf5jmNt/image-100.png" group-title="MUSIC🎶📺/TV Balkan", Top TV (Serbia)
 http://74.208.199.212:8081/TopTV/live/chunks.m3u8
-#EXTINF:-1 tvg-id="TOP.TV.rs" tvg-name="Top TV" tvg-logo="https://i.ibb.co/rKf5jmNt/image-100.png" group-title="MUSIC🎶📺/TV Balkan", Top TV (Srbia)
+#EXTINF:-1 tvg-id="TOP.TV.rs" tvg-name="Top TV" tvg-logo="https://i.ibb.co/rKf5jmNt/image-100.png" group-title="MUSIC🎶📺/TV Balkan", Top TV (Serbia)
 http://74.208.199.212:8081/TopTV/live/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Radio S TV" tvg-logo="https://i.ibb.co/3yPKqWqp/image-2025-09-01-T195635-215.png" group-title="MUSIC🎶📺/TV Balkan", Radio S TV (Srbia)
+#EXTINF:-1 tvg-id="" tvg-name="Radio S TV" tvg-logo="https://i.ibb.co/3yPKqWqp/image-2025-09-01-T195635-215.png" group-title="MUSIC🎶📺/TV Balkan", Radio S TV (Serbia)
 https://sradio.ipradio.rs/sradio/radiostv/chunklist_w799893154.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Radio S TV" tvg-logo="https://i.ibb.co/3yPKqWqp/image-2025-09-01-T195635-215.png" group-title="MUSIC🎶📺/TV Balkan", Radio S TV (Srbia)
+#EXTINF:-1 tvg-id="" tvg-name="Radio S TV" tvg-logo="https://i.ibb.co/3yPKqWqp/image-2025-09-01-T195635-215.png" group-title="MUSIC🎶📺/TV Balkan", Radio S TV (Serbia)
 https://sradio.ipradio.rs/sradio/radiostv/chunklist_w666705940.m3u8
-#EXTINF:-1 tvg-id="Hit.FM.radio.rs" tvg-name="Hit FM radio" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Radio Hit FM TV (Srbia)
+#EXTINF:-1 tvg-id="Hit.FM.radio.rs" tvg-name="Hit FM radio" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Radio Hit FM TV (Serbia)
 https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
-#EXTINF:-1 tvg-id="Radio.Karolina.rs" tvg-name="Radio Karolina" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Radio Karolina TV (Srbia)
+#EXTINF:-1 tvg-id="Radio.Karolina.rs" tvg-name="Radio Karolina" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Radio Karolina TV (Serbia)
 https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
-#EXTINF:-1 tvg-id="Radio.Lola.HD.(Radiovizijski)..rs" tvg-name="Radio Lola" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Radio Lola (Srbia)
+#EXTINF:-1 tvg-id="Radio.Lola.HD.(Radiovizijski)..rs" tvg-name="Radio Lola" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Radio Lola (Serbia)
 https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8
-#EXTINF:-1 tvg-id="TDI.radio.rs" tvg-name="TDI Radio TV" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",TDI Radio TV (Srbia)
+#EXTINF:-1 tvg-id="TDI.radio.rs" tvg-name="TDI Radio TV" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",TDI Radio TV (Serbia)
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Merak tv" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Merak tv (Srbia)
+#EXTINF:-1 tvg-id="" tvg-name="Merak tv" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Merak tv (Serbia)
 https://streaming.ataxmedia.com/hls/MerakTV/main_stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Play M" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Play M (Srbia)
+#EXTINF:-1 tvg-id="" tvg-name="Play M" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Play M (Serbia)
 https://streaming.ataxmedia.com/hls/playM/main_stream.m3u8
-#EXTINF:-1 tvg-id="Power.tv.sr" tvg-name="Power tv" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Power tv (Srbia)
+#EXTINF:-1 tvg-id="Power.tv.sr" tvg-name="Power tv" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Power tv (Serbia)
 https://media2.streambrothers.com:1936/8168/8168/playlist.m3u8
-#EXTINF:-1 tvg-id="Power.tv.rs" tvg-name="Power tv" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Power tv (Srbia)
+#EXTINF:-1 tvg-id="Power.tv.rs" tvg-name="Power tv" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Power tv (Serbia)
 https://media2.streambrothers.com:1936/8168/8168/chunklist_w869830387.m3u8
 #EXTINF:-1 tvg-id="BalkanTVSalzburg.at" tvg-name="Balkan TV Salzburg" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Balkan TV Salzburg
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 
@@ -83,6 +83,12 @@ https://mcv2.streams.gr/stream/balkanradiosalzburgtv/index.m3u8
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 #EXTINF:-1 tvg-id="RedMusic.gr@SD" tvg-name="Red Music" tvg-logo="https://i.ibb.co/1Lk8P1x/1-150x150.png" group-title="MUSIC🎶📺/TV Balkan",Red Music (Greek)
 https://fr.crystalweb.net:1936/redmusic/redmusic/playlist.m3u8
+#EXTINF:-1 tvg-id="MadWorld.gr" tvg-name="Mad World" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/0d/Mad_world.jpg" group-title="MUSIC🎶📺/TV Balkan",Mad World (Greek)
+https://ellastvmax.gotdns.com/freetv/madworldtv/index.m3u8
+#EXTINF:-1 tvg-id="MessatidaTV.gr" tvg-name="Messatida TV" tvg-logo="https://i.imgur.com/WEYrIrC.png" group-title="MUSIC🎶📺/TV Balkan",Messatida TV (Greek)
+https://rtmp.streams.ovh:8081/mtv/index.m3u8
+#EXTINF:-1 tvg-id="PlayTV.gr" tvg-name="Play TV" tvg-logo="https://i.imgur.com/JWFOYuD.png" group-title="MUSIC🎶📺/TV Balkan",Play TV (Greek) 
+http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Tele 7 music" tvg-logo="https://i.postimg.cc/FRvDdjTv/image-2025-07-10-T180555-865.png" group-title="MUSIC🎶📺/TV Balkan", Tele 7 music (Romania)
 https://live.tele7music.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="EMITV.ro" tvg-name="EMI TV" tvg-logo="https://i.imgur.com/B5zssCz.png" group-title="MUSIC🎶📺/TV Balkan",Emi TV (ROMANIA)
@@ -108,6 +114,9 @@ https://zecetv.ilink.ro:8088/hls/live.m3u8
 https://tezaurtv.md/stream/index.m3u8
 #EXTINF:-1 tvg-id="AlbKanaleMusicTV.al@SD" tvg-name="AlbKanale Music TV" tvg-logo="https://i.imgur.com/JdKxscs.png" group-title="MUSIC🎶📺/TV Balkan",AlbKanale Music TV 
 https://albportal.net/amusic.m3u8
+#EXTINF:-1 tvg-id="ZICOTV.rs" tvg-name="ZICO TV" tvg-logo="https://i.imgur.com/8wbTnNW.png" group-title="MUSIC🎶📺/TV Balkan",ZICO TV (Kosovs)
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
+
 
 
 
@@ -124,6 +133,9 @@ https://streaming.ataxmedia.com/hls/reverbE/main_stream.m3u8
 http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DanceHits80" tvg-logo="https://i.imgur.com/uMw3kks.png" group-title="DANCE🎶/Music TV",Dance Hits 80 (Russian)
 http://dancehits80.denvs.ru:8080/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="DANCE🎶/Music TV",VIVA Russia HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=J0Mi7vm5gFk8pcYdqRt8BA&e=2085334788&scheme=https
 #EXTINF:-1 tvg-id="Deejay.TV.ch" tvg-name="Deejay TV" tvg-logo="https://i.imgur.com/rlaKH6k.png" tvg-id="DeejayTV.it" group-title="DANCE🎶/Music TV",Deejay TV (Italy)
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="V2 Beat TV" tvg-logo="" group-title="DANCE🎶/Music TV",V2 Beat TV (Italy)
@@ -304,10 +316,16 @@ https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=yQ
 
 #EXTINF:-1 tvg-id="HitradioO3.at@SD" tvg-name="Hitradio O3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Hitradio_%C3%963.svg/960px-Hitradio_%C3%963.svg.png" group-title="MUSIC🎵📻/RADIO+",Hitradio O3 (Austria)
 https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd
+#EXTINF:-1 tvg-id="RadioPilatusTV.ch" tvg-name="Radio Pilatus TV" tvg-logo="https://i.imgur.com/VY651sS.png" group-title="MUSIC🎵📻/RADIO+",Radio Pilatus TV (SWITZ)
+https://cdnapisec.kaltura.com/p/1719221/sp/0/playManifest/entryId/1_93oq3ygk/format/mpegdash/protocol/https/manifest.mpd
 #EXTINF:-1 tvg-id="RTLGold.lu@SD" tvg-name="RTL Gold" tvg-logo="https://i.imgur.com/LzHQoUv.png" group-title="MUSIC🎵📻/RADIO+",RTL Gold (Luxembourg)
 https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8
 #EXTINF:-1 tvg-id="TodayRadio.lu@SD" tvg-name="RTL Today Radio" tvg-logo="https://i.imgur.com/O1c6wpt.png" group-title="MUSIC🎵📻/RADIO+",RTL Today Radio (Luxembourg)
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
+#EXTINF:-1 tvg-id="eldoTV.lu" tvg-name="eldo TV" tvg-logo="https://i.imgur.com/vCMQLlt.png" group-title="MUSIC🎵📻/RADIO+",Radio Eldo TV (Luxembourg)
+https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8
+#EXTINF:-1 tvg-id="BelRTL.be" tvg-name="Bel RTL" tvg-logo="https://i.imgur.com/0DUprIW.png" group-title="MUSIC🎵📻/RADIO+",Bel RTL (Belgium)
+https://live-belrtl.digiteka.com/1371521234/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio 80 tv" tvg-logo="" group-title="MUSIC🎵📻/RADIO+",Radio 80 tv (ITALY)
 https://str46.fluid.stream/Radio80TV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio WOW TV" tvg-logo="" group-title="MUSIC🎵📻/RADIO+",Radio WOW TV (ITALY)
@@ -324,8 +342,16 @@ https://tvd-rtr99.fluid.stream/RTR99TV/livestream/playlist.m3u8
 https://cp1.server89.com:19360/radiostudioonelive/radiostudioonelive.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Radio Paestum TV" tvg-logo="" group-title="MUSIC🎵📻/RADIO+",Radio Paestum TV (ITALY)
 https://radiopaestum.no-ip.biz:8443/hls/mystream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Standby TV" tvg-logo="" group-title="MUSIC🎵📻/RADIO+",Standby TV (ITALY)
+#EXTINF:-1 tvg-id="" tvg-name="Standby TV" tvg-logo="" group-title="MUSIC🎵📻/RADIO+",Standby TV (ITALY)    
 https://5926fc9c7c5b2.streamlock.net:443/standbytv/standbytv/playlist.m3u8
+#EXTINF:-1 tvg-id="Radio10.nl" tvg-name="Radio 10" tvg-logo="https://i.imgur.com/2oGtj7r.png" group-title="MUSIC🎵📻/RADIO+",Radio 10 (Netherlands)
+https://radio10.prd1.talpatvcdn.nl/2b725bc7c93f477eaf0e43955ea8a6c1/index.m3u8
+#EXTINF:-1 tvg-id="RadioAalsmeerTV.nl" tvg-name="Radio Aalsmeer TV" tvg-logo="https://i.imgur.com/SYzjLlI.png" group-title="MUSIC🎵📻/RADIO+",Radio Aalsmeer TV (Netherlands)
+https://radioaalsmeer.nl/live-stream/tv.m3u8
+#EXTINF:-1 tvg-id="FeelGoodTV.nl" tvg-name="Feel Good TV" tvg-logo="https://i.imgur.com/qvs1BKr.png" group-title="MUSIC🎵📻/RADIO+",Feel Good TV (Netherlands)
+https://highvolume02.streampartner.nl/feel_good_radio_1/feel_good_radio_1/playlist.m3u8
+#EXTINF:-1 tvg-id="BEATTV.nl" tvg-name="BEATTV" tvg-logo="https://i.imgur.com/egK33Dj.png" group-title="MUSIC🎵📻/RADIO+",BEATTV (Netherlands)
+https://tv.beatfm.nl/live.m3u8
 #EXTINF:-1 tvg-id="HeartRadioAruba.aw" tvg-name="Heart Radio Aruba" tvg-logo="https://i.imgur.com/MKZCskA.png" group-title="MUSIC🎵📻/RADIO+",Heart Radio Aruba  (Aruba)
 https://live2.tensila.com/heart-v-1.heartar/hls/master.m3u8
 #EXTINF:-1 tvg-id="X1027FM.aw" tvg-name="X 102.7 FM" tvg-logo="https://i.imgur.com/28b810Y.png" group-title="MUSIC🎵📻/RADIO+",X 102.7 FM  (Aruba)
@@ -365,7 +391,7 @@ https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
 https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Escuchame Radio Tv" tvg-logo="" group-title="MUSIC🎶📺/TV CHRISTIAN",Escuchame Radio Tv (Columbia)
 https://stmv1.transmissaodigital.com/pedro9800/pedro9800/playlist.m3u8
-#EXTINF:-1 tvg-id="plex.tv.XITE.Gospel.plex" tvg-name="XITE Gospel" tvg-logo="" group-title="MUSIC🎶📺/TV CHRISTIAN",XITE Gospel (Holand)
+#EXTINF:-1 tvg-id="plex.tv.XITE.Gospel.plex" tvg-name="XITE Gospel" tvg-logo="" group-title="MUSIC🎶📺/TV CHRISTIAN",XITE Gospel (Netherlands)
 https://jmp2.uk/plu-623b93628e6ded0007337d4d.m3u8
 
 
@@ -388,9 +414,9 @@ http://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Vintage Radio Tv" tvg-logo="https://i.imgur.com/n3LtBNT.jpg" tvg-country="IT" group-title="MUSIC🎶📺/TV CLASSIC",Vintage Radio Tv (Switzerland)
 https://5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8
-#EXTINF:-1 tvg-id="192TV.nl" tvg-name="192 TV" tvg-logo="https://i.ibb.co/qMDSNJBn/image-34.png" group-title="MUSIC🎶📺/TV CLASSIC",192 TV (Holand)
+#EXTINF:-1 tvg-id="192TV.nl" tvg-name="192 TV" tvg-logo="https://i.ibb.co/qMDSNJBn/image-34.png" group-title="MUSIC🎶📺/TV CLASSIC",192 TV (Netherlands)
 http://mains.services/live/0228902066/tc674KJ3du/32a51781-cb84-4c43-a07c-9245066fa8b2.m3u
-#EXTINF:-1 tvg-id="XITE.Hits.DUMMY.us" tvg-name="XITE Hits" tvg-logo="https://i.ibb.co/p88DV2y/resize.png" group-title="MUSIC🎶📺/TV CLASSIC",XITE Hits (Holand)
+#EXTINF:-1 tvg-id="XITE.Hits.DUMMY.us" tvg-name="XITE Hits" tvg-logo="https://i.ibb.co/p88DV2y/resize.png" group-title="MUSIC🎶📺/TV CLASSIC",XITE Hits (Netherlands)
 https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8?ads.did=%7BPSID%7D&ads.dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.tc_string=%7BTC_STRING%7D&ads.coppa=0
 #EXTINF:-1 tvg-id="" tvg-name="RTL 102.5 Best" tvg-logo="" group-title="MUSIC🎶📺/TV CLASSIC",RTL 102.5 Best (Italy)
 https://streamcdng2-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/chunklist_b3256000.m3u8
@@ -460,6 +486,10 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/mas
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="IQChannel.cr@SD" tvg-name="IQ Channel" tvg-logo="https://i.imgur.com/hwuaomt.png" group-title="MUSIC🎶📺/TV CLASSIC",IQ Channel (Costa Rica)
 https://rtmp.info/iqtv/envivo/playlist.m3u8
+#EXTINF:-1 tvg-id="VideoTourChannel.cr@SD" tvg-logo="https://i.imgur.com/zEi8eMC.png" group-title="MUSIC🎶📺/TV CLASSIC",Video Tour Channel (Costa Rica)
+https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
+#EXTINF:-1 tvg-id="VintageMusic.cr@SD" tvg-logo="https://i.imgur.com/KImqYnN.jpeg" group-title="MUSIC🎶📺/TV CLASSIC",Vintage Music (Costa Rica)
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Spektra TV" tvg-logo="https://i.ibb.co/9kQrhMZj/image-38.png" group-title="MUSIC🎶📺/TV CLASSIC",Spektra TV (Peru)
 https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="MUSIC🎶📺/TV CLASSIC", WOX TV (Peru)
@@ -476,6 +506,13 @@ https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 https://vdochile.com:3864/stream/play.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Top New Radio" tvg-logo="https://cdn.m3u.cl/logo/973_Top_New_Radio.png" group-title="MUSIC🎶📺/TV CLASSIC", Top New Radio (Chile)
 https://5ff3d9babae13.streamlock.net:443/dxwdsmgesp/dxwdsmgesp/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="VClassicTV.cl@SD" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="MUSIC🎶📺/TV CLASSIC",V Classic TV (Chile)
+https://5eaccbab48461.streamlock.net:1936/8264/8264/playlist.m3u8
+#EXTINF:-1 tvg-id="VClassicTVTropical.cl@SD" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="MUSIC🎶📺/TV CLASSIC",V Classic TV Tropical (Chile)
+https://5eaccbab48461.streamlock.net:1936/8076/8076/playlist.m3u8
+#EXTINF:-1 tvg-id="VClassicTVLatino.cl@SD" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="MUSIC🎶📺/TV CLASSIC",V Classic TV Latino (Chile)
+https://5eaccbab48461.streamlock.net:1936/8260/8260/playlist.m3u8
+
 
 
 
@@ -520,9 +557,9 @@ https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8
 https://hls.showfer.com/live/SOE9P/Nashville_Country_TV/airy.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.ibb.co/N65pQxzK/image-22.png" group-title="MUSIC🎶📺/TV COUNTRY", ACN American Country Network (USA)
 https://amg16902-amg16902c1-lightcast-worldwide-2931.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg16902-americancountrynetworkfast-acnota-lightcastworldwide/cb573d17796c628f84c83878d2f54782847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a9724cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7a9b458118d3aa5b20148967c40fa83439fd501e984d60d8340d720a411c8c1f4898142828cbc599506e6274759326da68e789ecc2fdbb0f1481ab2310b490b5bf2b18aa42156ee46474fb6f8cfaf778d70a4e875db2d5ddc019c5cca259867d84bcda146b4b9abcc180e76a5c7556228b5ebb498e27b30b26bb4a3ead33e7090e011371db907b1232f2bdefec40494c267f5dc42d5ee3e775fc19556d599bb879dfce700c97d9890a5c06d1a192e5356df5ffbcc358a79d828aecb4077084e15f5ce57c7de8b5d616419d5850880496fd3b28a87cc403ccf6e095f9a07b33e2879df3d6f2697479f9b387fc72f09f75d579d7114a213b1ee1ee5cdab8d96a6c4a4a56bd32d899c19c0f707a51f53336092c15c94c1d11faa8a471e3978b92b8c265e90056134e9fb8ddfd65a2e454b7fa698fa908544baf4a81d181a81723069625a77c441befdbc7191cf4d4ef2bb8c290d0b3c03736ea61e7d1002b7dbb880c8fccf56a06cd2c3f83415f63809b21e0a3c67dfba8c16a8761b3e326a8901604caa141a6cded598b5d7d0358eab6da46e364f23dda6430849736373069ea76dd575eb8752ecc89d129fb9cd5a6ead088e2d5cdedcd567fdada6c24c049fe3173a6f85dc2ac03c7c93439a7bc6823e88f066071a3d52418ddb07a811ea89e8b241f01ba4410771fd6bfbcdb3c1b14862a7c01a7d6373167d197579230bb4dfaf142373feb32ae31dabab62a04c503c28549ce5245b95e363138c3f1d31f0f62bea5c1af9bcac869bd525a53ea17c86b17fb17bfd8576/156/640x360_954628/index.m3u8
-#EXTINF:-1 channel-id="SamsungTVPlus-USBD3300011UT" tvg-name="XITE Classic Country" tvg-id="USBD3300011UT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300011UT_20240716T002641SQUARE.png" group-title="MUSIC🎶📺/TV COUNTRY",XITE Classic Country (Holand)
+#EXTINF:-1 channel-id="SamsungTVPlus-USBD3300011UT" tvg-name="XITE Classic Country" tvg-id="USBD3300011UT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300011UT_20240716T002641SQUARE.png" group-title="MUSIC🎶📺/TV COUNTRY",XITE Classic Country (Netherlands)
 https://d2xm7fwgbakh1x.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ltmgkaa20sgt9/XITE_Countrys_Finest.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.service_id=CABD1200023UJ
-#EXTINF:-1 channel-id="SamsungTVPlus-USBD3300006O3" tvg-name="XITE Country Today" tvg-id="USBD3300006O3" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300006O3_20240716T002639SQUARE.png" group-title="MUSIC🎶📺/TV COUNTRY" tvg-chno="4328",XITE Country Today (Holand)
+#EXTINF:-1 channel-id="SamsungTVPlus-USBD3300006O3" tvg-name="XITE Country Today" tvg-id="USBD3300006O3" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300006O3_20240716T002639SQUARE.png" group-title="MUSIC🎶📺/TV COUNTRY" tvg-chno="4328",XITE Country Today (Netherlands)
 https://d1m3fs719k0oep.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-tno3apyunf3ts/XITE_Country_Today.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=%7BAFSDK_VALUE%7D&ads.service_id=CABD120001993
 #EXTINF:-1 tvg-id="SmashCountryTV.mt" tvg-name="Smash Country TV" tvg-logo="https://i.imgur.com/Yg6ZWKu.png" group-title="MUSIC🎶📺/TV COUNTRY",Smash Country TV (Malta)
 https://stream.smashmalta.com/live/webplayermt/livestream/11.m3u8
@@ -543,12 +580,34 @@ https://gizmo2.cloudserver.nz/hls/bigrig.m3u8
 https://dash2.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Euro Indie Music" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Euro Indie Music (IT - International)
 https://57068da1deb21.streamlock.net/euroindiemusic/euroindiemusic/chunklist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="XPTV POP WORLD" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",XPTV POP WORLD (UK)
+#EXTINF:-1 tvg-id="" tvg-name="POP WORLD TV" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",POP WORLD TV (UK)
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 #EXTINF:-1 tvg-id="MyJamMusicTV.us" tvg-name="My Jam Music TV" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",My Jam Music TV  (Airy TV) USA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
 https://hls.showfer.com/live/tZrxY/My_Jam_Music/Airy.m3u8
+#EXTINF:-1 tvg-id="CaliforniaMusicChannel.us@SD" tvg-logo="https://i.imgur.com/FyNot5W.png" group-title="MUSIC🎶📺/TV MIX",California Music Channel (USA)
+https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="VideoMixTV.us@SD" tvg-logo="https://i.imgur.com/nyLrIPP.png" group-title="MUSIC🎶📺/TV MIX",Video Mix TV (USA)
+https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
+#EXTINF:-1 tvg-id="TVM3.ch" tvg-name="TVM 3" tvg-logo="https://i.imgur.com/zNJlFMg.png" group-title="MUSIC🎶📺/TV MIX",TVM 3 (Switzerland)
+https://edge11.vedge.infomaniak.com/livecast/ik:tvm3/master.m3u8
+#EXTINF:-1 tvg-id="OxygenMusic.hu" tvg-name="Oxygen Music" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" group-title="MUSIC🎶📺/TV MIX",Oxygen Music (Hungary)
+https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
+#EXTINF:-1 tvg-id="SENZI.cz" tvg-name="Senzi" tvg-logo="https://i.imgur.com/1qJMmBu.png" group-title="MUSIC🎶📺/TV MIX",Senzi (Slovakia)
+http://lb.streaming.sk/senzi/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TV538.nl" tvg-name="TV 538" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7a/TV-538-RGB_new.png" group-title="MUSIC🎶📺/TV MIX",TV 538 (Netherlands)
+https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8
+#EXTINF:-1 tvg-id="RadioNLTV.nl" tvg-name="RadioNL TV" tvg-logo="https://i.imgur.com/TVaMJYB.png" group-title="MUSIC🎶📺/TV MIX",RadioNL TV (Netherlands)
+https://tv03.cdn.snkmedia.nl/radionltv/master.m3u8
+#EXTINF:-1 tvg-id="GORTV.nl" tvg-name="GO-RTV" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",GO-RTV (Netherlands)
+https://stream.rtvgemeente-oldambt.nl/hls/rtvgo/index.m3u8
+#EXTINF:-1 tvg-id="SaltoBrasaMusic.nl" tvg-name="Salto Brasa Music" tvg-logo="https://i.vimeocdn.com/portrait/31947989_640x640" group-title="MUSIC🎶📺/TV MIX",Salto Brasa Music (Netherlands)
+https://live.salto.nl/hls/sotv1_high.m3u8
+#EXTINF:-1 tvg-id="RadioContact.be" tvg-name="Radio Contact" tvg-logo="https://i.imgur.com/32mmGvB.png" group-title="MUSIC🎶📺/TV MIX",Radio Contact  (Belgium)
+https://live-radiocontact.digiteka.com/1564284079/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="P2MTV.fr@SD" tvg-logo="https://i.imgur.com/TrecSeG.png" group-title="MUSIC🎶📺/TV MIX",P2M TV (France)
+https://vdo2.pro-fhi.net:3207/stream/play.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="DBM TV" tvg-logo="https://i.ibb.co/KpfrT3RY/image-27.png" group-title="MUSIC🎶📺/TV MIX",DBM TV (France)
 http://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ClassicArtsShowcase.us@SD" tvg-name="Classic Arts Showcase" tvg-logo="https://i.imgur.com/M6FFkc3.png" group-title="MUSIC🎶📺/TV MIX",Classic Arts Showcase (USA)
@@ -559,8 +618,10 @@ http://mains.services/live/0228902066/tc674KJ3du/e4466204-f15f-49ba-bd49-a6ad0c3
 http://mains.services/live/0228902066/tc674KJ3du/b17e4a68-9ec0-4292-a26d-d1dfb25ddfa7.m3u
 #EXTINF:-1 tvg-id="" tvg-name="TMA" tvg-logo="https://i.ibb.co/bgTfXGpx/image-62.png" group-title="MUSIC🎶📺/TV MIX", TMA (Caribi)
 http://hls.tmacaraibes.com/live/index.m3u8
-#EXTINF:-1 tvg-id="SLAM!TV.nl" tvg-name="SLAM!" tvg-logo="https://i.ibb.co/ynfwKgGk/image-58.png" group-title="MUSIC🎶📺/TV MIX",SLAM! (Holand)
+#EXTINF:-1 tvg-id="SLAM!TV.nl" tvg-name="SLAM!" tvg-logo="https://i.ibb.co/ynfwKgGk/image-58.png" group-title="MUSIC🎶📺/TV MIX",SLAM! (Netherlands)
 http://mains.services/live/0228902066/tc674KJ3du/28d8827c-43dc-424d-84c5-d8092329f6a1.m3u
+#EXTINF:-1 tvg-id="ScorchTV.tt@SD" tvg-logo="https://i.imgur.com/CNszwj1.png" group-title="MUSIC🎶📺/TV MIX",Scorch TV (Trinidad and Tobago)
+https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BOKTV.za@SD" tvg-name="BOKTV" tvg-logo="https://i.imgur.com/mcNjuuO.png" group-title="MUSIC🎶📺/TV MIX",BOKTV (United African Republic) 
 https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
 #EXTINF:-1 tvg-id="AfrobeatTVEntertainment.uk" tvg-name="Afrobeats" tvg-logo="https://i.imgur.com/232ndRK.png" group-title="MUSIC🎶📺/TV MIX",Afrobeats (UK)
@@ -569,20 +630,52 @@ https://stream.ecable.tv/afrobeats/index.m3u8
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
 #EXTINF:-1 tvg-id="HitFM.md" tvg-name="Hit FM" tvg-logo="https://i.imgur.com/QwqM5j6.png" group-title="MUSIC🎶📺/TV MIX",Hit FM (Moldova)
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
-#EXTINF:-1 tvg-id="HypeVisualRadio.nl@SD" tvg-name="Hype Visual Radio" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png" group-title="MUSIC🎶📺/TV MIX",Hype Visual Radio (Holand)
+#EXTINF:-1 tvg-id="HypeVisualRadio.nl@SD" tvg-name="Hype Visual Radio" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png" group-title="MUSIC🎶📺/TV MIX",Hype Visual Radio (Netherlands)
 https://stream.hyperadio.nl/tv/master.m3u8
 #EXTINF:-1 tvg-id="Muzvar.ua@SD" tvg-name="Muzvar" tvg-logo="https://i.imgur.com/Klu5k9U.png" group-title="MUSIC🎶📺/TV MIX",Muzvar (1080p) (ua)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="NASHEMusic.ua@SD" tvg-name="NASHE Music" tvg-logo="https://i.imgur.com/ienkbOc.png" group-title="MUSIC🎶📺/TV MIX",NASHE Music (720p) (ua)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Fresh TV (Russian)
-https://freshtv-live.ru/FreshTV/tracks-v1a1/index.m3u8?token=livestream
+#EXTINF:-1 tvg-id="MegogoMusic.ua@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/MEGOGO_Music_%28%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%29.png" http-user-agent="curl/8.16.0" group-title="MUSIC🎶📺/TV MIX",Megogo Music (ua)
+#EXTVLCOPT:http-user-agent=curl/8.16.0
+https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",1 TV Belarus
 http://rtmp.one.by:1300
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",1 TV Russian
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",1 TV Russian 
 http://rtmp.one.by:2300
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",МУЗАЧ - Музыкальные клипы без перерыва (Russian)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=2-xDSJEAGijzmyPSWU1t3g&e=2092946466&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",ШАНСОН ТВ (Russian)
+https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",FON MUSIC (Russian)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=xbnJpjmyDkmhvfNHyNxtfQ&e=2085334574&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Музыка Мода ТВ (Russian)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=55L8xIsMiCtJ3AZ5_3Ut7g&e=2085341183&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Fresh TV (Russian)
+https://freshtv-live.ru/FreshTV/tracks-v1a1/index.m3u8?token=livestream
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",телеканала РУ ТВ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=r1nRT2MZTvfChs9OVgQmdA&e=2092058804&scheme=https
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Жар Птица (Russian)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=3c1OieCMOiM-k4_vXaKOlQ&e=2086032810&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",TMF (Russian)
 https://tmf-rus.ru/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Музыка 1 International" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Музыка 1 International (Russian)
+http://kino-1.catcast.tv/content/37745/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Музыка 2 International" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Музыка 2 International (Russian)
+http://kino-1.catcast.tv/content/37742/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Музыка Кино International" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",Музыка Кино International (Russian)
+http://kino-1.catcast.tv/content/37739/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Страна FM" tvg-logo="https://i.ibb.co/HTxzZ5cg/image-2025-09-21-T113944-690.png" group-title="MUSIC🎶📺/TV MIX", Страна FM (Russian)
+http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bridge TV" tvg-logo="" group-title="MUSIC🎶📺/TV MIX", Bridge TV (Russian)
+https://flussonic.mkpnet.ru/tv-ceaa6aa3cc1ea359/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ты супер !" tvg-logo="https://i.ibb.co/CpYZFf54/image-38.png" group-title="MUSIC🎶📺/TV MIX", Ты супер ! (Russian)
+https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV MIX",
 
 
@@ -711,6 +804,14 @@ https://cloudvideo.servers10.com:8081/8016/index.m3u8
 https://hdbox.chunklistv.com/live?stream=megabox
 #EXTINF:-1 tvg-id="FarraPlay.py@SD" tvg-name="Farra Play" tvg-logo="https://i.imgur.com/bXWzstH.png" group-title="MUSIC🎶📺/TV LATINO",Farra Play (Paraguay)
 http://159.203.148.226/live/farra.m3u8
+#EXTINF:-1 tvg-id="TropicalMoonSalsaTV.pa" tvg-name="Tropical Moon Salsa TV" tvg-logo="https://i.imgur.com/jL1kLyS.png" group-title="MUSIC🎶📺/TV LATINO",Tropical Moon Salsa TV (Panama)
+https://sistemastr.tropicalmoonmedia.com/live/53179A136A04903B3483D9CF8680DA9B/1.m3u8
+#EXTINF:-1 tvg-id="CorazonTV.pa" tvg-name="Corazon TV" tvg-logo="https://i.imgur.com/HVdbXku.png" group-title="MUSIC🎶📺/TV LATINO",Corazon TV (Panama)
+https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/12.m3u8
+#EXTINF:-1 tvg-id="Mas23TV.pa@SD" tvg-logo="https://i.imgur.com/y0h8dlX.png" group-title="MUSIC🎶📺/TV LATINO",Mas 23 TV (Panama)
+https://movil.ejeserver.com/live/mas23tv.m3u8
+#EXTINF:-1 tvg-id="Planet1009FM.pa@SD" tvg-logo="https://i.imgur.com/8ZIBs8l.png" group-title="MUSIC🎶📺/TV LATINO",Planet 100.9 FM (Panama)
+https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rede Gostei Pop Tv" tvg-logo="" group-title="MUSIC🎶📺/TV LATINO",Rede Gostei Pop Tv (Brazil)
 https://video03.logicahost.com.br/redegostei/redegostei/playlist.m3u8
 #EXTINF:-1 tvg-id="MasFM.ar@SD" tvg-name="Más FM 95.9" tvg-logo="https://i.imgur.com/TJ4gWQM.png" group-title="MUSIC🎶📺/TV LATINO",Más FM 95.9 (Aruba)
@@ -731,13 +832,14 @@ https://sincerecloud.stream/loadbalancer/public/wEvdVHAM.m3u8
 
 
 
-
 #EXTINF:-1 tvg-id="LINETV.tr" tvg-name="line tv" tvg-logo="" group-title="MUSIC🎶📺/TV ASIA",line tv (Turk)
 https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="DREAM.TÜRK.TV.tr" tvg-name="Dream Türk" tvg-logo="https://i.imgur.com/vJ8VaZi.png" group-title="MUSIC🎶📺/TV ASIA",Dream Türk (Turk)
 https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 #EXTINF:-1 tvg-id="TRT.MÜZİK.tr" tvg-name="TRT Müzik" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="MUSIC🎶📺/TV ASIA",TRT Müzik (Turk)
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="MedMuzik.tr" tvg-name="Med Muzik" tvg-logo="https://i.imgur.com/gtUFmCD.png" group-title="MUSIC🎶📺/TV ASIA",Med Muzik (Turk)
+http://54.36.110.140/live3/live3.m3u8
 #EXTINF:-1 tvg-id="AghaniAghaniTV.lb" tvg-name="Aghani Aghani TV" tvg-logo="https://i.imgur.com/o6HSfNg.png" group-title="MUSIC🎶📺/TV ASIA",Aghani Aghani TV (Livan)
 https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 #EXTINF:-1 tvg-id="NavahangTV.fi@SD" tvg-name="Navahang" tvg-logo="https://i.imgur.com/YteKXJy.png" group-title="MUSIC🎶📺/TV ASIA",Navahang TV (Iran)
@@ -746,14 +848,31 @@ https://hls.navahang.live/hls/stream.m3u8
 https://hls.avang.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4Music.fr@SD" tvg-name="Persiana Music" tvg-logo="" group-title="MUSIC🎶📺/TV ASIA",Persiana Music (Iran)
 https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV ASIA",Persiana Nostalgia (Iran)
+https://noshls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV ASIA",Persiana SetMix (Iran)
+https://setmixhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV ASIA",Persiana Rap (Iran)
+https://raphls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PersianaVibe.fr@HD" tvg-logo="" group-title="MUSIC🎶📺/TV ASIA",Persiana Vibe (Iran)
+https://raphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ayaz TV" tvg-logo="https://i.ibb.co/2Y5fdTp6/image-86.png" group-title="MUSIC🎶📺/TV ASIA", Ayaz TV (Iran)
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 tvg-id="PMC.ae@SD" tvg-logo="https://i.imgur.com/AbrHI7K.png" group-title="MUSIC🎶📺/TV ASIA",PMC (ae)
+https://pmchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PMCRoyale.ae@SD" tvg-logo="" group-title="MUSIC🎶📺/TV ASIA",PMC Royale (ae)
+https://pmcrohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="KpopMix.ar@SD" tvg-logo="https://tvomix.com/Logos/Kpopmix.png" group-title="MUSIC🎶📺/TV ASIA",Kpop Mix (720p)
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
-#EXTINF:-1 tvg-id="plex.tv.Today`s.K-Pop.plex" tvg-name="K-POP by CJ ENM" tvg-logo="https://i.postimg.cc/26KqyxYc/image-32.png" group-title="MUSIC🎶📺/TV ASIA", K-POP by CJ ENM
-https://d3kmrn2mstrnk5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ppcp3lxg7oer/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=US39000038W
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV ASIA",МАЙДАН ТВ (Russia - Tatarstan)
+https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV ASIA",Восток ТВ (Russia - Tatarstan...)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/69c54c756c1d5e789c489398a8725835/index.m3u8?s=BV938_VaSIM9zOggQaUVjQ&e=2092058631&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="Arm Music" tvg-logo="https://i.ibb.co/7dq1B22D/image-47.png" group-title="MUSIC🎶📺/TV ASIA",Arm Music
 http://livestream.usatv.com/hls/m3u8/ArmMusicHD.m3u8
+#EXTINF:-1 tvg-id="plex.tv.Today`s.K-Pop.plex" tvg-name="K-POP by CJ ENM" tvg-logo="https://i.postimg.cc/26KqyxYc/image-32.png" group-title="MUSIC🎶📺/TV ASIA", K-POP by CJ ENM
+https://d3kmrn2mstrnk5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ppcp3lxg7oer/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=US39000038W
 #EXTINF:-1 tvg-id="ZOOM.in" tvg-name="Zoom" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png" group-title="MUSIC🎶📺/TV ASIA",Zoom (India)
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-id="YRF.Music.distro" tvg-name="YRF Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/YRF_Music.png" group-title="MUSIC🎶📺/TV ASIA",YRF Music (India)
@@ -997,7 +1116,7 @@ https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlists.m3u8
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerLove.tr@SD" tvg-name="Power Love" tvg-logo="https://i.imgur.com/0RzUswR.png" group-title="MUSIC🎶📺/POWER TV TURK",Power Love (1080p)
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-name="PowerTurk TV" tvg-logo="https://i.imgur.com/9OPoXQG.png" group-title="MUSIC🎶📺/POWER TV TURK",PowerTurk TV
+#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-name="PowerTurk TV" tvg-logo="https://i.imgur.com/9OPoXQG.png" group-title="MUSIC🎶📺/POWER TV TURK",Power Turk TV
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8
 #EXTINF:-1 tvg-id="PowerTurkAkustik.tr@SD" tvg-name="Power Türk Akustik" tvg-logo="https://i.imgur.com/driabBO.png" group-title="MUSIC🎶📺/POWER TV TURK",Power Türk Akustik (1080p)
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
@@ -1060,11 +1179,11 @@ https://stream.4fun.tv:8888/hls/4f.m3u8
 http://mains.services/live/0228902066/tc674KJ3du/a8d19b65-7fab-4e48-9b91-46a325ae3adf.m3u
 #EXTINF:-1 tvg-id="4FUN.KIDS.pl" tvg-name="4FUN Kids" tvg-logo="https://i.ibb.co/YFg4sBn3/image-93.png" group-title="MUSIC🎶📺/TV PACK",4FUN Kids (Poland)
 https://stream.4fun.tv:8888/hls/4fk.m3u8
-#EXTINF:-1 tvg-id="BarazaTV.gr@SD" tvg-name="Baraza TV" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="MUSIC🎶📺/TV PACK",Baraza TV (Greek)
+#EXTINF:-1 tvg-id="BarazaTV.gr@SD" tvg-name="Baraza TV" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="MUSIC🎶📺/TV PACK",Baraza TV Greek Music Hits (Greek)
 https://eco.streams.ovh:8081/barazatv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BarazaTVDeepHouse.gr@SD" tvg-name="Baraza TV Deep House" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="MUSIC🎶📺/TV PACK",Baraza TV Deep House (Greek)
 https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8
-#EXTINF:-1 tvg-id="BarazaTVRelaxing.gr@SD" tvg-name="Baraza TV Relaxing" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="MUSIC🎶📺/TV PACK",Baraza TV Relaxing (Greek)
+#EXTINF:-1 tvg-id="BarazaTVRelaxing.gr@SD" tvg-name="Baraza TV Relaxing" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="MUSIC🎶📺/TV PACK",Baraza TV Music 80 (Greek)
 https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Baraza Music TV DJ" tvg-logo="https://i.imgur.com/TZ1unwF.png" group-title="MUSIC🎶📺/TV PACK",Baraza MusicTV TV DJ (Greek)
 https://gra1.crystalweb.net:1936/barazadjmusic/barazadjmusic/playlist.m3u8
@@ -1169,6 +1288,9 @@ http://iptv.prosto.tv:7000/ch329/video.m3u8
 http://iptv.prosto.tv:7000/ch330/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Джунгли" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00513.jpg" group-title="MUSIC🎶📺/TV RELAX",Джунгли
 http://iptv.prosto.tv:7000/ch339/video.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV RELAX",Телеканал HHQ – Исследуем мир вместе (RUSSIAN)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/2d7fa51716500fba52586d594201777f/index.m3u8?s=d2EYesv-3TVuNsfqvwREiQ&e=2085342514&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="Loupe Art + Music" tvg-logo="https://epg.sam.stingray.com/IMAGE/LOUPE-001/lg-direct/Channel_Logo_506x200.png" group-title="MUSIC🎶📺/TV RELAX", Loupe Art + Music
 https://lotus.stingray.com/ads/loupe-loupe001-montreal/lgchannels/master.m3u8?ads.ip=[IP]&ads.ua=[UA]&ads.targetad=[TARGETAD_ALLOWED]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.deviceid=[DEVICE_ID]&ads.gdprconsent=[GDPR_CONSENT]&ads.gdpr=[GDPR]&ads.usprivacy=[US_PRIVACY]&ads.lat=[LMT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.ifatype=[IFA_TYPE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.ifa=[IFA]&ads.lmt=[LMT]&ads.dns=[DNS]&ads.nonce=[NONCE]
 #EXTINF:-1 tvg-id="" tvg-name="Serial" tvg-logo="" group-title="MUSIC🎶📺/TV RELAX",Serial
@@ -1217,7 +1339,7 @@ https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HL
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
 #EXTINF:-1 tvg-id="" tvg-name="Fashion One" tvg-logo="" group-title="MUSIC🎶📺/TV RELAXX",Fashion One (USA)
 http://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
-#EXTINF:-1 tvg-id="FashionBox.HD.cz" tvg-name="Fashion Box" tvg-logo="" group-title="MUSIC🎶📺/TV RELAXX",Fashion Box (HOLAND)
+#EXTINF:-1 tvg-id="FashionBox.HD.cz" tvg-name="Fashion Box" tvg-logo="" group-title="MUSIC🎶📺/TV RELAXX",Fashion Box (Netherlands)
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="GlobalFashionChannel.us@SD" tvg-name="Global Fashion Channel" tvg-logo="https://i.imgur.com/s4eGYEP.jpg" group-title="MUSIC🎶📺/TV RELAXX",Global Fashion Channel (GERMANY)
 https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
@@ -1342,10 +1464,20 @@ http://49.0.64.96:8007/M2ROCK
 
 
 
+
+
 #EXTINF:-1 tvg-id="Live7TV.bg" tvg-name="Live 7 TV" tvg-logo="https://i.imgur.com/1VIWMNy.png" group-title="BONUS🎶📺/TV", Live 7 TV (Bulgaria)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.live7.tv/
 https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/source/index.m3u8
+#EXTINF:-1 tvg-id="radiovidin.cam." tvg-name="radiovidin.cam." tvg-logo="" group-title="BONUS🎶📺/TV",Radio Vidin camera (Bulgaria)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer103.neterra.tv/radiovidin/live.m3u8
+#EXTINF:-1 tvg-id="EllinikosFM.gr@SD" tvg-logo="https://i.ibb.co/y0ydCNB/unnamed-4.png" group-title="BONUS🎶📺/TV",Ellinikos FM (Greek)
+https://rtmp.win:3603/live/ellinikosfmlive.m3u8
+#EXTINF:-1 group-title="BONUS🎶📺/TV",Смотри Радио (Russian)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=1Rc2JqGjtih_JIVz1cXe7g&e=2093260487&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="Radio City Trieste" tvg-logo="https://i.ibb.co/Hf6RT0Vd/image-2025-08-30-T004404-449.png" group-title="BONUS🎶📺/TV",Radio City Trieste (IT)
 https://cloudtv.azotosolutions.com:9553/radiocity/radiocity/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ruidos Tv" tvg-logo="https://i.ibb.co/gFRrr5Qh/image-32.png" group-title="BONUS🎶📺/TV",Ruidos Tv (chile)
@@ -1364,6 +1496,8 @@ http://5.57.74.130:8000/play/a0a2/index.m3u8
 http://5.57.74.130:8000/play/a0e3/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Diskos" tvg-logo="" group-title="BONUS🎶📺/TV",TV Diskos (Serbia)
 http://5.57.74.130:8000/play/a0bz/index.m3u8
+#EXTINF:-1 tvg-id="ReloadPlay.gr" tvg-name="Reload Play" tvg-logo="https://i.imgur.com/TZUsA2W.jpg" group-title="BONUS🎶📺/TV",Reload Play (Greek)
+https://web.onair-radio.eu/video/video/playlist.m3u8
 
 
 
@@ -1371,117 +1505,137 @@ http://5.57.74.130:8000/play/a0bz/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="Pink.Koncert.(RS).rs" tvg-name="Pink Koncert" tvg-logo="" group-title="MUSIC🎶📺/TV TEST",Pink Koncert (Srbia)
+
+#EXTINF:-1 tvg-id="Pink.Koncert.(RS).rs" tvg-name="Pink Koncert" tvg-logo="" group-title="MUSIC🎶📺/TV TEST",Pink Koncert (Serbia)
 http://5.57.74.130:8000/play/a0az/index.m3u8
-#EXTINF:-1 tvg-id="Pink.Music.(RS).rs" tvg-name="Pink Music" tvg-logo="" group-title="MUSIC🎶📺/TV TEST",Pink Music (Srbia)
+#EXTINF:-1 tvg-id="Pink.Music.(RS).rs" tvg-name="Pink Music" tvg-logo="" group-title="MUSIC🎶📺/TV TEST",Pink Music (Serbia)
 http://5.57.74.130:8000/play/a0b2/index.m3u8
-#EXTINF:-1 tvg-id="Pink.n.roll.(RS).rs" tvg-name="Pink Music 2" tvg-logo="" group-title="MUSIC🎶📺/TV TEST",Pink Music 2 (Srbia)
+#EXTINF:-1 tvg-id="Pink.n.roll.(RS).rs" tvg-name="Pink Music 2" tvg-logo="" group-title="MUSIC🎶📺/TV TEST",Pink Music 2 (Serbia)
 http://5.57.74.130:8000/play/a0b4/index.m3u8
-#EXTINF:-1 tvg-id="Pink.Extra.(RS).rs" tvg-name="Pink Extra" tvg-logo="" group-title="MUSIC🎶📺/TV TEST",Pink Extra (Srbia)
+#EXTINF:-1 tvg-id="Pink.Extra.(RS).rs" tvg-name="Pink Extra" tvg-logo="" group-title="MUSIC🎶📺/TV TEST",Pink Extra (Serbia)
 http://5.57.74.130:8000/play/a0dx/index.m3u8
+#EXTINF:-1 tvg-id="DMSat.rs@SD" tvg-logo="https://i.imgur.com/LdeA1Cn.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="MUSIC🎶📺/TV TEST",DM Sat (Serbia)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://shift03.isp.bg/DMSat/index.m3u8
+#EXTINF:-1 tvg-id="MiMusicaPopular.us" tvg-name="Mi Musica Popular" tvg-logo="https://i.imgur.com/auW6Ve1.png" group-title="MUSIC🎶📺/TV TEST",MIMUSICA POPULAR HD (USA)
+#EXTVLCOPT:network-caching=1000
+http://45.239.51.139:4000/play/a05s
+#EXTINF:-1 tvg-id="MiMusicaReggaeton.us" tvg-name="Mi Musica Reggaeton" tvg-logo="https://i.imgur.com/MMb9u4u.png" group-title="MUSIC🎶📺/TV TEST",MIMUSICA REGGAETON HD (USA)
+#EXTVLCOPT:network-caching=1000
+http://45.239.51.139:4000/play/a05t
+#EXTINF:-1 tvg-id="MiMusicaRomantica.us" tvg-name="Mi Musica Romantica" tvg-logo="https://i.imgur.com/eIaRv0U.png" group-title="MUSIC🎶📺/TV TEST",MIMUSICA ROMANTICA HD (USA)
+#EXTVLCOPT:network-caching=1000
+http://45.239.51.139:4000/play/a05u
+#EXTINF:-1 tvg-id="MiMusicaSalsa.us" tvg-name="Mi Musica Salsa" tvg-logo="https://i.imgur.com/sT91t83.png" group-title="MUSIC🎶📺/TV TEST",MIMUSICA SALSA HD (USA)
+#EXTVLCOPT:network-caching=1000
+http://45.239.51.139:4000/play/a05v
+#EXTINF:-1 tvg-id="DiscoPoloMusic.pl" tvg-logo="https://i.imgur.com/ZZbuTv7.png" group-title="MUSIC🎶📺/TV TEST",Disco Polo Music (Poland)
+http://185.227.34.179:8080/disco-polo-music/index.m3u8
 
 
 
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Avantasia - The Metal Opera 
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Avantasia - The Metal Opera 
 https://archive.org/download/avantasia-the-metal-opera-full-album/Avantasia%20-%20The%20Metal%20Opera%20%5BFull%20Album%5D.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Rhapsody of Fire - Symphony Of Enchanted Lands
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Rhapsody of Fire - Symphony Of Enchanted Lands
 https://archive.org/download/rhapsody-symphony-of-enchanted-lands-album/Rhapsody%20-%20Symphony%20of%20Enchanted%20Lands%20%28%C3%81lbum%29.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Scorpions - Animal Magnetism (1980 LP)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Scorpions - Animal Magnetism (1980 LP)
 https://archive.org/download/pckt-vinyl-scorpions-animal-magnetism/animal-magnetism.mp3 
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="https://dn721606.ca.archive.org/0/items/scorpions-blackout_20230519/Scorpions%20-%20Blackout.jpg" group-title="FULL ALBUMS🎶/🎸ROCK",Scorpions - Blackout (1982 LP)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://dn721606.ca.archive.org/0/items/scorpions-blackout_20230519/Scorpions%20-%20Blackout.jpg" group-title="FULL ALBUMS🎶/🎸ROCK",Scorpions - Blackout (1982 LP)
 https://archive.org/download/pckt-vinyl-scorpions-blackout/blackout.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Metallica - Live At BBC Radio 1 Theatre 09-14-2008
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Metallica - Live At BBC Radio 1 Theatre 09-14-2008
 https://archive.org/download/metallica-live-at-bbc-radio-1-theatre-09-14-2008/01-metallica_-_live_at_bbc_radio_1s_theatre_%28london%29-sat-09-14-2008-talion.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="https://dn721507.ca.archive.org/0/items/metallica_20250912/Metallica/1986%20-%20Master%20Of%20Puppets/folder.jpg" group-title="FULL ALBUMS🎶/🎸ROCK",Metallica - Master Of Puppets
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://dn721507.ca.archive.org/0/items/metallica_20250912/Metallica/1986%20-%20Master%20Of%20Puppets/folder.jpg" group-title="FULL ALBUMS🎶/🎸ROCK",Metallica - Master Of Puppets
 https://archive.org/download/metallica-master-of-puppets_202612/Metallica%20-%20Master%20of%20Puppets.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Metallica - Black Album
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Metallica - Black Album
 https://archive.org/download/black-album-5.1-surround/Black%20Album%20%285.1%20Surround%29.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Metallica - No Life 'Til Leather (1982 full demo)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Metallica - No Life 'Til Leather (1982 full demo)
 https://archive.org/download/metallica-no-life-till-leather-full-demo-1982-remastered-2015_202510/Metallica%20-%20No%20Life%20%27Till%20Leather%20%28Full%20Demo%20-%201982%29%20-%20Remastered%202015.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Iron Maiden 1980
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Iron Maiden 1980
 https://archive.org/download/pckt-vinyl-iron-maiden-iron-maiden/iron-maiden.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - killers 1981
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - killers 1981
 https://archive.org/download/pckt-vinyl-iron-maiden-killers/killers.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Number of the Beast 1982 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Number of the Beast 1982 
 https://archive.org/download/pckt-vinyl-iron-maiden-number-of-the-beast/number-of-the-beast.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Piece Of Mind 1983
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Piece Of Mind 1983
 https://archive.org/download/iron-maiden-discography/1983-05-16%20Iron%20Maiden%20Piece%20Of%20Mind%20EMI%20CDP%207%2046363%202.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Powerslave 1984
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Powerslave 1984
 https://archive.org/download/iron-maiden-discography/1984-09-03%20Iron%20Maiden%20Powerslave%20EMI%20CDP%207%2046045%202.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Somewhere in Time 1986
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Somewhere in Time 1986
 https://archive.org/download/pckt-vinyl-iron-maiden-somewhere-in-time/somewhere-in-time.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Seventh Son of a Seventh Son 1988
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Seventh Son of a Seventh Son 1988
 https://archive.org/download/pckt-vinyl-iron-maiden-seventh-son-of-a-seventh-son/seventh-son-of-a-seventh-son.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - No Prayer For The Dying 1990
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - No Prayer For The Dying 1990
 https://archive.org/download/iron-maiden-discography/1990-10-01%20Iron%20Maiden%20No%20Prayer%20For%20The%20Dying%20EMI%20CDP%207%2095142%202.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Fear Of The Dark 1992 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Fear Of The Dark 1992 
 https://archive.org/download/iron-maiden-discography/1992-05-11%20Iron%20Maiden%20Fear%20Of%20The%20Dark%20EMI%20CDP%207991612.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - The X Factor 1995
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - The X Factor 1995
 https://archive.org/download/iron-maiden-discography/1995-10-02%20Iron%20Maiden%20The%20X%20Factor%20EMI%207243%208%2035819%202%204.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Virtual X 1998
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Virtual X 1998
 https://archive.org/download/iron-maiden-discography/1998-03-23%20Iron%20Maiden%20Virtual%20X%20EMI%207243%204%2093915%202%209.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Brave New World 2000
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Brave New World 2000
 https://archive.org/download/iron-maiden-discography/2000-05-29%20Iron%20Maiden%20Brave%20New%20World%20EMI%207243%205%2026605%202%200.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Dance Of Death 2003
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Dance Of Death 2003
 https://archive.org/download/iron-maiden-discography/2003-09-08%20Iron%20Maiden%20Dance%20Of%20Death%20EMI%207243%205%2093010%202%200.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - A Matter Of Life And Death 2006
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - A Matter Of Life And Death 2006
 https://archive.org/download/iron-maiden-discography/2006-08-25%20Iron%20Maiden%20A%20Matter%20Of%20Life%20And%20Death%20EMI%200946%203%2072324%202%202.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - The Final Frontiers 2010
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - The Final Frontiers 2010
 https://archive.org/download/iron-maiden-discography/2010-08-13%20Iron%20Maiden%20The%20Final%20Frontier%20EMI%2050999%206477712%202.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - The Book Of Souls Parlophone 2015
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - The Book Of Souls Parlophone 2015
 https://archive.org/download/iron-maiden-discography/2015-09-04%20Iron%20Maiden%20The%20Book%20of%20Souls%20Parlophone%200825646089239.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Senjutsu 2021
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Iron Maiden - Senjutsu 2021
 https://archive.org/download/iron-maiden-discography/2021-09-03%20Iron%20Maiden%20Senjutsu%20Parlophone%20WPCR-18447-8.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Holy Diver 1983
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Holy Diver 1983
 https://archive.org/download/dio-discography/1983-05-25%20Dio%20Holy%20Diver%201994%20Warner%20Bros%209%2023836-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Last In Line 1984
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Last In Line 1984
 https://archive.org/download/dio-discography/1984-07-13%20Dio%20The%20Last%20In%20Line%201989%20Warner%209%2025100-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Sacred Heart 1985
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Sacred Heart 1985
 https://archive.org/download/dio-discography/1985-08-15%20Dio%20Sacred%20Heart%201985%20Warner%209%2025292-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Intermission 1986
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Intermission 1986
 https://archive.org/download/dio-discography/1986-06-30%20Dio%20Intermission%201990%20Vertigo%20830%20078-2%20W.Germany.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Dream Evil 1987
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Dream Evil 1987
 https://archive.org/download/dio-discography/1987-07-21%20Dio%20Dream%20Evil%201987%20Warner%209%2025612-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Lock Up The Wolves 1990
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Lock Up The Wolves 1990
 https://archive.org/download/dio-discography/1990-05-15%20Dio%20Lock%20Up%20The%20Wolves%201990%20Reprise%2026212-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Strange Highways 1993
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Strange Highways 1993
 https://archive.org/download/dio-discography/1993-10-25%20Dio%20Strange%20Highways%201994%20Reprise%209%2045527-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Angry Machines 1996
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Angry Machines 1996
 https://archive.org/download/dio-discography/1996-10-15%20Dio%20Angry%20Machines%201996%20Mayhem%2011104-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Inferno The Last In Live 1998
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Inferno The Last In Live 1998
 https://archive.org/download/dio-discography/1998-02-24%20Dio%20Inferno%20The%20Last%20In%20Live%202000%20Spitfire%205022-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Magica 2000
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Magica 2000
 https://archive.org/download/dio-discography/2000-03-21%20Dio%20Magica%202000%20Spitfire%206-70211-5020-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Killing The Dragon 2002
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Killing The Dragon 2002
 https://archive.org/download/dio-discography/2002-05-21%20Dio%20Killing%20The%20Dragon%202002%20Spitfire%20SPT%2015211-2%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Master Of The Moon 2004
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Dio - Master Of The Moon 2004
 https://archive.org/download/dio-discography/2004-09-07%20Dio%20Master%20Of%20The%20Moon%202004%20Sanctuary%2006076-84723-2R%20USA.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Heaven And Hell 1980
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Heaven And Hell 1980
 https://archive.org/download/black-sabbath-discography/1980-04-18%20Black%20Sabbath%20Heaven%20And%20Hell%2023PD-123.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Mob Rules 1981
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Mob Rules 1981
 https://archive.org/download/black-sabbath-discography/1981-11-04%20Black%20Sabbath%20Mob%20Rules%2023PD-126.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Dehumanizer 1992
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Dehumanizer 1992
 https://archive.org/download/black-sabbath-discography/1992-06-22%20Black%20Sabbath%20Dehumanizer%20TOCP-7255.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Born Again 1983 (Ian Gillan)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Born Again 1983 (Ian Gillan)
 https://archive.org/download/black-sabbath-discography/1983-09-12%20Black%20Sabbath%20Born%20Again%20PHCR-2054.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Seventh Star 1986 (Glenn Hughes)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Seventh Star 1986 (Glenn Hughes)
 https://archive.org/download/black-sabbath-discography/1986-01-28%20Black%20Sabbath%20Seventh%20Star%20826%20704-2.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - The Eternal Idol 1987 (Tony Martin)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - The Eternal Idol 1987 (Tony Martin)
 https://archive.org/download/black-sabbath-discography/1987-11-23%20Black%20Sabbath%20The%20Eternal%20Idol%2032PD-294.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Headless Cross 1989 (Tony Martin)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Headless Cross 1989 (Tony Martin)
 https://archive.org/download/black-sabbath-discography/1989-04-24%20Black%20Sabbath%20Headless%20Cross%20VDP-1449.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Tyr 1990 (Tony Martin)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Tyr 1990 (Tony Martin)
 https://archive.org/download/black-sabbath-discography/1990-08-20%20Black%20Sabbath%20Tyr%20VICP-67.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Cross Purposes 1994 (Tony Martin)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Cross Purposes 1994 (Tony Martin)
 https://archive.org/download/black-sabbath-discography/1994-01-26%20Black%20Sabbath%20Cross%20Purposes%20TOCP-8128.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Forbiden 1995 (Tony Martin)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",Black Sabbath - Forbiden 1995 (Tony Martin)
 https://archive.org/download/black-sabbath-discography/1995-06-05%20Black%20Sabbath%20Forbidden%20TOCP-8586.mp3
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="FULL ALBUMS🎶/🎸ROCK",
 
 
 
