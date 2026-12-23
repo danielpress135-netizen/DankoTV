@@ -451,8 +451,19 @@ https://www.youtube.com/watch?v=48XByVquIy4
 
 
 
-
-
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="YouTubeTV - Page",NBC NEWS NOW (USA)
+https://www.youtube.com/@NBCNews
+#EXTINF:-1 tvg-id="oe24TV.at" tvg-name="oe24 TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Oe24TV_Logo_2016.svg/960px-Oe24TV_Logo_2016.svg.png" group-title="YouTubeTV - Page",OE24 TV  (AUSTRIA)
+https://www.youtube.com/@oe24TV
+#EXTINF:-1 tvg-id="https://i.imgur.com/9wdEHRf.png" tvg-name="Informer TV" tvg-logo="https://i.imgur.com/9wdEHRf.png" group-title="YouTubeTV - Page",INFORMER TV (serbia)
+https://www.youtube.com/@InformerTelevizija
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",ТВ Стойчев (BULGARIA)
+https://www.youtube.com/@StoichevTV
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Plovdivska Pravoslavna TV (BULGARIA)
+https://www.youtube.com/@%D0%9F%D0%BB%D0%BE%D0%B2%D0%B4%D0%B8%D0%B2%D1%81%D0%BA%D0%B0%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%8F-%D1%803%D1%83
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",ДОБРУДЖА ТВ  (BULGARIA)
+https://www.youtube.com/@%D0%94%D0%9E%D0%91%D0%A0%D0%A3%D0%94%D0%96%D0%90%D0%A2%D0%92-%D0%B82%D0%BD
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",
 
 
 
@@ -676,8 +687,6 @@ https://www.youtube.com/watch?v=hOeQlA37x7g
 https://www.youtube.com/watch?v=4lbJXKgSgM8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - Records1 - TV'Show",Disco Polo 2026 - Radio
 https://www.youtube.com/watch?v=mdw5eBzCYVk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - Records1 - TV'Show",GRAND RADIO  (Serbia)
-
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - Records1 - TV'Show",Stil RADIO  (Serbia)
 https://www.youtube.com/watch?v=3WnxhhuGyqc
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - Records1 - TV'Show",BN Music - KRAJIŠKI MIX 24/7 LIVE STREAM  (Serbia)

@@ -504,14 +504,6 @@ https://live.tvcontrolcp.com:8081/radiozona/index.m3u8
 https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Retromusica Cile" tvg-logo="https://i.imgur.com/OG0RC2e.png" group-title="MUSIC🎶📺/TV CLASSIC",Retromusica Cile 
 https://vdochile.com:3864/stream/play.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Top New Radio" tvg-logo="https://cdn.m3u.cl/logo/973_Top_New_Radio.png" group-title="MUSIC🎶📺/TV CLASSIC", Top New Radio (Chile)
-https://5ff3d9babae13.streamlock.net:443/dxwdsmgesp/dxwdsmgesp/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="VClassicTV.cl@SD" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="MUSIC🎶📺/TV CLASSIC",V Classic TV (Chile)
-https://5eaccbab48461.streamlock.net:1936/8264/8264/playlist.m3u8
-#EXTINF:-1 tvg-id="VClassicTVTropical.cl@SD" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="MUSIC🎶📺/TV CLASSIC",V Classic TV Tropical (Chile)
-https://5eaccbab48461.streamlock.net:1936/8076/8076/playlist.m3u8
-#EXTINF:-1 tvg-id="VClassicTVLatino.cl@SD" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="MUSIC🎶📺/TV CLASSIC",V Classic TV Latino (Chile)
-https://5eaccbab48461.streamlock.net:1936/8260/8260/playlist.m3u8
 
 
 

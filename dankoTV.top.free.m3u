@@ -354,12 +354,18 @@ https://live.novosadska.tv/hls/mystream.m3u8
 #EXTINF:-1 tvg-id="InformerTV.rs" tvg-name="Informer TV" tvg-logo="https://i.imgur.com/9wdEHRf.png" group-title="TV📺/Balkan",Informer TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://edge-rs-06.maksnet.tv/informertv-secure/web/playlist.m3u8
+#EXTINF:-1 tvg-id="BlicTV.rs" tvg-name="Blic TV" tvg-logo="https://i.imgur.com/XM5Qz1i.png" group-title="TV📺/Balkan",Blic TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevizijaSuper.rs" tvg-name="Televizija Super" tvg-logo="" group-title="TV📺/Balkan",Televizija Super
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
-#EXTINF:-1 tvg-id="TVKragujevac.rs" tvg-name="TV Kragujevac" tvg-logo="https://i.imgur.com/j0UMFNs.png" group-title="TV📺/Balkan",TV Kragujevac
+#EXTINF:-1 tvg-id="TVKragujevac.rs" tvg-name="TV Kragujevac" tvg-logo="https://i.imgur.com/3bGB7rm.png" group-title="TV📺/Balkan",TV Kragujevac
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://edge-rs-04.maksnet.tv/rtvkg/uzivo/playlist.m3u8
+#EXTINF:-1 tvg-id="TelevizijaE.me" tvg-name="Televizija E" tvg-logo="https://i.imgur.com/j0UMFNs.png" group-title="TV📺/Balkan",Televizija E Podgorica
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://stream.live-etv.me/live/index.m3u8
 
 
 
@@ -818,17 +824,12 @@ https://archive.org/download/TelerikSchoolAcademy-ItTestpart2November2010/Teleri
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Video kours/PC",Triple Game-Exercise and Contest
 https://archive.org/download/TelerikSchoolAcademy-ItTestpart2November2010/Triple-Game_512kb.mp4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Video kours/PC",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Video kours/PC",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Video kours/PC",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Video kours/PC",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Video kours/PC",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Video kours/PC",
 
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 09
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 10
+https://archive.org/download/sequel-fall-cabal-10.bgsub.ct-500bitrate/210311.THE%20SEQUEL.bgsub.ct500bitrate.mp4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 11
 https://archive.org/download/210507.-the-sequel-bgsubt/210507.THE%20SEQUEL-bgsubt.mp4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 12
@@ -852,10 +853,23 @@ https://archive.org/download/211223.-the-sequel.bgsubt/211223.THE%20SEQUEL.bgsub
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 21
 https://archive.org/download/220226.-the-sequel.bgsubt/220226.THE%20SEQUEL.bgsubt.mp4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 22
+https://archive.org/download/220414.-the-sequel.bgsubt/220414.THE%20SEQUEL.bgsubt.mp4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 23
+https://archive.org/download/220517.-the-sequel.bgsubt/220517.THE%20SEQUEL.bgsubt.mp4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 24
 https://archive.org/download/220731.-the-sequel.bgsubt/220731.THE%20SEQUEL.bgsubt.mp4
-
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 25
+https://archive.org/download/221005.-the-sequel.bgsubt/221005.THE%20SEQUEL.bgsubt.mp4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 26
+https://archive.org/download/221128.-the-sequel.bgsubt/221128.THE%20SEQUEL.bgsubt.mp4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 27
+https://archive.org/download/230627.-the-sequel.bgsubt/230627.The%20Sequel.bgsubt.mp4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част 28
+https://archive.org/download/230818.-the-sequel.bgsub/230818.The%20Sequel.bgsub.mp4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част - Заключението 1 Част
+https://archive.org/download/cfc-1.bgdub/cfc-1.bgdub.mp4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Падането на Кабала",Част - Заключението 2 Част
+https://archive.org/download/cfc-2/CFC-2.mp4
 
 
 
@@ -882,9 +896,6 @@ https://archive.org/download/europa-the-last-battle-part-1_202405/EUROPA%20-%20T
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Европа - Последната Битка",ВЦИЧКИ ЧАТИ В ЕДИН ФИЛМ 12 ЧАСА
 https://archive.org/download/europa-the-last-battle-2017-bez-tsenzura/EUROPA%20-%20The%20Last%20Battle%20-2017_%40bez_tsenzura.ia.mp4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Европа - Последната Битка",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Европа - Последната Битка",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Европа - Последната Битка",
-
 
 
 

@@ -1078,8 +1078,6 @@ https://cdn3.wowza.com/1/NElBTExQU2pzTjRC/S1JOQ3Bv/hls/live/playlist.m3u8
 https://www.tamilvision.tv/stream/TVI/HD/playlist.m3u8
 #EXTINF:-1 tvg-id="CoolFM989.aw" tvg-name="Cool FM 98.9" tvg-logo="https://i.imgur.com/uGE6lZ2.png" group-title="TV📺/EN🇬🇧",Cool FM 98.9 (Aruba)
 https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
-#EXTINF:-1 tvg-id="HeartRadioAruba.aw" tvg-name="Heart Radio Aruba" tvg-logo="https://i.imgur.com/MKZCskA.png" group-title="TV📺/EN🇬🇧",Heart Radio Aruba  (Aruba)
-https://live2.tensila.com/heart-v-1.heartar/hls/master.m3u8
 #EXTINF:-1 tvg-id="VIPTV.aw" tvg-name="VIP TV" tvg-logo="https://i.imgur.com/6N0qITv.png" group-title="TV📺/EN🇬🇧",VIP TV (Aruba)
 https://vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8
 #EXTINF:-1 tvg-id="X1027FM.aw" tvg-name="X 102.7 FM" tvg-logo="https://i.imgur.com/28b810Y.png" group-title="TV📺/EN🇬🇧",X 102.7 FM  (Aruba)
@@ -2410,6 +2408,13 @@ https://edge-rs-04.maksnet.tv/rtvkg/uzivo/playlist.m3u8
 https://balkanmedia.dynu.net/hls/tv5web.m3u8
 #EXTINF:-1 tvg-id="TVAS.rs" tvg-name="" tvg-logo="" group-title="Ex-Yu/TV",TV AS (Sabac)
 https://stream.toobimedia.org/public/assabac.m3u8
+#EXTINF:-1 tvg-id="TelevizijaE.me" tvg-name="Televizija E" tvg-logo="https://i.imgur.com/j0UMFNs.png" group-title="Ex-Yu/TV",Televizija E Podgorica
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://stream.live-etv.me/live/index.m3u8
+#EXTINF:-1 tvg-id="BlicTV.rs" tvg-name="Blic TV" tvg-logo="https://i.imgur.com/XM5Qz1i.png" group-title="Ex-Yu/TV",Blic TV
+https://edge-rs-06.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BlicTV.rs" tvg-name="Blic TV" tvg-logo="https://i.imgur.com/XM5Qz1i.png" group-title="Ex-Yu/TV",Blic TV
+https://edge-rs-04.maksnet.tv/blictv-secure/smil:blictv-secure.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NasaTV.mk" tvg-name="Наша ТВ" tvg-logo="https://i.imgur.com/9rB4VZy.png" group-title="Ex-Yu/TV",Наша ТВ
 https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
 
