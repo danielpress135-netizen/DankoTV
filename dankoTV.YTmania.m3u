@@ -137,84 +137,94 @@ https://www.youtube.com/watch?v=uLWEssCrXYc
 https://www.youtube.com/watch?v=7PPN_D4E6QU
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",Alabama Weather Network Live Channel
 https://www.youtube.com/watch?v=ejbYGCblQWY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",TVC News Nigeria
+https://www.youtube.com/watch?v=b-Yzp0l8cAM
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",TVC News International (Nigeria)
+https://www.youtube.com/watch?v=5qZKM7m1Moc
 
 
 
 
 
-#EXTINF:-1 tvg-id="Bulgaria24.bg" tvg-name="Bulgaria 24" tvg-logo="https://i.imgur.com/XMlnMb8.png" group-title="YouTubeTV - Europa", България 24 Live
+#EXTINF:-1 tvg-id="Bulgaria24.bg" tvg-name="Bulgaria 24" tvg-logo="https://i.imgur.com/XMlnMb8.png" group-title="YouTubeTV - Europa+", България 24 Live
 https://www.youtube.com/watch?v=nsoKKrj7llA
-#EXTINF:-1 tvg-id="HRT4.hr" tvg-name="HRT 4" tvg-logo="https://i.imgur.com/VcNrY0m.png" group-title="YouTubeTV - Europa",HRT 4 
+#EXTINF:-1 tvg-id="HRT4.hr" tvg-name="HRT 4" tvg-logo="https://i.imgur.com/VcNrY0m.png" group-title="YouTubeTV - Europa+",HRT 4 
 https://www.youtube.com/watch?v=phx_frkaL2s
-#EXTINF:-1 tvg-id="DW.ru" tvg-name="DW на русском" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="YouTubeTV - Europa",DW на русском
+#EXTINF:-1 tvg-id="DW.ru" tvg-name="DW на русском" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="YouTubeTV - Europa+",DW на русском
 https://www.youtube.com/watch?v=gP7872YRFDk
-#EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-name="Настоящее Время" tvg-logo="https://i.imgur.com/hKo8ApU.png" group-title="YouTubeTV - Europa",Настоящее Время
+#EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-name="Настоящее Время" tvg-logo="https://i.imgur.com/hKo8ApU.png" group-title="YouTubeTV - Europa+",Настоящее Время
 https://www.youtube.com/watch?v=t9Ilev-uk4w
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",ТЕЛЕКАНАЛ МИССИЯ ВОЗРОЖДЕНИЕ МИРА
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",ТЕЛЕКАНАЛ МИССИЯ ВОЗРОЖДЕНИЕ МИРА
 https://www.youtube.com/watch?v=N3Q79shdnpU
-#EXTINF:-1 tvg-id="EuronewsRussian.fr" tvg-name="Euronews Russian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa",Euronews Russian
+#EXTINF:-1 tvg-id="EuronewsRussian.fr" tvg-name="Euronews Russian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews Russian
 https://www.youtube.com/watch?v=lwYzwdBiaho
-#EXTINF:-1 tvg-id="EuronewsKazakh.kz" tvg-name="Euronews Kazakh" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa",Euronews Kazakh 
+#EXTINF:-1 tvg-id="EuronewsKazakh.kz" tvg-name="Euronews Kazakh" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews Kazakh 
 https://www.youtube.com/watch?v=iW7mGG9GXTU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",Hayat 2 - Ispuni mi želju TV  (Hayat originalni format) 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",Hayat 2 - Ispuni mi želju TV  (Hayat originalni format) 
 https://www.youtube.com/watch?v=0lF5etmcmgs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",LRT LITUANICA
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",LRT LITUANICA
 https://www.youtube.com/watch?v=m67gYVnA100
-#EXTINF:-1 tvg-id="MaurienneTV.fr" tvg-name="Maurienne TV" tvg-logo="https://i.imgur.com/eBfEe61.png" group-title="YouTubeTV - Europa",Maurienne TV
+#EXTINF:-1 tvg-id="MaurienneTV.fr" tvg-name="Maurienne TV" tvg-logo="https://i.imgur.com/eBfEe61.png" group-title="YouTubeTV - Europa+",Maurienne TV
 https://www.youtube.com/watch?v=5ARTNKq49WY
-#EXTINF:-1 tvg-id="Franceinfo.fr" tvg-name="Franceinfo" tvg-logo="https://i.imgur.com/eITXz6A.png" group-title="YouTubeTV - Europa",franceinfo
+#EXTINF:-1 tvg-id="Franceinfo.fr" tvg-name="Franceinfo" tvg-logo="https://i.imgur.com/eITXz6A.png" group-title="YouTubeTV - Europa+",franceinfo
 https://www.youtube.com/watch?v=NG7ZX42nZKc
-#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/France_24.png" group-title="YouTubeTV - Europa",FRANCE 24
+#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/France_24.png" group-title="YouTubeTV - Europa+",FRANCE 24
 https://www.youtube.com/watch?v=a47ckXKZjxI
-#EXTINF:-1 tvg-id="EuronewsFrench.fr" tvg-name="Euronews Français" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa",Euronews français
+#EXTINF:-1 tvg-id="EuronewsFrench.fr" tvg-name="Euronews Français" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews français
 https://www.youtube.com/watch?v=NiRIbKwAejk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",tv.berlin
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",tv.berlin
 https://www.youtube.com/watch?v=Kwz-0udZwEQ
-#EXTINF:-1 tvg-id="EuronewsGerman.fr" tvg-name="Euronews Deutsch" tvg-logo="https://staticcyl.euronews.com/wp-content/uploads/2023/03/Logo_Euronews_white-on-neon_german_RGB.png" group-title="YouTubeTV - Europa",Euronews Deutsch
+#EXTINF:-1 tvg-id="EuronewsGerman.fr" tvg-name="Euronews Deutsch" tvg-logo="https://staticcyl.euronews.com/wp-content/uploads/2023/03/Logo_Euronews_white-on-neon_german_RGB.png" group-title="YouTubeTV - Europa+",Euronews Deutsch
 https://www.youtube.com/watch?v=CQ3KsEbsYHs
-#EXTINF:-1 tvg-id="EuronewsItalian.fr" tvg-name="euronews Italiano" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa",Euronews Italiano
+#EXTINF:-1 tvg-id="EuronewsItalian.fr" tvg-name="euronews Italiano" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews Italiano
 https://www.youtube.com/watch?v=pUcmpyynASM
-#EXTINF:-1 tvg-id="EuronewsRomania.ro" tvg-name="Euronews România" tvg-logo="https://i.imgur.com/jUOVUXt.png" group-title="YouTubeTV - Europa",Euronews România
+#EXTINF:-1 tvg-id="EuronewsRomania.ro" tvg-name="Euronews România" tvg-logo="https://i.imgur.com/jUOVUXt.png" group-title="YouTubeTV - Europa+",Euronews România
 https://www.youtube.com/watch?v=IW7WOYL9zm8
-#EXTINF:-1 tvg-id="EuronewsGreek.fr" tvg-name="Euronews Greek" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa",Euronews Greek
+#EXTINF:-1 tvg-id="EuronewsGreek.fr" tvg-name="Euronews Greek" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews Greek
 https://www.youtube.com/watch?v=uWIhV9gQClg
-#EXTINF:-1 tvg-id="EuronewsHungarian.fr" tvg-name="Euronews Hungarian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa",Euronews Hungarian
+#EXTINF:-1 tvg-id="EuronewsHungarian.fr" tvg-name="Euronews Hungarian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews Hungarian
 https://www.youtube.com/watch?v=jAn7L2Kt32U
-#EXTINF:-1 tvg-id="TVRepublikaPlus.pl" tvg-name="TV Republika Plus" tvg-logo="https://i.imgur.com/ljpK6dZ.png" group-title="YouTubeTV - Europa",Republika Plus
+#EXTINF:-1 tvg-id="TVRepublikaPlus.pl" tvg-name="TV Republika Plus" tvg-logo="https://i.imgur.com/ljpK6dZ.png" group-title="YouTubeTV - Europa+",Republika Plus
 https://www.youtube.com/watch?v=vcQ05GitXUM
-#EXTINF:-1 tvg-id="TVRepublika.pl" tvg-name="TV Republika" tvg-logo="https://i.imgur.com/ljpK6dZ.png" group-title="YouTubeTV - Europa",Telewizja Republika
+#EXTINF:-1 tvg-id="TVRepublika.pl" tvg-name="TV Republika" tvg-logo="https://i.imgur.com/ljpK6dZ.png" group-title="YouTubeTV - Europa+",Telewizja Republika
 https://www.youtube.com/watch?v=dzntyCTgJMQ
-#EXTINF:-1 tvg-id="Euronews.pl" tvg-name="Euronews Polski" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" group-title="YouTubeTV - Europa",Euronews Polski
+#EXTINF:-1 tvg-id="Euronews.pl" tvg-name="Euronews Polski" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" group-title="YouTubeTV - Europa+",Euronews Polski
 https://www.youtube.com/watch?v=fG7PjdiKaBY
-#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP Info" tvg-logo="https://i.imgur.com/qXrrNxv.png" group-title="YouTubeTV - Europa",TVP INFO
+#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP Info" tvg-logo="https://i.imgur.com/qXrrNxv.png" group-title="YouTubeTV - Europa+",TVP INFO
 https://www.youtube.com/watch?v=3jKb-uThfrg
-#EXTINF:-1 tvg-id="Biznes24.pl" tvg-name="Biznes 24" tvg-logo="https://i.imgur.com/0yoFsuq.png" group-title="YouTubeTV - Europa",telewizja BIZNES24 
+#EXTINF:-1 tvg-id="Biznes24.pl" tvg-name="Biznes 24" tvg-logo="https://i.imgur.com/0yoFsuq.png" group-title="YouTubeTV - Europa+",telewizja BIZNES24 
 https://www.youtube.com/watch?v=0dL2w6ybTuU
-#EXTINF:-1 tvg-id="WPolscePL.pl" tvg-name="Telewizja wPolsce24" tvg-logo="https://i.imgur.com/HQ8UyhL.png" group-title="YouTubeTV - Europa",Telewizja wPolsce24
+#EXTINF:-1 tvg-id="WPolscePL.pl" tvg-name="Telewizja wPolsce24" tvg-logo="https://i.imgur.com/HQ8UyhL.png" group-title="YouTubeTV - Europa+",Telewizja wPolsce24
 https://www.youtube.com/watch?v=gGx8duUytTE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",A24 EN VIVO
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",A24 EN VIVO
 https://www.youtube.com/watch?v=ArKbAx1K-2U
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",CANAL 24H 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",CANAL 24H 
 https://www.youtube.com/watch?v=b4tE5aKhtlg
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",TELEFE NOTICIAS 24HS
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",TELEFE NOTICIAS 24HS
 https://www.youtube.com/watch?v=XhAYcYpPzTc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",N+ FORO Noticias
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",N+ FORO Noticias
 https://www.youtube.com/watch?v=p2AzyIEuFak 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",AMÉRICA TV INTERNACIONAL
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",AMÉRICA TV INTERNACIONAL
 https://www.youtube.com/watch?v=zcWXboTnous
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",N+ Monterrey 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",N+ Monterrey 
 https://www.youtube.com/watch?v=u_vBHLK0Ppc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",Canal 6 Guadalajara
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",Canal 6 Guadalajara
 https://www.youtube.com/watch?v=XDo_FvBYvUI
-#EXTINF:-1 tvg-id="France24Español.fr" tvg-name="FRANCE 24 Español" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/France_24.png" group-title="YouTubeTV - Europa",FRANCE 24 Español 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",Azteca Noticias 
+https://www.youtube.com/watch?v=0j-UwUPyJO4
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",CANAL SIETE MENDOZA
+https://www.youtube.com/watch?v=Vh8xmLBJtR8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",A24 Argentina
+https://www.youtube.com/watch?v=ArKbAx1K-2U
+#EXTINF:-1 tvg-id="France24Español.fr" tvg-name="FRANCE 24 Español" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/France_24.png" group-title="YouTubeTV - Europa+",FRANCE 24 Español 
 https://www.youtube.com/watch?v=zTv0hCakAhg
-#EXTINF:-1 tvg-id="DW.es" tvg-name="DW Español" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="YouTubeTV - Europa",DW Español
+#EXTINF:-1 tvg-id="DW.es" tvg-name="DW Español" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="YouTubeTV - Europa+",DW Español
 https://www.youtube.com/watch?v=yZh3xsFqCt8
-#EXTINF:-1 tvg-id="EuronewsSpanish.fr" tvg-name="euronews en español" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698908bac4421ebc533648/images/logo_20231218_175505_70.png" group-title="YouTubeTV - Europa",euronews español
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr" tvg-name="euronews en español" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698908bac4421ebc533648/images/logo_20231218_175505_70.png" group-title="YouTubeTV - Europa+",euronews español
 https://www.youtube.com/watch?v=O9mOtdZ-nSk
-#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-name="Euronews Português" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa",Euronews em Português
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-name="Euronews Português" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews em Português
 https://www.youtube.com/watch?v=XuZAl-ZPEcA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa",TV Brasil Internacional
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",TV Brasil Internacional
 https://www.youtube.com/watch?v=6NocD2RQQOw
 
 
@@ -461,7 +471,7 @@ https://www.youtube.com/@%D0%94%D0%9E%D0%91%D0%A0%D0%A3%D0%94%D0%96%D0%90%D0%A2%
 https://www.youtube.com/cgtnrussian
 #EXTINF:-1 tvg-id="TelewizjaRegionalnaZary.pl" tvg-name="Telewizja Regionalna Zary" tvg-logo="https://i.imgur.com/FB9H8DO.png" group-title="YouTubeTV - Page",Telewizja Wielkopolska
 https://www.youtube.com/@telewizjawielkopolska
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",CANAL 26 Argentina
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",CANAL 26 Argentina 4k
 https://www.youtube.com/@canal26
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Jahorina TV - Vaša Online Televizija (VIVO STUDIO)
 https://www.youtube.com/@vipmediagroup1
@@ -471,12 +481,22 @@ https://www.youtube.com/@arcadia-tv-live
 https://www.youtube.com/@rivermonsters
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",All The K-POP
 https://www.youtube.com/@ALLTHEKPOP
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Televisa Guadalajara
+https://www.youtube.com/@televisaguadalajara
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Televisa Veracruz
+https://www.youtube.com/@TelevisaVeracruzOficial
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",El Nueve Argentina
+https://www.youtube.com/@elnueve
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Arise News (UK)
+https://www.youtube.com/@AriseNewsChannel
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",C5N EN VIVO
+https://www.youtube.com/watch?v=rZtTUCxpPuI
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Canal Siete (CANAL 7 ARGENTINA)
+https://www.youtube.com/@CanalSieteOk
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",wPolsce24
+https://www.youtube.com/@TelewizjawPolsce24/streams
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",
+
 
 
 
@@ -1373,6 +1393,8 @@ https://www.youtube.com/watch?v=IgkluAA1q94
 https://www.youtube.com/watch?v=WzLHniqaCqw
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - indie'folk",Bon Iver - Station
 https://www.youtube.com/watch?v=-f1dhzVuFng
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - indie'folk",Imagine Dragons - Station
+https://www.youtube.com/watch?v=5mC3C4kUgyE
 
 
 
@@ -1841,7 +1863,6 @@ https://www.youtube.com/playlist?list=PLzWSyZpeqU839SoKzF6OCffFPEwXenmJg
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - BULGARIA",The Clashers - Нещата, които не искат да знаете
 https://www.youtube.com/playlist?list=PLCdArsf-378_cePF_ToB_u26kFPz_PA4N
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - BULGARIA",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - BULGARIA",
 
 
 
@@ -1856,9 +1877,6 @@ https://www.youtube.com/playlist?list=PL1G6sRygTpB9crry5HhrxTDG6QlC3D78O
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - BG.MUSIC",B.T.R Music Videos
 https://www.youtube.com/playlist?list=PLvxbq0pIrwPb08jodPDZTRRHkYq1BGUrv
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - BG.MUSIC",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - BG.MUSIC",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - BG.MUSIC",
-
 
 
 
@@ -1867,17 +1885,6 @@ https://www.youtube.com/playlist?list=PLvxbq0pIrwPb08jodPDZTRRHkYq1BGUrv
 https://www.youtube.com/watch?v=nC1U2Ql19qk
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL","Завръщане" (игрален филм на Симеон Христов) - 2-ра част
 https://www.youtube.com/watch?v=FDX2UpNGfDY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(FILMS) - BG.OFFICIAL",
 
 
@@ -1929,10 +1936,6 @@ https://www.youtube.com/playlist?list=PL1DCF8B380B2890BE
 https://www.youtube.com/playlist?list=PL834B293E5DACD962
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - RUSSIA",Мосфильм - Мелодрама
 https://www.youtube.com/playlist?list=PLF31680AFAF87C508
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - RUSSIA",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - RUSSIA",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - RUSSIA",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - RUSSIA",
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - RUSSIA",
 
 
@@ -2074,9 +2077,6 @@ https://www.youtube.com/watch?v=YlpC17PbTOQ
 https://www.youtube.com/watch?v=teicce-gsnw
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Rock'n'Metal",Neal Morse - Live at The Pacifica Theater (Cruise to the Edge 2018) - 4K Quality
 https://www.youtube.com/watch?v=UQ8kruQzwOI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Rock'n'Metal",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Rock'n'Metal",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Rock'n'Metal",
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Rock'n'Metal",
 
 
@@ -2242,9 +2242,6 @@ https://www.youtube.com/watch?v=SK3RUb3GkHM
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - ExYu",MIROSLAV ILIĆ - ZLATNI JUBILEJ - CEO KONCERT  10_12_2022
 https://www.youtube.com/watch?v=PRcFcFRVZ2U
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - ExYu",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - ExYu",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - ExYu",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - ExYu",
 
 
 
@@ -2310,6 +2307,8 @@ https://www.youtube.com/watch?v=WUWg7hC0Ui0
 https://www.youtube.com/watch?v=BmHSrzWSL98
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Bulgaria",Братя Аргирови - "Златните хитове на Братя Аргирови - 40 години на сцена" 23.04.2024г. Зала 1 на НДК
 https://www.youtube.com/watch?v=Slak2Qrnk6I
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Bulgaria",Братя Аргирови и приятели - Пловдив  2025
+https://www.youtube.com/watch?v=4_p3GyvhHqg
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Bulgaria",Атлас - 35 години
 https://www.youtube.com/watch?v=XjLgvcOGCvI
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Bulgaria",Атлас - концерт 30 години (Sofia Live Club 2015)
@@ -2320,9 +2319,6 @@ https://www.youtube.com/watch?v=ytWdI-XBWys
 https://www.youtube.com/watch?v=KjiI21sgDjw
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Bulgaria",Stenli - Концерт "Следи" - 40 години на сцена (Зала 1 на НДК 13.10.2022)
 https://www.youtube.com/watch?v=rGocbhUIPdY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Bulgaria",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Bulgaria",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Bulgaria",
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(Live) - Bulgaria",
 
 
@@ -2449,8 +2445,6 @@ https://www.youtube.com/playlist?list=PL5S7HW46qwWLe3KutLG0gikQfJfSgqoor
 https://www.youtube.com/playlist?list=PLIhZmfRxmaxHiJMA0reCoTdKUyrhGSoZP
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - Rock'n'Metal",Maidencartoons
 https://www.youtube.com/playlist?list=PLIhZmfRxmaxEKfwRZaR2oAy7txLZtMHBA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - Rock'n'Metal",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - Rock'n'Metal",
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(PL) - Rock'n'Metal",
 
 
