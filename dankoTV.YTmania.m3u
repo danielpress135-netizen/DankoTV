@@ -19,6 +19,8 @@ https://www.youtube.com/watch?v=LuKwFajn37U
 https://www.youtube.com/watch?v=DxmDPrfinXY
 #EXTINF:-1 tvg-id="BloombergTV.us" tvg-name="Bloomberg TV" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="YouTubeTV - English",Bloomberg TV
 https://www.youtube.com/watch?v=f39oHo6vFLg
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-name="Bloomberg TV" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="YouTubeTV - English",Bloomberg Business News TV
+https://www.youtube.com/watch?v=QB5BNdBFujE
 #EXTINF:-1 tvg-id="YahooFinance.us" tvg-name="Yahoo! Finance" tvg-logo="https://i.imgur.com/43oHsHL.png" group-title="YouTubeTV - English",Yahoo Finance
 https://www.youtube.com/watch?v=KQp-e_XQnDE
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="YouTubeTV - English",Al Jazeera English
@@ -459,8 +461,6 @@ https://www.youtube.com/watch?v=48XByVquIy4
 https://www.youtube.com/@NBCNews
 #EXTINF:-1 tvg-id="oe24TV.at" tvg-name="oe24 TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Oe24TV_Logo_2016.svg/960px-Oe24TV_Logo_2016.svg.png" group-title="YouTubeTV - Page",OE24 TV  (AUSTRIA)
 https://www.youtube.com/@oe24TV
-#EXTINF:-1 tvg-id="https://i.imgur.com/9wdEHRf.png" tvg-name="Informer TV" tvg-logo="https://i.imgur.com/9wdEHRf.png" group-title="YouTubeTV - Page",INFORMER TV (serbia)
-https://www.youtube.com/@InformerTelevizija
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",ТВ Стойчев (BULGARIA)
 https://www.youtube.com/@StoichevTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Plovdivska Pravoslavna TV (BULGARIA)
@@ -490,12 +490,32 @@ https://www.youtube.com/@elnueve
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Arise News (UK)
 https://www.youtube.com/@AriseNewsChannel
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",C5N EN VIVO
-https://www.youtube.com/watch?v=rZtTUCxpPuI
+https://www.youtube.com/@c5n
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Canal Siete (CANAL 7 ARGENTINA)
 https://www.youtube.com/@CanalSieteOk
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",wPolsce24
-https://www.youtube.com/@TelewizjawPolsce24/streams
+https://www.youtube.com/@TelewizjawPolsce24
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Weather
+https://www.youtube.com/@BBC-Weather
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Earth Science
+https://www.youtube.com/@BBCEarthScience
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Earth Relax
+https://www.youtube.com/@BBCEarthRelax
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Earth
+https://www.youtube.com/@bbcearth
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Timestamp
+https://www.youtube.com/@BBCTimestamp
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Comedy Greats
+https://www.youtube.com/@BBCComedyGreats
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",africa News
+https://www.youtube.com/@africanews
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Anger Management
+https://www.youtube.com/@AngerManagementOfficial
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",
+
+
+
+
 
 
 
