@@ -551,7 +551,11 @@ https://www.youtube.com/@AfUncensored
 https://www.youtube.com/@sciencechannel
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",RecordMinute
 https://www.youtube.com/@recordminute
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",
+#EXTINF:-1 tvg-id="963EasyRock.ph" tvg-name="96.3 Easy Rock" tvg-logo="https://i.imgur.com/IMFwHbp.png" group-title="YouTubeTV - Page",96.3 Easy Rock Manila
+https://www.youtube.com/@EasyRockManila
+#EXTINF:-1 tvg-id="CelebTVUK.uk" tvg-name="Celeb TV UK" tvg-logo="https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png" group-title="YouTubeTV - Page",Celeb TV UK
+https://www.youtube.com/@CelebTVUK
+
 
 
 
