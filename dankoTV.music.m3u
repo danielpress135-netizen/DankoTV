@@ -10,8 +10,6 @@ https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 #EXTINF:-1 tvg-id="CityTV.bg" tvg-name="" tvg-logo="https://i.imgur.com/mFL452f.png" group-title="MUSIC🎶📺/TV Balkan",City TV (Bulgaria)
 https://tv.city.bg/play/tshls/citytv/index.m3u8
-#EXTINF:-1 tvg-id="TVNOVA12.mk" tvg-name="TV NOVA 12 music" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",TV NOVA 12 music (Makedonia)
-https://novastreaming.cloudns.info/nova12_music/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FolkKlubTV.au" tvg-name="Folk Klub" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",Folk Klub (Makedonia)
 http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
 #EXTINF:-1 tvg-id="INTVAustralia.au" tvg-name="INTV Australia" tvg-logo="" group-title="MUSIC🎶📺/TV Balkan",INTV Australia (Makedonia)
@@ -3361,7 +3359,12 @@ https://archive.org/download/mtv-80s-top-50-kings-queens-of-80s-rock/MTV%2080s%2
 https://archive.org/download/mtv-80s-alternative-80s-top-50/MTV%2080s%20-%20Alternative%2080s%21%20Top%2050%20-%20H.265.mp4
 #EXTINF:-1 tvg-logo="" group-title="Rock Videos",MTV Classic USA - 2024-12-29 - Metal Mayhem
 https://archive.org/download/mtv-classic-usa-2024-12-29-metal-mayhem/MTV%20Classic%20USA%20-%202024-12-29%20-%20Metal%20Mayhem.mp4
-
+#EXTINF:-1 tvg-logo="" group-title="Rock Videos",MTV 90s - Top 50 Alternative Anthems! 
+https://archive.org/download/mtv-90s-top-50-alternative-anthems/MTV%2090s%20-%20Top%2050%20Alternative%20Anthems%21%20-%20H.265.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Videos",MTV 90s - Top 50 Rockstars Of The 90s!
+https://archive.org/download/mtv-90s-top-50-rockstars-of-the-90s/MTV%2090s%20-%20Top%2050%20Rockstars%20of%20the%2090s%21%20-%20H.265.mp4
+#EXTINF:-1 tvg-logo="" group-title="Rock Videos",MTV 00s - Top 40 Greatest Rock Anthems!
+https://archive.org/download/mtv-00s-top-40-greatest-rock-anthems/MTV%2000s%20-%20Top%2040%20Greatest%20Rock%20Anthems%21%20-%20H.265.mp4
 
 
 
@@ -5239,6 +5242,10 @@ https://archive.org/download/hd-mtv-launch-first-4-hours-original-broadcast-comp
 https://archive.org/details/goodbye-from-mtv-80s
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 80s! - Goodbye From MTV 80s!
 https://archive.org/download/2025-12-31-mtv-80s-goodbye/2025-12-31_04-50_mtv-80s.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 80s! - Goodbye From MTV 90s!
+https://archive.org/download/goodbye-from-mtv-90s/Goodbye%20From%20MTV%2090s%21%20.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 80s! - Goodbye From MTV 00s!
+https://archive.org/download/MTV00s-last/MTV%2000s%20-%2001h00%2003h00%20-%2031-12-2025.mp4
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",VH1 Video Hits One - Classic Hits 1
 https://archive.org/download/vh-1-video-clips-1960s-1990s-disc-.-01/VH1%20%20Video%20Clips%201960%27s%2C-1990%27s%20%28Disc%20.01%29.mp4
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",VH1 Video Hits One - Classic Hits 2
@@ -5325,10 +5332,41 @@ https://archive.org/download/20260104_20260104_1454/50%20Iconic%20Videos%20That%
 https://archive.org/download/mtv-80s-top-100-80s-love-songs/MTV%2080s%20-%20Top%20100%2080s%20Love%20Songs%20-%20H.265.mp4
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 80s - Top 50 No Solo - Only Groups!
 https://archive.org/download/mtv-80s-no-solo-only-80s-groups-top-50/MTV%2080s%20-%20No%20Solo%20-%20Only%2080s%20Groups%21%20Top%2050%20-%20H.265.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 90s - Top 50 Legends That Made The 90s!
+https://archive.org/download/mtv-90s-top-50-legends-that-made-the-90s/MTV%2090s%20-%20Top%2050%20Legends%20that%20Made%20the%2090s%21%20-%20H.265.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 90s - 50 Greatest Love Songs Of The 90s!
+https://archive.org/download/mtv-90s-50-greatest-love-songs-of-the-90s/MTV%2090s%20-%2050%20Greatest%20Love%20Songs%20of%20the%2090s%21%20-%20H.265.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 90s - The 50 Greatest Groups Of The 90s!
+https://archive.org/download/mtv-90s-the-50-greatest-groups-of-the-90s/MTV%2090s%20-%20The%2050%20Greatest%20Groups%20of%20the%2090s%21%20-%20H.265.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 90s - Top Hits Of 1997!
+https://archive.org/download/mtv-90s-top-hits-of-19972115.06.25/MTV90s-TopHitsOf19972115.06.25.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 00s - 40 Feel Good Dance Anthems (22102023)
+https://archive.org/download/20231026_20231026_1846/MTV%2000s%20-%2040%20Feel%20Good%20Dance%20Anthems%20%2822102023%29.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",Vantage - All Nighter (Love Songs)
 https://archive.org/download/vantage-all-nighter-love-songs-vantage-music-2026-02-15-03-00/Vantage-All-Nighter_-Love-Songs-Vantage-Music-2026-02-15_03-00.mp4
-#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",Vantage - All Nighter (Kylie Minogue)
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2000 Wrapped! (MTV 00s December 5 2023)
+https://archive.org/download/2000-wrapped-mtv-00s-december-5-2023/2000%20Wrapped%21%20MTV%2000s%20December%205%2C%202023.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2001 Wrapped! (December 5 2023  MTV 00s)
+https://archive.org/download/2001-wrapped-december-5-2023-mtv-00s/2001%20Wrapped%21%20December%205%2C%202023%20MTV%2000s.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2002 Wrapped! (December 6 2023  MTV 00s)
+https://archive.org/download/2002-wrapped-december-6-2023-mtv-00s/2002%20Wrapped%21%20December%206%2C%202023%20MTV%2000s.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2003 Wrapped! (December 6 2023 MTV 00s)
+https://archive.org/download/2003-wrapped-december-6-2023-mtv-00s/2003%20Wrapped%21%20December%206%2C%202023%20MTV%2000s.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2004 Wrapped! (December 6 2023 MTV 00s)
+https://archive.org/download/2004-wrapped-december-6-2023-mtv-00s/2004%20Wrapped%21%20December%206%2C%202023%20MTV%2000s.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2005 Wrapped! (December 12 2023 MTV 00s)
+https://archive.org/download/2005-wrapped-december-12-2023-mtv-00s/2005%20Wrapped%20December%2012%2C2023%20MTV%2000s.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2006 Wrapped! (December 22 2023 MTV 00s)
+https://archive.org/download/2006-wrapped-december-22-2023-mtv-00s/2006%20Wrapped%21%20December%2022%2C%202023%20MTV%2000s.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2007 Wrapped! (December 22 2023 MTV 00s)
+https://archive.org/download/2007-wrapped-december-22-2023-mtv-00s/2007%20Wrapped%20December%2022%2C%202023%20MTV%2000s.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2008 Wrapped! (December 22 2023 MTV 00s)
+https://archive.org/download/2008-wrapped-december-22-2023-mtv-00s/2008%20Wrapped%20December%2022%2C%202023%20MTV%2000s.ia.mp4
+#EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",2009 Wrapped! (December 12 2023 MTV 00s)
+https://archive.org/download/2009-wrapped-december-12-2023-mtv-00s/2009%20Wrapped%20December%2012%2C%202023%20MTV%2000s.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",
+
+
 
 
 
