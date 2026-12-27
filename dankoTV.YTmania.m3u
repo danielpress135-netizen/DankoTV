@@ -133,8 +133,6 @@ https://www.youtube.com/watch?v=SDIgu9pkcMA
 https://www.youtube.com/watch?v=DFYaNjzI1aI
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",Times Radio
 https://www.youtube.com/watch?v=3EaWrWqt7dk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",talkSPORT
-https://www.youtube.com/watch?v=uLWEssCrXYc
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A News" tvg-logo="https://i.imgur.com/6tWCzTp.png" group-title="YouTubeTV - English",aNEWS (TURK)
 https://www.youtube.com/watch?v=7PPN_D4E6QU
 #EXTINF:-1 tvg-id="AlabamaWeatherNetwork.us" tvg-name="Alabama Weather Network" tvg-logo="" group-title="YouTubeTV - English",Alabama Weather Network Live Channel
@@ -143,6 +141,33 @@ https://www.youtube.com/watch?v=ejbYGCblQWY
 https://www.youtube.com/watch?v=b-Yzp0l8cAM
 #EXTINF:-1 tvg-id="TVCNews.ng" tvg-name="TVC News International" tvg-logo="https://i.imgur.com/jaSq18B.png" group-title="YouTubeTV - English",TVC News International (Nigeria)
 https://www.youtube.com/watch?v=5qZKM7m1Moc
+
+
+
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Sport Mix",talkSPORT
+https://www.youtube.com/watch?v=uLWEssCrXYc
+#EXTINF:-1 tvg-id="FloHockey.us" tvg-name="FloHockey" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-title="YouTubeTV - Sport Mix",FloHockey
+https://www.youtube.com/watch?v=9aMu8HuYpRk
+#EXTINF:-1 tvg-id="FloRacing.us" tvg-name="FloRacing" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="YouTubeTV - Sport Mix",FloRacing
+https://www.youtube.com/watch?v=YA1ruaeoZZY
+#EXTINF:-1 tvg-id="TopCalcio24.it" tvg-name="Top Calcio 24" tvg-logo="https://i.imgur.com/qYPiXlB.png" group-title="YouTubeTV - Sport Mix",Top Calcio 24
+https://www.youtube.com/watch?v=smcQvzsh5Qo
+#EXTINF:-1 tvg-id="beINSportsHaber.tr" tvg-name="beIN SPORTS HABER Canlı" tvg-logo="https://i.imgur.com/QWo0x7S.jpg" group-title="YouTubeTV - Sport Mix",beIN SPORTS HABER Canlı
+https://www.youtube.com/watch?v=i7UpPgxfZZ8
+#EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="YouTubeTV - Sport Mix",A Spor  (Page)
+https://www.youtube.com/@ASpor
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Sport Mix",Flamengo TV (Page)
+https://www.youtube.com/@flamengo
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Sport Mix",TyC Sports (Page)
+https://www.youtube.com/@tycsports
+
+
+
+
+
+
 
 
 
@@ -325,8 +350,6 @@ https://www.youtube.com/watch?v=6B-nPOdP720
 https://www.youtube.com/watch?v=RNVNlJSUFoE
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",CNN TÜRK
 https://www.youtube.com/watch?v=6N8_r2uwLEc
-#EXTINF:-1 tvg-id="beINSportsHaber.tr" tvg-name="beIN SPORTS HABER Canlı" tvg-logo="https://i.imgur.com/QWo0x7S.jpg" group-title="YouTubeTV - TurkArab",beIN SPORTS HABER Canlı
-https://www.youtube.com/watch?v=i7UpPgxfZZ8
 #EXTINF:-1 tvg-id="SozcuTV.tr" tvg-name="SÖZCÜ TV Canlı" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="YouTubeTV - TurkArab",SÖZCÜ TV Canlı Yayını ᴴᴰ
 https://www.youtube.com/watch?v=ztmY_cCtUl0
 #EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-name="Haber Global TV" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="YouTubeTV - TurkArab",Haber Global TV ᴴᴰ Canlı TV İzle
@@ -567,8 +590,6 @@ https://www.youtube.com/@AvrupaYakasi
 https://www.youtube.com/@diyanettv
 #EXTINF:-1 tvg-id="DiyanetÇocukTV.tr" tvg-name="Diyanet Çocuk TV" tvg-logo="" group-title="YouTubeTV - Page",Diyanet Çocuk TV
 https://www.youtube.com/@DiyanetCocuk
-#EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="YouTubeTV - Page",A Spor
-https://www.youtube.com/@ASpor
 
 
 
