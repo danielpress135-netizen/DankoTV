@@ -333,30 +333,30 @@ https://www.youtube.com/watch?v=ztmY_cCtUl0
 https://www.youtube.com/watch?v=EqoCJ8BPxtE
 #EXTINF:-1 tvg-id="EuronewsArabic.ct" tvg-name="Euronews Arabic" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - TurkArab",Euronews Arabic
 https://www.youtube.com/watch?v=A8eHIQdTpvQ
-#EXTINF:-1 tvg-id="" tvg-name="Asharq Bloomberg" tvg-logo="" group-title="YouTubeTV - TurkArab",Asharq Bloomberg
+#EXTINF:-1 tvg-id="AsharqBloomberg.sa" tvg-name="Asharq Bloomberg" tvg-logo="https://i.imgur.com/M6K8cD3.jpeg" group-title="YouTubeTV - TurkArab",Asharq Bloomberg
 https://www.youtube.com/watch?v=f6VpkfV7m4Y
 #EXTINF:-1 tvg-id="DW.ar" tvg-name="DW Arabic" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="YouTubeTV - TurkArab",DW Arabic
 https://www.youtube.com/watch?v=AGkp2AL8e7o
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",Alaraby TV News
+#EXTINF:-1 tvg-id="AlArabyTV.qa" tvg-name="Alaraby TV News" tvg-logo="https://i.imgur.com/YMqWEe4.png" group-title="YouTubeTV - TurkArab",Alaraby TV News
 https://www.youtube.com/watch?v=e2RgSa1Wt5o
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",AlArabiya
+#EXTINF:-1 tvg-id="AlArabyTV.qa" tvg-name="AlArabiya" tvg-logo="https://i.imgur.com/YMqWEe4.png" group-title="YouTubeTV - TurkArab",AlArabiya
 https://www.youtube.com/watch?v=n7eQejkXbnM
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",HSN
+#EXTINF:-1 tvg-id="HSN.us" tvg-name="HSN" tvg-logo="https://m.media-amazon.com/images/I/419RyCp4+WL.png" group-title="YouTubeTV - Shop",HSN
 https://www.youtube.com/watch?v=1ph8qQnjXts
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",HSN 2
+#EXTINF:-1 tvg-id="HSN2.us" tvg-name="HSN 2" tvg-logo="https://i.imgur.com/uXBPJHZ.png" group-title="YouTubeTV - Shop",HSN 2
 https://www.youtube.com/watch?v=q-BvtDrTnxc
 #EXTINF:-1 tvg-id="IdealWorldTV.uk" tvg-name="Ideal World TV" tvg-logo="https://i.imgur.com/su6GH7i.png" group-title="YouTubeTV - Shop",Ideal World TV UK
 https://www.youtube.com/watch?v=pNVWQQjMNqQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",PEARL TV
+#EXTINF:-1 tvg-id="PearlTV.de" tvg-name="PEARL TV" tvg-logo="https://i.imgur.com/NFj1qjr.png" group-title="YouTubeTV - Shop",PEARL TV
 https://www.youtube.com/watch?v=mLu0Y7jp8qA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",TJC
+#EXTINF:-1 tvg-id="TJC.uk" tvg-name="TJC" tvg-logo="https://i.imgur.com/fk5rEje.png" group-title="YouTubeTV - Shop",TJC
 https://www.youtube.com/watch?v=Zswxn5QW_54
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",Jewelry Television
+#EXTINF:-1 tvg-id="JewelryTV.us" tvg-name="Jewelry Television" tvg-logo="https://i.imgur.com/mBcwks7.png" group-title="YouTubeTV - Shop",Jewelry Television
 https://www.youtube.com/watch?v=nL5H_f37WRE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",Fashion Finds
+#EXTINF:-1 tvg-id="FashionFinds.us" tvg-name="Fashion Finds" tvg-logo="https://i.imgur.com/GvDRZgq.png" group-title="YouTubeTV - Shop",Fashion Finds
 https://www.youtube.com/watch?v=RwZYu_c13kA
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",Outdoor Escape
 https://www.youtube.com/watch?v=c728BwxpS5s
@@ -364,91 +364,91 @@ https://www.youtube.com/watch?v=c728BwxpS5s
 https://www.youtube.com/watch?v=B-A-co6p2BI
 #EXTINF:-1 tvg-id="QVCExtra.uk" tvg-name="QVC Extra" tvg-logo="https://i.imgur.com/TIe5T9Z.png" group-title="YouTubeTV - Shop",QVC UK Extra Channel 
 https://www.youtube.com/watch?v=8m3sdzsPxXg
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",QVC  usa
+#EXTINF:-1 tvg-id="QVC.us" tvg-name="QVC" tvg-logo="https://i.pinimg.com/474x/d4/c9/a3/d4c9a3a77a771a43a58aa45f566dc52d.jpg" group-title="YouTubeTV - Shop",QVC  usa
 https://www.youtube.com/watch?v=pTooKFXna48
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",QVC 2  usa
+#EXTINF:-1 tvg-id="QVC2.us" tvg-name="QVC 2  usa" tvg-logo="https://i.imgur.com/NxbDjfI.png" group-title="YouTubeTV - Shop",QVC 2  usa
 https://www.youtube.com/watch?v=ott_wC2a06I
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",QVC 3  usa
+#EXTINF:-1 tvg-id="QVC3.us" tvg-name="QVC 3  usa" tvg-logo="https://i.imgur.com/edswdOO.png" group-title="YouTubeTV - Shop",QVC 3  usa
 https://www.youtube.com/watch?v=xBGuhy6YpbA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",QVC En Español
+#EXTINF:-1 tvg-id="QVCEnEspañol.us" tvg-name="QVC En Español" tvg-logo="https://i.imgur.com/EybRtsI.png" group-title="YouTubeTV - Shop",QVC En Español
 https://www.youtube.com/watch?v=NX0xNK6iN10
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",QVC Italia
+#EXTINF:-1 tvg-id="QVC.it" tvg-name="QVC Italia" tvg-logo="https://i.imgur.com/6TWUVrh.png" group-title="YouTubeTV - Shop",QVC Italia
 https://www.youtube.com/watch?v=Bh9H_dD4XcI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",QVC 1 GERMAN
+#EXTINF:-1 tvg-id="QVC.de" tvg-name="QVC 1 GERMAN" tvg-logo="https://i.imgur.com/EybRtsI.png" group-title="YouTubeTV - Shop",QVC 1 GERMAN
 https://www.youtube.com/watch?v=zyArwYJdK9c
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",QVC 2 GERMAN
+#EXTINF:-1 tvg-id="QVCZwei.de" tvg-name="QVC 2 GERMAN" tvg-logo="https://i.imgur.com/f94kPed.png" group-title="YouTubeTV - Shop",QVC 2 GERMAN
 https://www.youtube.com/watch?v=UcbiF9UXX8Q
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",JUWELO GERMAN
+#EXTINF:-1 tvg-id="Juwelo.de" tvg-name="JUWELO GERMAN" tvg-logo="https://i.imgur.com/vmX8Qin.png" group-title="YouTubeTV - Shop",JUWELO GERMAN
 https://www.youtube.com/watch?v=GDASUedmRnQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Shop",HSE GERMAN
+#EXTINF:-1 tvg-id="HSE.de" tvg-name="HSE GERMAN" tvg-logo="https://i.imgur.com/IecRNCk.png" group-title="YouTubeTV - Shop",HSE GERMAN
 https://www.youtube.com/watch?v=WjGNsuKEPDg
 
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",CCTV4
+#EXTINF:-1 tvg-id="CCTV4Europe.cn" tvg-name="CCTV4" tvg-logo="https://i.imgur.com/HGLFdfk.png" group-title="YouTubeTV - Asia",CCTV4
 https://www.youtube.com/watch?v=X-HTZdV960U
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",EBC 24h live news (Taiwan)
+#EXTINF:-1 tvg-id="EBCNews.tw" tvg-name="EBC 24h live news" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="YouTubeTV - Asia",EBC 24h live news (Taiwan)
 https://www.youtube.com/watch?v=V1p33hqPrUk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",CTV news HD  Taiwan
+#EXTINF:-1 tvg-id="CTVNewsChannel.tw" tvg-name="CTV news HD  Taiwan" tvg-logo="https://i.imgur.com/0CYU3N0.png" group-title="YouTubeTV - Asia",CTV news HD  Taiwan
 https://www.youtube.com/watch?v=TCnaIE_SAtM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",TVBS NEWS Taiwan HD
+#EXTINF:-1 tvg-id="TVBSNews.tw" tvg-name="TVBS NEWS Taiwan HD" tvg-logo="https://i.imgur.com/171lwfg.png" group-title="YouTubeTV - Asia",TVBS NEWS Taiwan HD
 https://www.youtube.com/watch?v=2mCSYvcfhtc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",TVBS NEWS Taiwan LIVE
+#EXTINF:-1 tvg-id="TVBSNews.tw" tvg-name="TVBS NEWS Taiwan LIVE" tvg-logo="https://i.imgur.com/171lwfg.png" group-title="YouTubeTV - Asia",TVBS NEWS Taiwan LIVE
 https://www.youtube.com/watch?v=m_dhMSvUCIc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",EBC Financial News Taiwan int
+#EXTINF:-1 tvg-id="EBCFinancialNewsInternational.tw" tvg-name="EBC Financial News Taiwan int" tvg-logo="https://i.imgur.com/uFDkOhV.png" group-title="YouTubeTV - Asia",EBC Financial News Taiwan int
 https://www.youtube.com/watch?v=1I2iq41Akmo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",EBC Financial News Taiwan
+#EXTINF:-1 tvg-id="EBCFinancialNews.tw" tvg-name="EBC Financial News Taiwan" tvg-logo="https://i.imgur.com/uFDkOhV.png" group-title="YouTubeTV - Asia",EBC Financial News Taiwan
 https://www.youtube.com/watch?v=AEBeWMM1atA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",CTITV Taiwan News HD
+#EXTINF:-1 tvg-id="CTiTV.tw" tvg-name="CTITV Taiwan News HD" tvg-logo="https://i.imgur.com/tuI3pTz.png" group-title="YouTubeTV - Asia",CTITV Taiwan News HD
 https://www.youtube.com/watch?v=vr3XyVCR4T0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",setnews-ch54‬ Taiwan
+#EXTINF:-1 tvg-id="SETNews.tw" tvg-name="setnews-ch54‬ Taiwan" tvg-logo="https://i.imgur.com/EGVbAvJ.png" group-title="YouTubeTV - Asia",setnews-ch54‬ Taiwan
 https://www.youtube.com/watch?v=hGJkDZDchYI
 #EXTINF:-1 tvg-id="KBSKorea.kr" tvg-name="KBS Korea" tvg-logo="https://i.imgur.com/Dy1xwEd.png" group-title="YouTubeTV - Asia",KBS KOREA
 https://www.youtube.com/watch?v=OxQQsIvJTTU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",YTN (Korea)
+#EXTINF:-1 tvg-id="YTN.kr" tvg-name="YTN (Korea)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/YTN_logo_2014.svg/960px-YTN_logo_2014.svg.png" group-title="YouTubeTV - Asia",YTN (Korea)
 https://www.youtube.com/watch?v=qkBMMCs8sB4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",YonhapnewsTV (Korea)
+#EXTINF:-1 tvg-id="YonhapNewsTV.kr" tvg-name="Yonhap News TV" tvg-logo="https://i.imgur.com/3aLkU2I.png" group-title="YouTubeTV - Asia",YonhapnewsTV (Korea)
 https://www.youtube.com/watch?v=6QZ_qc75ihU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",MBC NEWS (Korea)
+#EXTINF:-1 tvg-id="MBCNews.kr" tvg-name="MBC NEWS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/MBC_News_2018.svg/960px-MBC_News_2018.svg.png" group-title="YouTubeTV - Asia",MBC NEWS (Korea)
 https://www.youtube.com/watch?v=q9bM12ucTIY
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",MKeconomy_TV (Korea) [라이브] 대한민국 대표 재테크 채널 매일경제TV
 https://www.youtube.com/watch?v=s9xL1DpBsfQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",Yonhap Infomax TV (Korea) 연합뉴스경제
+#EXTINF:-1 tvg-id="YonhapNewsTV.kr" tvg-name="Yonhap Infomax" tvg-logo="https://i.imgur.com/3aLkU2I.png" group-title="YouTubeTV - Asia",Yonhap Infomax TV (Korea) 연합뉴스경제
 https://www.youtube.com/watch?v=yhpbioCP6nA
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",Seoul Economy TV   (Korea) 트레이딩 No.1 서울경제TV│주식│증권│재테크
 https://www.youtube.com/watch?v=fIHnmEmNeYg
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",TomatoTV (Korea)
+#EXTINF:-1 tvg-id="TomatoTV.kr" tvg-name="TomatoTV" tvg-logo="https://i.imgur.com/g8UJus1.png" group-title="YouTubeTV - Asia",TomatoTV (Korea)
 https://www.youtube.com/watch?v=w05Ejc0iOVI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",NIPPON TV (NNN NEWS JAPAN)
+#EXTINF:-1 tvg-id="NipponTV.jp" tvg-name="" tvg-logo="https://i.imgur.com/IxD8V5X.png" group-title="YouTubeTV - Asia",NIPPON TV (NNN NEWS JAPAN)
 https://www.youtube.com/watch?v=t9kwjZBLI-A
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",ANN NEWS24  (JAPAN)
 https://www.youtube.com/watch?v=coYw-eVU0Ks
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",HTB (HOKKAIDO News Japan)
+#EXTINF:-1 tvg-id="HTBHokkaidoNews24.jp" tvg-name="HTB Hokkaido News 24" tvg-logo="https://i.imgur.com/yqUItvM.png" group-title="YouTubeTV - Asia",HTB (HOKKAIDO News Japan)
 https://www.youtube.com/watch?v=tvgbZZYS4Nk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",TBS NEWS DIG JAPAN
+#EXTINF:-1 tvg-id="TBSNewsDig.jp" tvg-name="TBS NEWS DIG" tvg-logo="https://i.imgur.com/9ZhFHap.png" group-title="YouTubeTV - Asia",TBS NEWS DIG JAPAN
 https://www.youtube.com/watch?v=Anr15FA9OCI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",メ～テレ NEWS (NagoyaTVnewsCH Japan)
+#EXTINF:-1 tvg-id="MeTele.jp" tvg-name="Me-Tele" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nagoya_Nbn_logo.svg/3840px-Nagoya_Nbn_logo.svg.png" group-title="YouTubeTV - Asia",メ～テレ NEWS (NagoyaTVnewsCH Japan)
 https://www.youtube.com/watch?v=-C6FE2m7kX8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",home-tv.news Japan
+#EXTINF:-1 tvg-id="HOMEHiroshimaNews.jp" tvg-name="home-tv.news" tvg-logo="https://i.imgur.com/RT0vW2v.jpg" group-title="YouTubeTV - Asia",home-tv.news Japan
 https://www.youtube.com/watch?v=e2pgLUmaxGs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",STV NEWS Japan
+#EXTINF:-1 tvg-id="STVNewsHokkaido.jp" tvg-name="STV News Hokkaido" tvg-logo="https://i.imgur.com/oyQ2FnC.jpg" group-title="YouTubeTV - Asia",STV NEWS Japan
 https://www.youtube.com/watch?v=Fc70w2PSU5I
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",NDTV India
+#EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png" group-title="YouTubeTV - Asia",NDTV India
 https://www.youtube.com/watch?v=MN8p-Vrn6G0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",TV9 KANNADA NEWS India
+#EXTINF:-1 tvg-id="TV9Kannada.in" tvg-name="TV9 Kannada" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_KANNADA/images/LOGO_HD/image.png" group-title="YouTubeTV - Asia",TV9 KANNADA NEWS India
 https://www.youtube.com/watch?v=jdJoOhqCipA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",TV9 BANGLA NEWS India
+#EXTINF:-1 tvg-id="TV9Bangla.in" tvg-name="TV9 BANGLA NEWS" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png" group-title="YouTubeTV - Asia",TV9 BANGLA NEWS India
 https://www.youtube.com/watch?v=8FHh-x-v4fg
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",INDIA TODAY
+#EXTINF:-1 tvg-id="IndiaToday.in" tvg-name="INDIA TODAY" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TODAY/images/LOGO_HD/image.png" group-title="YouTubeTV - Asia",INDIA TODAY
 https://www.youtube.com/watch?v=sYZtOFzM78M
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",CNN-News18 India
+#EXTINF:-1 tvg-id="CNNNews18.in" tvg-name="CNN News 18" tvg-logo="https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540" group-title="YouTubeTV - Asia",CNN-News18 India
 https://www.youtube.com/watch?v=rfDx1HMvXbQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",Sakshi TV Telugu News India
+#EXTINF:-1 tvg-id="SakshiTV.in" tvg-name="Sakshi TV Telugu News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAKSHI_TV/images/LOGO_HD/image.png" group-title="YouTubeTV - Asia",Sakshi TV Telugu News India
 https://www.youtube.com/watch?v=ocy5UgWokKQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",ZEE 24 Kalak Gujarati India
+#EXTINF:-1 tvg-id="Zee24Kalak.in" tvg-name="ZEE 24 Kalak Gujarati" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png?lock=720x540" group-title="YouTubeTV - Asia",ZEE 24 Kalak Gujarati India
 https://www.youtube.com/watch?v=yiNWUCMRcPw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Asia",GNT - Good News Today India
+#EXTINF:-1 tvg-id="GoodNewsToday.in" tvg-name="GNT - Good News Today India" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY/images/LOGO_HD/image.png" group-title="YouTubeTV - Asia",GNT - Good News Today India
 https://www.youtube.com/watch?v=48XByVquIy4
 
 
@@ -459,11 +459,11 @@ https://www.youtube.com/watch?v=48XByVquIy4
 https://www.youtube.com/@NBCNews
 #EXTINF:-1 tvg-id="oe24TV.at" tvg-name="oe24 TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Oe24TV_Logo_2016.svg/960px-Oe24TV_Logo_2016.svg.png" group-title="YouTubeTV - Page",OE24 TV  (AUSTRIA)
 https://www.youtube.com/@oe24TV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",ТВ Стойчев (BULGARIA)
+#EXTINF:-1 tvg-id="TVStoychev.bg" tvg-name="ТВ Стойчев" tvg-logo="" group-title="YouTubeTV - Page",ТВ Стойчев (BULGARIA)
 https://www.youtube.com/@StoichevTV
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Plovdivska Pravoslavna TV (BULGARIA)
+#EXTINF:-1 tvg-id="PlovdivOrthodoxTV.bg" tvg-name="Пловдивска Православна телевизия" tvg-logo="" group-title="YouTubeTV - Page",Plovdivska Pravoslavna TV (BULGARIA)
 https://www.youtube.com/@%D0%9F%D0%BB%D0%BE%D0%B2%D0%B4%D0%B8%D0%B2%D1%81%D0%BA%D0%B0%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%8F-%D1%803%D1%83
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",ДОБРУДЖА ТВ  (BULGARIA)
+#EXTINF:-1 tvg-id="TVDobrudzha.bg" tvg-name="ДОБРУДЖА ТВ" tvg-logo="https://i.imgur.com/dwLKQNK.png" group-title="YouTubeTV - Page",ДОБРУДЖА ТВ  (BULGARIA)
 https://www.youtube.com/@%D0%94%D0%9E%D0%91%D0%A0%D0%A3%D0%94%D0%96%D0%90%D0%A2%D0%92-%D0%B82%D0%BD
 #EXTINF:-1 tvg-id="CGTNRussian.cn" tvg-name="CGTN Russian" tvg-logo="https://i.imgur.com/nDWkCmL.png" group-title="YouTubeTV - Page",CGTN Russian
 https://www.youtube.com/cgtnrussian
@@ -481,7 +481,9 @@ https://www.youtube.com/@TelewizjaOlsztynPL
 https://www.youtube.com/@telewizjazary9580
 #EXTINF:-1 tvg-id="TelewizjaZabrze.pl" tvg-name="Telewizja Zabrze" tvg-logo="https://i.imgur.com/O9eDefP.png" group-title="YouTubeTV - Page",Telewizja Zabrze
 https://www.youtube.com/@TelewizjaZabrzePL
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",CANAL 26 Argentina 4k
+#EXTINF:-1 tvg-id="TrusoTV.pl" tvg-name="Truso TV" tvg-logo="ttps://i.imgur.com/GUsauxk.png" group-title="YouTubeTV - Page",Truso TV Poland
+https://www.youtube.com/@ExpressElbl%C4%85g_news
+#EXTINF:-1 tvg-id="Canal26.ar" tvg-name="CANAL 26" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="YouTubeTV - Page",CANAL 26 Argentina 4k
 https://www.youtube.com/@canal26
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Jahorina TV - Vaša Online Televizija (VIVO STUDIO)
 https://www.youtube.com/@vipmediagroup1
@@ -489,49 +491,47 @@ https://www.youtube.com/@vipmediagroup1
 https://www.youtube.com/@arcadia-tv-live
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",River Monsters 
 https://www.youtube.com/@rivermonsters
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",All The K-POP
+#EXTINF:-1 tvg-id="AlltheKPop.kr" tvg-name="All The K-POP" tvg-logo="https://i.imgur.com/IFLXi6n.png" group-title="YouTubeTV - Page",All The K-POP
 https://www.youtube.com/@ALLTHEKPOP
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Televisa Guadalajara
+#EXTINF:-1 tvg-id="TelevisaGuadalajara.mx" tvg-name="Televisa Guadalajara" tvg-logo="https://i.imgur.com/Ow0vROp.png" group-title="YouTubeTV - Page",Televisa Guadalajara Mexico
 https://www.youtube.com/@televisaguadalajara
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Televisa Veracruz
+#EXTINF:-1 tvg-id="TelevisaVeracruz.mx" tvg-name="Televisa Veracruz" tvg-logo="https://i.imgur.com/7UsilfH.png" group-title="YouTubeTV - Page",Televisa Veracruz
 https://www.youtube.com/@TelevisaVeracruzOficial
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",El Nueve Argentina
+#EXTINF:-1 tvg-id="ElNueve.ar" tvg-name="El Nueve" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="YouTubeTV - Page",El Nueve Argentina
 https://www.youtube.com/@elnueve
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Arise News (UK)
+#EXTINF:-1 tvg-id="AriseNews.uk" tvg-name="Arise News" tvg-logo="https://i.imgur.com/B5IXKIb.png" group-title="YouTubeTV - Page",Arise News (UK)
 https://www.youtube.com/@AriseNewsChannel
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",C5N EN VIVO
+#EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" tvg-logo="https://i.imgur.com/5ZNZYjO.png" group-title="YouTubeTV - Page",C5N EN VIVO
 https://www.youtube.com/@c5n
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Canal Siete (CANAL 7 ARGENTINA)
+#EXTINF:-1 tvg-id="CanalSiete.ar" tvg-name="Canal Siete" tvg-logo="https://i.imgur.com/NdQF9K9.png" group-title="YouTubeTV - Page",Canal Siete (CANAL 7 ARGENTINA)
 https://www.youtube.com/@CanalSieteOk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",wPolsce24
+#EXTINF:-1 tvg-id="WPolsce24PL.pl" tvg-name="w Polsce 24 TV" tvg-logo="https://i.imgur.com/HQ8UyhL.png" group-title="YouTubeTV - Page",w Polsce 24 TV
 https://www.youtube.com/@TelewizjawPolsce24
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Weather
-https://www.youtube.com/@BBC-Weather
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Earth Science
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="YouTubeTV - Page",BBC Earth Science
 https://www.youtube.com/@BBCEarthScience
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Earth Relax
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="YouTubeTV - Page",BBC Earth Relax
 https://www.youtube.com/@BBCEarthRelax
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Earth
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="YouTubeTV - Page",BBC Earth
 https://www.youtube.com/@bbcearth
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Timestamp
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/fx2z8M1.png" group-title="YouTubeTV - Page",BBC Timestamp
 https://www.youtube.com/@BBCTimestamp
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",BBC Comedy Greats
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/fx2z8M1.png" group-title="YouTubeTV - Page",BBC Comedy Greats
 https://www.youtube.com/@BBCComedyGreats
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",africa News
+#EXTINF:-1 tvg-id="AfricanewsEnglish.fr" tvg-name="" Africanews Englishtvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/6669892cbac4421ebc533679/images/logo_20231218_175639_70.png" group-title="YouTubeTV - Page",africa News
 https://www.youtube.com/@africanews
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Anger Management
+#EXTINF:-1 tvg-id="AngerManagementChannel.us" tvg-name="Anger Management Channel" tvg-logo="https://i.imgur.com/VXZgrNy.png" group-title="YouTubeTV - Page",Anger Management Channel
 https://www.youtube.com/@AngerManagementOfficial
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",The Carol Burnett Show
+#EXTINF:-1 tvg-id="TheCarolBurnettShow.us" tvg-name="The Carol Burnett Show" tvg-logo="https://i.imgur.com/1a03FlX.png" group-title="YouTubeTV - Page",The Carol Burnett Show
 https://www.youtube.com/@CarolBurnettShow
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Mr Bean
+#EXTINF:-1 tvg-id="" tvg-name="Mr Bean" tvg-logo="https://i.imgur.com/5RZ78WP.png" group-title="YouTubeTV - Page",Mr Bean
 https://www.youtube.com/@MrBean
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Classic Mr Bean
+#EXTINF:-1 tvg-id="" tvg-name="Classic Mr Bean" tvg-logo="https://i.imgur.com/5RZ78WP.png" group-title="YouTubeTV - Page",Classic Mr Bean
 https://www.youtube.com/@ClassicMrBean
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",FilmRise Television
+#EXTINF:-1 tvg-id="" tvg-name="FilmRise Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cde90a84-972c-49ea-baf2-941a657dbeea/FilmRise_FreeMovies_1500x1000_logo_light.png" group-title="YouTubeTV - Page",FilmRise Television
 https://www.youtube.com/@FilmRiseTelevision
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Air Bud TV
 https://www.youtube.com/@airbudtv
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Cartoonito
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="YouTubeTV - Page",Cartoonito
 https://www.youtube.com/@cartoonito
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Popeye And Friends
 https://www.youtube.com/@PopeyeAndFriendsOfficial
@@ -543,28 +543,30 @@ https://www.youtube.com/@PAWPatrolBulgaria
 https://www.youtube.com/@AllOutHistory
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",criminals and crime fighters
 https://www.youtube.com/@criminalsandcrimefighters
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",WELT Nachrichtensender
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/s4TZoxx.png" group-title="YouTubeTV - Page",WELT Nachrichtensender
 https://www.youtube.com/WELTVideoTV
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Galileo
 https://www.youtube.com/@GalileoOffiziell
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Nat Geo Animals
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="YouTubeTV - Page",Nat Geo Animals
 https://www.youtube.com/@NatGeoAnimals
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/mkZbgdp.png" group-title="YouTubeTV - Page",Nat Geo Kids
+https://www.youtube.com/@natgeokids
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Made In History
 https://www.youtube.com/@MadeInHistory
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Nat Geo Kids
-https://www.youtube.com/@natgeokids
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Africa Uncensored
 https://www.youtube.com/@AfUncensored
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Science Channel
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/jVwWHP1.png" group-title="YouTubeTV - Page",Science Channel
 https://www.youtube.com/@sciencechannel
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",RecordMinute
 https://www.youtube.com/@recordminute
-#EXTINF:-1 tvg-id="963EasyRock.ph" tvg-name="96.3 Easy Rock" tvg-logo="https://i.imgur.com/IMFwHbp.png" group-title="YouTubeTV - Page",96.3 Easy Rock Manila
-https://www.youtube.com/@EasyRockManila
 #EXTINF:-1 tvg-id="CelebTVUK.uk" tvg-name="Celeb TV UK" tvg-logo="https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png" group-title="YouTubeTV - Page",Celeb TV UK
 https://www.youtube.com/@CelebTVUK
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Avrupa Yakası Bölümler
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" group-title="YouTubeTV - Page",Avrupa Yakası Bölümler
 https://www.youtube.com/@AvrupaYakasi
+#EXTINF:-1 tvg-id="DiyanetTV.tr" tvg-name="Diyanet TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" group-title="YouTubeTV - Page",Diyanet TV
+https://www.youtube.com/@diyanettv
+#EXTINF:-1 tvg-id="DiyanetÇocukTV.tr" tvg-name="Diyanet Çocuk TV" tvg-logo="" group-title="YouTubeTV - Page",Diyanet Çocuk TV
+https://www.youtube.com/@DiyanetCocuk
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="YouTubeTV - Page",A Spor
 https://www.youtube.com/@ASpor
 
