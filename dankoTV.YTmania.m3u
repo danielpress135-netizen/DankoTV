@@ -1,7 +1,7 @@
 #EXTM3U   x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
 
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",TRUMP TV - The Essentials Station
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",TRUMP TV - The Essentials Station White House
 https://www.youtube.com/watch?v=A4gNgHfZ-v4
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",Trump Report Station
 https://www.youtube.com/watch?v=P5mODouEKac
@@ -33,115 +33,115 @@ https://www.youtube.com/watch?v=1d50hM_esPA
 https://www.youtube.com/watch?v=HvZt-nh9sGg
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",ABC 7 New York
 https://www.youtube.com/watch?v=VrhYz4CL70I
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",The Victory Channel
+#EXTINF:-1 tvg-id="VictoryChannel.us" tvg-name="Victory Channel" tvg-logo="https://i.imgur.com/JvH5EdV.png" group-title="YouTubeTV - English",The Victory Channel
 https://www.youtube.com/watch?v=puUHK7ahyLo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",United Nations
+#EXTINF:-1 tvg-id="UNWebTV.us" tvg-name="UN Web TV" tvg-logo="https://i.imgur.com/UcAwBep.png" group-title="YouTubeTV - English",United Nations
 https://www.youtube.com/watch?v=vYRfQo6JMxc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",Amazing Facts TV
+#EXTINF:-1 tvg-id="AmazingFactsTV.us" tvg-name="Amazing Facts TV" tvg-logo="https://i.imgur.com/4d65Bev.png" group-title="YouTubeTV - English",Amazing Facts TV
 https://www.youtube.com/watch?v=OqXdgro9LJU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBN News
+#EXTINF:-1 tvg-id="CBNNews.us" tvg-name="CBN News" tvg-logo="https://i.imgur.com/gG2SWgG.png" group-title="YouTubeTV - English",CBN News
 https://www.youtube.com/watch?v=OviZBygJBOQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",News 12 New York
+#EXTINF:-1 tvg-id="News12PlusNewYork.us" tvg-name="News12+ New York" tvg-logo="https://i.ibb.co/tThKYM09/news12plus-NYC.jpg" group-title="YouTubeTV - English",News 12 New York
 https://www.youtube.com/watch?v=JEtvLd4B-AY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",6 abc Philadelphia
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="YouTubeTV - English",6 abc Philadelphia
 https://www.youtube.com/watch?v=sNi1KbGCJ3o
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",ABC11 Raleigh-Durham
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="YouTubeTV - English",ABC11 Raleigh-Durham
 https://www.youtube.com/watch?v=ueregi3uBNQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL NY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL NY
 https://www.youtube.com/watch?v=ADXWeM9wsDw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Minnesota 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Minnesota 
 https://www.youtube.com/watch?v=NL3DQm0B5wM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Phoenix
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Phoenix
 https://www.youtube.com/watch?v=qilQmQW8Dqg
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL San Francisco
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL San Francisco
 https://www.youtube.com/watch?v=rM8rkzxKZRs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Philadelphia
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Philadelphia
 https://www.youtube.com/watch?v=Yo5G6C9Qex8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Atlanta 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Atlanta 
 https://www.youtube.com/watch?v=egVaFAi74cI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Houston
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Houston
 https://www.youtube.com/watch?v=og9_jHrGwQg  
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Detroit
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Detroit
 https://www.youtube.com/watch?v=_Yf-hAf3mvM 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL DC
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL DC
 https://www.youtube.com/watch?v=CpYKIeqU1qc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Tampa Bay
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Tampa Bay
 https://www.youtube.com/watch?v=OY1dcr-zr6Q
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Seattle
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Seattle
 https://www.youtube.com/watch?v=BZ2eIuu0m_k
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Milwaukee
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Milwaukee
 https://www.youtube.com/watch?v=DwrIZbw5oig 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Austin
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Austin
 https://www.youtube.com/watch?v=4qiWy7ohNUI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Dallas
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Dallas
 https://www.youtube.com/watch?v=HkfKsRa9qnE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Orlando
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Orlando
 https://www.youtube.com/watch?v=8FOpii0O2mU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Chicago
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="YouTubeTV - English",FOX LOCAL Chicago
 https://www.youtube.com/watch?v=E2gGh3BEhEA
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX LOCAL Los Angeles
 https://www.youtube.com/watch?v=8u8pQ_uLGjo
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX19 NOW Weather Channel
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://pbs.twimg.com/profile_images/1638267683970924546/Do9lF3G2_400x400.jpg" group-title="YouTubeTV - English",FOX19 NOW Weather Channel
 https://www.youtube.com/watch?v=JONe76g4EKM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",FOX Weather Channel 
+#EXTINF:-1 tvg-id="FoxWeather.us" tvg-name="Fox Weather" tvg-logo="https://i.imgur.com/9zu00TZ.png" group-title="YouTubeTV - English",FOX Weather Channel 
 https://www.youtube.com/watch?v=wt6SIE7BXS8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CNBC Marathon - Documentaries and deep dives 24/7
+#EXTINF:-1 tvg-id="CNBCMarathon.us" tvg-name="CNBC Marathon" tvg-logo="https://i.ibb.co/zdcV1NX/cnbc-marathon.jpg" group-title="YouTubeTV - English",CNBC Marathon - Documentaries and deep dives 24/7
 https://www.youtube.com/watch?v=9NyxcX3rhQs
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",No Dunks 
 https://www.youtube.com/watch?v=qAwcOdH7qrs
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",nectarHouse Station
 https://www.youtube.com/watch?v=DkIdYHC_dsw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",Boston City TV
+#EXTINF:-1 tvg-id="BostonCityTV.us" tvg-name="Boston City TV" tvg-logo="https://i.imgur.com/6UJWhTN.png" group-title="YouTubeTV - English",Boston City TV
 https://www.youtube.com/watch?v=qPmMWGTV9bg
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Toronto
 https://www.youtube.com/watch?v=XnKMRk7RLz8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Saskatchewan
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Saskatchewan
 https://www.youtube.com/watch?v=XlMhLzwI1eY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Nova Scotia
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Nova Scotia
 https://www.youtube.com/watch?v=Utk7BN9X1Dk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Quebec
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Quebec
 https://www.youtube.com/watch?v=yYuNhmY4iLs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News New Brunswick
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News New Brunswick
 https://www.youtube.com/watch?v=GE63kL2HU7I
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Ottawa
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Ottawa
 https://www.youtube.com/watch?v=vapwNrS802k
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Calgary
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Calgary
 https://www.youtube.com/watch?v=GXan5ROsd08
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News British Columbia
 https://www.youtube.com/watch?v=OHt8RHPdxrw
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Edmonton
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Edmonton
 https://www.youtube.com/watch?v=ncgbz1TdPK0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Newfoundland and Labrador
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Newfoundland and Labrador
 https://www.youtube.com/watch?v=KJb3pSYYkTQ
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Manitoba
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Manitoba
 https://www.youtube.com/watch?v=aizaz75Or0M
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Prince Edward Island
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Prince Edward Island
 https://www.youtube.com/watch?v=7AdMRdh2L7s
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News Windsor
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News Windsor
 https://www.youtube.com/watch?v=gm-PuobKxd4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",CBC News North
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="YouTubeTV - English",CBC News North
 https://www.youtube.com/watch?v=KK-o-idbQho
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",WION LIVE News English
+#EXTINF:-1 tvg-id="WION.in" tvg-name="WION LIVE News English" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="YouTubeTV - English",WION LIVE News English
 https://www.youtube.com/watch?v=vfszY1JYbMc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",WION LIVE News world
+#EXTINF:-1 tvg-id="WION.in" tvg-name="WION LIVE News world" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="YouTubeTV - English",WION LIVE News world
 https://www.youtube.com/watch?v=X-7LAkvfA5s
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",GB News 
+#EXTINF:-1 tvg-id="GBNews.uk" tvg-name="GB News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/GB_News_Logo.svg/960px-GB_News_Logo.svg.png" group-title="YouTubeTV - English",GB News 
 https://www.youtube.com/watch?v=EDbWwVR7i9Q
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",NBC10 Philadelphia News
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC10 Philadelphia News" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="YouTubeTV - English",NBC10 Philadelphia News
 https://www.youtube.com/watch?v=SDIgu9pkcMA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",Talk TV
+#EXTINF:-1 tvg-id="TalkTV.uk" tvg-name="Talk TV" tvg-logo="https://i.imgur.com/KxHWpQB.png" group-title="YouTubeTV - English",Talk TV
 https://www.youtube.com/watch?v=DFYaNjzI1aI
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",Times Radio
 https://www.youtube.com/watch?v=3EaWrWqt7dk
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",talkSPORT
 https://www.youtube.com/watch?v=uLWEssCrXYc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",aNEWS (TURK)
+#EXTINF:-1 tvg-id="ANews.tr" tvg-name="A News" tvg-logo="https://i.imgur.com/6tWCzTp.png" group-title="YouTubeTV - English",aNEWS (TURK)
 https://www.youtube.com/watch?v=7PPN_D4E6QU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",Alabama Weather Network Live Channel
+#EXTINF:-1 tvg-id="AlabamaWeatherNetwork.us" tvg-name="Alabama Weather Network" tvg-logo="" group-title="YouTubeTV - English",Alabama Weather Network Live Channel
 https://www.youtube.com/watch?v=ejbYGCblQWY
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",TVC News Nigeria
+#EXTINF:-1 tvg-id="TVCNews.ng" tvg-name="TVC News Nigeria" tvg-logo="https://i.imgur.com/jaSq18B.png" group-title="YouTubeTV - English",TVC News Nigeria
 https://www.youtube.com/watch?v=b-Yzp0l8cAM
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - English",TVC News International (Nigeria)
+#EXTINF:-1 tvg-id="TVCNews.ng" tvg-name="TVC News International" tvg-logo="https://i.imgur.com/jaSq18B.png" group-title="YouTubeTV - English",TVC News International (Nigeria)
 https://www.youtube.com/watch?v=5qZKM7m1Moc
 
 
@@ -162,7 +162,7 @@ https://www.youtube.com/watch?v=N3Q79shdnpU
 https://www.youtube.com/watch?v=lwYzwdBiaho
 #EXTINF:-1 tvg-id="EuronewsKazakh.kz" tvg-name="Euronews Kazakh" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews Kazakh 
 https://www.youtube.com/watch?v=iW7mGG9GXTU
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",Hayat 2 - Ispuni mi želju TV  (Hayat originalni format) 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/NThsVzJ.png" group-title="YouTubeTV - Europa+",Hayat 2 - Ispuni mi želju TV  (Hayat originalni format) 
 https://www.youtube.com/watch?v=0lF5etmcmgs
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",LRT LITUANICA
 https://www.youtube.com/watch?v=m67gYVnA100
@@ -174,7 +174,7 @@ https://www.youtube.com/watch?v=NG7ZX42nZKc
 https://www.youtube.com/watch?v=a47ckXKZjxI
 #EXTINF:-1 tvg-id="EuronewsFrench.fr" tvg-name="Euronews Français" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews français
 https://www.youtube.com/watch?v=NiRIbKwAejk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",tv.berlin
+#EXTINF:-1 tvg-id="TVBerlin.de" tvg-name="tv.berlin" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Tv.berlin_2009.svg/960px-Tv.berlin_2009.svg.png" group-title="YouTubeTV - Europa+",tv.berlin
 https://www.youtube.com/watch?v=Kwz-0udZwEQ
 #EXTINF:-1 tvg-id="EuronewsGerman.fr" tvg-name="Euronews Deutsch" tvg-logo="https://staticcyl.euronews.com/wp-content/uploads/2023/03/Logo_Euronews_white-on-neon_german_RGB.png" group-title="YouTubeTV - Europa+",Euronews Deutsch
 https://www.youtube.com/watch?v=CQ3KsEbsYHs
@@ -198,26 +198,24 @@ https://www.youtube.com/watch?v=3jKb-uThfrg
 https://www.youtube.com/watch?v=0dL2w6ybTuU
 #EXTINF:-1 tvg-id="WPolscePL.pl" tvg-name="Telewizja wPolsce24" tvg-logo="https://i.imgur.com/HQ8UyhL.png" group-title="YouTubeTV - Europa+",Telewizja wPolsce24
 https://www.youtube.com/watch?v=gGx8duUytTE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",A24 EN VIVO
+#EXTINF:-1 tvg-id="" tvg-name="A24" tvg-logo="https://i.ibb.co/TxJWSBds/A24-2025-svg.png" group-title="YouTubeTV - Europa+",A24 EN VIVO
 https://www.youtube.com/watch?v=ArKbAx1K-2U
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",CANAL 24H 
+#EXTINF:-1 tvg-id="A24.ar" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",CANAL 24H 
 https://www.youtube.com/watch?v=b4tE5aKhtlg
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",TELEFE NOTICIAS 24HS
+#EXTINF:-1 tvg-id="TelefeNoticias.us" tvg-name="TELEFE NOTICIAS 24HS" tvg-logo="https://i.imgur.com/GwdSxzV.png" group-title="YouTubeTV - Europa+",TELEFE NOTICIAS 24HS
 https://www.youtube.com/watch?v=XhAYcYpPzTc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",N+ FORO Noticias
+#EXTINF:-1 tvg-id="NPlusForo.mx" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ea/N%2B_Foro_2024.svg" group-title="YouTubeTV - Europa+",N+ FORO Noticias
 https://www.youtube.com/watch?v=p2AzyIEuFak 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",AMÉRICA TV INTERNACIONAL
+#EXTINF:-1 tvg-id="AmericaInternacional.ar" tvg-name="AMÉRICA TV INTERNACIONAL" tvg-logo="https://i.imgur.com/mqUqMU6.png" group-title="YouTubeTV - Europa+",AMÉRICA TV INTERNACIONAL
 https://www.youtube.com/watch?v=zcWXboTnous
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",N+ Monterrey 
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/TwBa344.png" group-title="YouTubeTV - Europa+",N+ Monterrey 
 https://www.youtube.com/watch?v=u_vBHLK0Ppc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",Canal 6 Guadalajara
+#EXTINF:-1 tvg-id="Canal6.mx" tvg-name="Canal 6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Multimedios_Canal_Seis_Logo.svg" group-title="YouTubeTV - Europa+",Canal 6 Guadalajara
 https://www.youtube.com/watch?v=XDo_FvBYvUI
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",Azteca Noticias 
+#EXTINF:-1 tvg-id="ADNNoticias.mx" tvg-name="Azteca Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/ADN_Noticias_%282025%29.svg/1280px-ADN_Noticias_%282025%29.svg.png" group-title="YouTubeTV - Europa+",Azteca Noticias 
 https://www.youtube.com/watch?v=0j-UwUPyJO4
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",CANAL SIETE MENDOZA
+#EXTINF:-1 tvg-id="ElSiete.ar" tvg-name="CANAL SIETE MENDOZA" tvg-logo="https://i.imgur.com/yKb7nfP.png" group-title="YouTubeTV - Europa+",CANAL SIETE MENDOZA
 https://www.youtube.com/watch?v=Vh8xmLBJtR8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",A24 Argentina
-https://www.youtube.com/watch?v=ArKbAx1K-2U
 #EXTINF:-1 tvg-id="France24Español.fr" tvg-name="FRANCE 24 Español" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/France_24.png" group-title="YouTubeTV - Europa+",FRANCE 24 Español 
 https://www.youtube.com/watch?v=zTv0hCakAhg
 #EXTINF:-1 tvg-id="DW.es" tvg-name="DW Español" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="YouTubeTV - Europa+",DW Español
@@ -226,7 +224,7 @@ https://www.youtube.com/watch?v=yZh3xsFqCt8
 https://www.youtube.com/watch?v=O9mOtdZ-nSk
 #EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-name="Euronews Português" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - Europa+",Euronews em Português
 https://www.youtube.com/watch?v=XuZAl-ZPEcA
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Europa+",TV Brasil Internacional
+#EXTINF:-1 tvg-id="TVBrasilInternacional.br" tvg-name="TV Brasil Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/e/ee/TV_Brasil_Internacional_2023.png" group-title="YouTubeTV - Europa+",TV Brasil Internacional
 https://www.youtube.com/watch?v=6NocD2RQQOw
 
 
@@ -313,28 +311,26 @@ https://www.youtube.com/watch?v=2RRKytSJ3hg
 
 
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",Show MAX Canlı
+#EXTINF:-1 tvg-id="ShowMax.tr" tvg-name="Show Max" tvg-logo="https://i.imgur.com/456FWA7.png" group-title="YouTubeTV - TurkArab",Show MAX Canlı
 https://www.youtube.com/watch?v=Y3vGHFrsqrs
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",a2 Canlı
+#EXTINF:-1 tvg-id="A2TV.tr" tvg-name="a2 Canlı" tvg-logo="https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png" group-title="YouTubeTV - TurkArab",a2 Canlı
 https://www.youtube.com/watch?v=GqkJcl5S2_A
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",Star TV - Canlı
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="YouTubeTV - TurkArab",Star TV - Canlı
 https://www.youtube.com/watch?v=82O6yOy_XwE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",NTV Canlı
+#EXTINF:-1 tvg-id="NTV.tr" tvg-name="NTV Canlı" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png" group-title="YouTubeTV - TurkArab",NTV Canlı
 https://www.youtube.com/watch?v=pqq5c6k70kk
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",24 TV Canlı
+#EXTINF:-1 tvg-id="24TV.tr" tvg-name="24 TV Canlı" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="YouTubeTV - TurkArab",24 TV Canlı
 https://www.youtube.com/watch?v=6B-nPOdP720
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",Habertürk TV Canlı
+#EXTINF:-1 tvg-id="HabertürkTV.tr" tvg-name="Habertürk TV" tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="YouTubeTV - TurkArab",Habertürk TV Canlı
 https://www.youtube.com/watch?v=RNVNlJSUFoE
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",CNN TÜRK
 https://www.youtube.com/watch?v=6N8_r2uwLEc
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",beIN SPORTS HABER Canlı
+#EXTINF:-1 tvg-id="beINSportsHaber.tr" tvg-name="beIN SPORTS HABER Canlı" tvg-logo="https://i.imgur.com/QWo0x7S.jpg" group-title="YouTubeTV - TurkArab",beIN SPORTS HABER Canlı
 https://www.youtube.com/watch?v=i7UpPgxfZZ8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",SÖZCÜ TV Canlı Yayını ᴴᴰ
+#EXTINF:-1 tvg-id="SozcuTV.tr" tvg-name="SÖZCÜ TV Canlı" tvg-logo="https://i.imgur.com/BxpdvsG.png" group-title="YouTubeTV - TurkArab",SÖZCÜ TV Canlı Yayını ᴴᴰ
 https://www.youtube.com/watch?v=ztmY_cCtUl0
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",Haber Global TV ᴴᴰ Canlı TV İzle
+#EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-name="Haber Global TV" tvg-logo="https://i.imgur.com/fu6XeGS.png" group-title="YouTubeTV - TurkArab",Haber Global TV ᴴᴰ Canlı TV İzle
 https://www.youtube.com/watch?v=EqoCJ8BPxtE
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - TurkArab",Avrupa Yakası Bölümler
-https://www.youtube.com/watch?v=NGsjOrzwjZk
 #EXTINF:-1 tvg-id="EuronewsArabic.ct" tvg-name="Euronews Arabic" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="YouTubeTV - TurkArab",Euronews Arabic
 https://www.youtube.com/watch?v=A8eHIQdTpvQ
 #EXTINF:-1 tvg-id="" tvg-name="Asharq Bloomberg" tvg-logo="" group-title="YouTubeTV - TurkArab",Asharq Bloomberg
@@ -483,6 +479,8 @@ https://www.youtube.com/@tvlomza
 https://www.youtube.com/@TelewizjaOlsztynPL
 #EXTINF:-1 tvg-id="TelewizjaRegionalnaZary.pl" tvg-name="Telewizja Regionalna Zary" tvg-logo="https://i.imgur.com/FB9H8DO.png" group-title="YouTubeTV - Page",Telewizja Regionalna Zary
 https://www.youtube.com/@telewizjazary9580
+#EXTINF:-1 tvg-id="TelewizjaZabrze.pl" tvg-name="Telewizja Zabrze" tvg-logo="https://i.imgur.com/O9eDefP.png" group-title="YouTubeTV - Page",Telewizja Zabrze
+https://www.youtube.com/@TelewizjaZabrzePL
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",CANAL 26 Argentina 4k
 https://www.youtube.com/@canal26
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Jahorina TV - Vaša Online Televizija (VIVO STUDIO)
@@ -565,6 +563,11 @@ https://www.youtube.com/@recordminute
 https://www.youtube.com/@EasyRockManila
 #EXTINF:-1 tvg-id="CelebTVUK.uk" tvg-name="Celeb TV UK" tvg-logo="https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png" group-title="YouTubeTV - Page",Celeb TV UK
 https://www.youtube.com/@CelebTVUK
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Avrupa Yakası Bölümler
+https://www.youtube.com/@AvrupaYakasi
+#EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="YouTubeTV - Page",A Spor
+https://www.youtube.com/@ASpor
+
 
 
 
