@@ -473,6 +473,16 @@ https://www.youtube.com/@%D0%94%D0%9E%D0%91%D0%A0%D0%A3%D0%94%D0%96%D0%90%D0%A2%
 https://www.youtube.com/cgtnrussian
 #EXTINF:-1 tvg-id="TelewizjaRegionalnaZary.pl" tvg-name="Telewizja Regionalna Zary" tvg-logo="https://i.imgur.com/FB9H8DO.png" group-title="YouTubeTV - Page",Telewizja Wielkopolska
 https://www.youtube.com/@telewizjawielkopolska
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Lubuska TV Horyzont 
+https://www.youtube.com/@lubuskatv
+#EXTINF:-1 tvg-id="RTVP.pl" tvg-name="Regionalna TV Podlasie" tvg-logo="https://i.imgur.com/slyxgyO.png" group-title="YouTubeTV - Page",Regionalna TV Podlasie
+https://www.youtube.com/@redakcjartvp4066
+#EXTINF:-1 tvg-id="TelewizjaNarew.pl" tvg-name="Telewizja Narew" tvg-logo="https://i.imgur.com/RevNbUo.png" group-title="YouTubeTV - Page",Telewizja Narew
+https://www.youtube.com/@tvlomza
+#EXTINF:-1 tvg-id="TelewizjaOlsztyn.pl" tvg-name="Telewizja Olsztyn" tvg-logo="https://i.imgur.com/Gy3KZly.png" group-title="YouTubeTV - Page",Telewizja Olsztyn
+https://www.youtube.com/@TelewizjaOlsztynPL
+#EXTINF:-1 tvg-id="TelewizjaRegionalnaZary.pl" tvg-name="Telewizja Regionalna Zary" tvg-logo="https://i.imgur.com/FB9H8DO.png" group-title="YouTubeTV - Page",Telewizja Regionalna Zary
+https://www.youtube.com/@telewizjazary9580
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",CANAL 26 Argentina 4k
 https://www.youtube.com/@canal26
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV - Page",Jahorina TV - Vaša Online Televizija (VIVO STUDIO)
@@ -593,6 +603,8 @@ https://www.youtube.com/watch?v=a7vGyQ8qxrc
 https://www.youtube.com/watch?v=Wtkj2kTN4hA
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - Rock'n'Metal",Avenged - Sevenfold TV  
 https://www.youtube.com/watch?v=7Tusnkm0VbY
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - Rock'n'Metal",Motley Crue - MCTV
+https://www.youtube.com/watch?v=2qrlneeo9Kg
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - Rock'n'Metal",Saurom - Station (Spain) 
 https://www.youtube.com/watch?v=e70j7AGv6NQ
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="YouTubeTV(M) - Rock'n'Metal",Dire Straits - The Station
