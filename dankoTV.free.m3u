@@ -3109,27 +3109,12 @@ https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8
 #EXTINF:-1 tvg-id="TVASTA.pl" tvg-name="TV ASTA" tvg-logo="https://i.imgur.com/5g7lq9N.png" group-title="Poland-TV",TV ASTA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVToya.pl" tvg-name="TV Toya" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/TV_TOYA_Nowe_Logo_od_2014.svg/960px-TV_TOYA_Nowe_Logo_od_2014.svg.png" group-title="Poland-TV",TV Toya
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://cdn-1-go.toya.net.pl/live/383OT_jFkKs8mU-AmkNHow/1798370519/001_toyahd_hls/index.m3u8
 #EXTINF:-1 tvg-id="TVTrwam.pl" tvg-name="TV Trwam" tvg-logo="https://i.imgur.com/yq10wS5.png" group-title="Poland-TV",TV Trwam
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://live-ch1.trwam.cf.insyscd.net/out/v1/b99041a282774d4a8fe84a54243af5de/trwamtv-live-ch1.mpd
 #EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP Polonia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png" group-title="Poland-TV",TVP Polonia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://ec03-poz2.v4.cache.orange.pl/tvp/live/rZubB-_5iYNb5vzSwiIiEw/1798373391/video/live/live251/catchup/T4D/master.m3u8
-#EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP Polonia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png" group-title="Poland-TV",TVP Polonia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://redir.v4.cache.orange.pl/tvp/live/rZubB-_5iYNb5vzSwiIiEw/1798373391/video/live/live251/catchup/T4D/master.m3u8
-#EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP Polonia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TVP_Polonia_Logo_2020.svg/960px-TVP_Polonia_Logo_2020.svg.png" group-title="Poland-TV",TVP Polonia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://rr-merk3.cdn.tvp.pl/token/video/live/51696820/20261227/3003055758/Q4hFtGbbVJ59JZaIDLyOHaPa5RT0fqyB5cwBos1LkpSey61wGo30Xc74hHJR43kY-CIh_6tXz0YSrA-qhXflDA8ngBfdt9cVTeyZjx30-i6PUaoHMk2FqZWIqugXz0c4YQIusQFm6tNr1CFUcTmB-3Gy66RNT0CeqMqMnxqnp4A/master.m3u8?useragent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A162.0%29+Gecko%2F20100101+Firefox%2F162.0&userid=76f7aca6fdec5d9e8394fe31849328ef&dvr=1800000
-#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP Info" tvg-logo="https://i.imgur.com/qXrrNxv.png" group-title="Poland-TV",TVP Info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://redir.v4.cache.orange.pl/tvp/live/aoPKJi4CpUUsAzxVSd0Rnw/1798373902/video/live/live251/catchup/INF/master.m3u8
-#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP Info" tvg-logo="https://i.imgur.com/qXrrNxv.png" group-title="Poland-TV",TVP Info
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://ec02-waw2.v4.cache.orange.pl/tvp/live/aoPKJi4CpUUsAzxVSd0Rnw/1798373902/video/live/live251/catchup/INF/master.m3u8
+https://rr-merk3.cdn.tvp.pl/token/video/live/51696824/20261228/3003055758/ccxIsBnFYX7YiJvbG7Koo6OhkECYs5OBod-vYILw4YgdPr6IYYCjeUGVC-g52_n2c16XprrWEhaTOdWPsPalEVrrfpcj-SuszLv5KyUn_x8fobeZUO3zLNxwg99_nQA6D8ml7Cqdk73vq31oW8GML_xZz6wxZRmvUZsOygS_leM/master.m3u8?useragent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A162.0%29+Gecko%2F20100101+Firefox%2F162.0&userid=76f7aca6fdec5d9e8394fe31849328ef&dvr=1800000
 #EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP Info" tvg-logo="https://i.imgur.com/qXrrNxv.png" group-title="Poland-TV",TVP Info
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://rr-merk3.cdn.tvp.pl/token/video/live/51696820/20261227/3003055758/Q4hFtGbbVJ59JZaIDLyOHaPa5RT0fqyB5cwBos1LkpSey61wGo30Xc74hHJR43kY-CIh_6tXz0YSrA-qhXflDA8ngBfdt9cVTeyZjx30-i6PUaoHMk2FqZWIqugXz0c4YQIusQFm6tNr1CFUcTmB-3Gy66RNT0CeqMqMnxqnp4A/master.m3u8?useragent=Mozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%3B+rv%3A162.0%29+Gecko%2F20100101+Firefox%2F162.0&userid=76f7aca6fdec5d9e8394fe31849328ef&dvr=1800000
