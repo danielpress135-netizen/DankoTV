@@ -2677,7 +2677,7 @@ https://streaming.exclusive.radio/er/ironmaiden/icecast.audio
 https://stream.pcradio.ru/Manowar-hi
 #EXTINF:-1 tvg-logo="https://www.sabaton.net/wp-content/uploads/2020/07/Black-Logotype-PNG-1-2048x768.png" group-title="World-ROCK+🎵📻🎸/RADIO", Sabaton 
 https://stream.pcradio.ru/sabaton-hi 
-#EXTINF:-1 tvg-logo="https://images.fanart.tv/fanart/moore-gary-51842319684b8.png" group-title="World-ROCK+🎵📻🎸/RADIO", Exclusive Radio - Gary Moore 
+#EXTINF:-1 tvg-logo="https://www.spirit-of-metal.com/les%20goupes/G/Gary%20Moore/pics/2082980_logo.png" group-title="World-ROCK+🎵📻🎸/RADIO", Exclusive Radio - Gary Moore 
 https://streaming.exclusive.radio/er/garymoore/icecast.audio
 #EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2020/03/Black-Sabbath-logo.png" group-title="World-ROCK+🎵📻🎸/RADIO", Exclusive Radio - Black Sabbath
 https://streaming.exclusive.radio/er/blacksabbath/icecast.audio 
@@ -2693,7 +2693,7 @@ https://stream.vagalume.fm/hls/165577643598331/aac.m3u8
 https://streaming.exclusive.radio/er/alicecooper/icecast.audio
 #EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2020/02/Kiss-Logo.png" group-title="World-ROCK+🎵📻🎸/RADIO", Exclusive Radio - KISS
 https://streaming.exclusive.radio/er/kiss/icecast.audio 
-#EXTINF:-1 tvg-logo="https://images.fanart.tv/fanart/boston-507bd3aa8ad06.png" group-title="World-ROCK+🎵📻🎸/RADIO", Exclusive Radio - Boston
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/474x/02/87/df/0287df524bc33cd91aea8d83096da170.jpg" group-title="World-ROCK+🎵📻🎸/RADIO", Exclusive Radio - Boston
 https://streaming.exclusive.radio/er/boston/icecast.audio
 #EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2026/12/Avenged-Sevenfold-Logo.png" group-title="World-ROCK+🎵📻🎸/RADIO", Avenged Sevenfold 
 https://stream.pcradio.ru/avenged_sevenfold-hi  
@@ -2719,7 +2719,7 @@ https://stream.vagalume.fm/hls/1497301149923842/aac.m3u8
 https://streaming.exclusive.radio/er/roxette/icecast.audio
 #EXTINF:-1 tvg-logo="https://www.spirit-of-metal.com/les%20goupes/T/The%20AXE%20Project/pics/526806_logo.jpg" group-title="World-ROCK+🎵📻🎸/RADIO",The A.X.E. Project
 http://79.98.108.170:8004/autodj
-#EXTINF:-1 tvg-logo="https://images.fanart.tv/fanart/bowie-david-55ecb28407790.png" group-title="World-ROCK+🎵📻🎸/RADIO",80s80s Bowie
+#EXTINF:-1 tvg-logo="https://cdn.pixabay.com/photo/2016/08/19/00/31/david-bowie-1604332_1280.png" group-title="World-ROCK+🎵📻🎸/RADIO",80s80s Bowie
 https://regiocast.streamabc.net/regc-80s80sevent026349418-mp3-192-6884259?
 #EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2020/03/Queen-Logo.png" group-title="World-ROCK+🎵📻🎸/RADIO",80s80s Queen
 https://regiocast.streamabc.net/regc-80s80squeen8655545-mp3-192-1954187?
