@@ -237,10 +237,6 @@ https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=bO
 https://arhiz24.mediacdn.ru/sr1/arhis24/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",astrahan 24 (1080)
 https://yo6yql3j4vr.a.trbcdn.net/livemaster/1n8fu_08yw815p2o.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",bst tv (576)
-https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",Salyam (576)
-https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",НТВ (720)
 https://cdn.ntv.ru/ntv0_foreign/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",НТВ (720)
@@ -437,18 +433,6 @@ https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8?DVR
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/tracks-v1a1/rewind-3600.ts.m3u8?DVR&hls_proxy_host=19a8eea6df4c155292307c7060ae0012
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",WFC RU (1080)
 https://cdn.wfc.tv/cdn/stream-rus.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",Сити Эдем - Христианский
-https://cityeden.catcast.tv/content/34246/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",Сити Эдем Play
-https://cityeden.catcast.tv/content/34100/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",Сиртаки ТВ
-https://cityeden.catcast.tv/content/46421/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",Сити Эдем - Classic Music
-https://cityeden.catcast.tv/content/47400/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",Сити Эдем - Meditation Music
-https://cityeden.catcast.tv/content/47410/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",Бирма Play
-https://cityeden.catcast.tv/content/34364/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",PERPETUUM MOBILE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://stitch.teletarget.ru/limehd/perpetuummobile/index.m3u8
@@ -536,9 +520,12 @@ https://podcast.smotrim.ru/radio/hls3/RadioUnost/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",Радио Песни от Всей Души
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hls-01-povd.hostingradio.ru/povd/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RU🇷🇺",TMF RUS  (ssh101.com)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://lbgo.bozztv.com/ssh101/ssh101/tmfrus/playlist.m3u8
+#EXTINF:-1 tvg-id="TMF RUS" tvg-name="TMF RUS" tvg-logo="https://tmf-rus.ru/assets/tmf-logo.png" group-title="TV📺/RU🇷🇺",TMF RUS
+https://tmf-rus.ru/live/master.m3u8
+#EXTINF:-1 tvg-id="TMF RUS" tvg-name="TMF RUS" tvg-logo="https://tmf-rus.ru/assets/tmf-logo.png" group-title="TV📺/RU🇷🇺",TMF RUS
+https://live20.bozztv.com/akamaissh101/ssh101/tmfrus/playlist.m3u8
+#EXTINF:-1 tvg-id="TMF RUS" tvg-name="TMF RUS" tvg-logo="https://tmf-rus.ru/assets/tmf-logo.png" group-title="TV📺/RU🇷🇺",TMF RUS
+https://edge1-eu-west.picarto.tv/stream/hls/golive+TMFRUS/1_0/index.m3u8
 #EXTINF:-1 tvg-id="SilkWay.kz" tvg-name="Silk Way" tvg-logo="https://i.imgur.com/SJNDksF.png" group-title="TV📺/RU🇷🇺",Silk Way (Kazakhstan)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
@@ -572,9 +559,6 @@ https://bl.rutube.ru/livestream/b7d879feefadde4e04e516dde89012cd/index.m3u8?s=Uc
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Нижний Новгород 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/3c86a67da5919dde328f95c7da0f6a31/index.m3u8?s=yUn8leYoKYo0fCZAvDz58g&e=2085319036&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",ННТВ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=cGAzHfu5sGXb0kHHyCvp6w&e=2086030997&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Первый канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=iaAnMqyVLYBei2m503-p9A&e=2085319475&scheme=https
@@ -605,9 +589,6 @@ https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=Jp
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",360 Новости
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/d14fcf59cb7d07a26c48ebc8c6565f44/index.m3u8?s=CnFZ3pfJhp_ZnMlzcDtYBA&e=2085321908&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",РБК-Уфа
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/75957f55ed1e9b4e0ec00f8dd9594fcc/index.m3u8?s=hdvDjPwzR8pXPku9qsO1bg&e=2085322182&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",СОЮЗНЫЙ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=R54jyU7KYnpg2Ur5FRHx2A&e=2085322323&scheme=https
@@ -644,9 +625,6 @@ https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=ln
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Липецкое время
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=dX2euDdHRjlQoJWAex0WdA&e=2085325351&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Волга 24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=LvLkki8xYPaueDApejXiPw&e=2085325495&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",НТС Иркутск
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=6Ca_qFVHmc3jowAlbSRPnw&e=2085325642&scheme=https
@@ -707,9 +685,6 @@ https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=JK
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Вся Уфа
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=N5UUOgDWTKOD96_w-jqDLA&e=2085330089&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",ИЛЛИ ТВ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/eda2da42eea89951e4135141a30915f7/index.m3u8?s=BO_0YxUmJlX5ukVCTz1h4A&e=2085330206&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Мир Белогорья
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/31bd9a668e5dfe5feddb988c96c0998c/index.m3u8?s=ApveuCdGDo8hjFhGRIa9IA&e=2085330296&scheme=https
@@ -725,12 +700,6 @@ https://bl.rutube.ru/livestream/2d65c260e4b73ef162aca5df132e5147/index.m3u8?s=dJ
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Сургут 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/f520a781e91c3aa90fec5790cebd3fdb/index.m3u8?s=yAm6QOa3iFHpbZWlzhKr2A&e=2085331671&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Беларусь 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/da760ca73396be9f7bc1589dba81036b/index.m3u8?s=VPC8NBex7vMfXDW3zAfHlw&e=2085331772&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Первый информационный
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/b68e4526d60f0945b36853edee93aca8/index.m3u8?s=CV4eCIfhDcVJkqcT7QSc8w&e=2085332385&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Международный канал Первого
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/d0df7ad80fdc9909f9630efbdd2653f5/index.m3u8?s=43RWdfEM_Cq7uoaO79V-8Q&e=2085332553&scheme=https
@@ -794,9 +763,6 @@ https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=As
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",ЛТВ (Люберецкое телевидение)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=aI2RZ9IPX7JQhivxB8UIbQ&e=2085337423&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Ключайка
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=zNNkkp70kS2iNdQ6ALVgOg&e=2085337621&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Мой мир
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=-2Ybr08uwIj5KaydL7EeEQ&e=2085337705&scheme=https
@@ -806,9 +772,6 @@ https://bl.rutube.ru/livestream/75d440a39a0aa9b71f55a71341bebe1e/index.m3u8?s=pA
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Телеканал МЫ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=-MK9lWUx6XF5cON17JrMlA&e=2085338415&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",ВДОХ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/988ec7330fa38c8a1e5980ba7d02dbbe/index.m3u8?s=XFq93f-9EmtZ9HsDV0iUpQ&e=2085338807&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",ЦТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/d751dcb6c61658ec76461bc166d6e529/index.m3u8?s=eWVT2OyXFVgi4ChhfcUVqA&e=2085338943&scheme=https
@@ -830,9 +793,6 @@ https://bl.rutube.ru/livestream/5e5c002f266cbb781058c145b0522b5c/index.m3u8?s=M0
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Cоюз
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/80b308e455f2aceb498e5dccd58ca050/index.m3u8?s=Lq7h6sC7Rg5CGp3hFDALcQ&e=2085339594&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",ТБН
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/f0c302d2736a4066564b9b929b69507c/index.m3u8?s=QpI_VB9oJO_P_nMK6GakDA&e=2085340147&scheme=https
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/RUTUBE🇷🇺",Смайлик ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=_-tHPyDOysBDWBZvRLpKkw&e=2085340823&scheme=https
@@ -1010,8 +970,6 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 https://stream.rtl.lu/data/live/tele/rtltodayradio/index.m3u8
 #EXTINF:-1 tvg-id="SmashTVExplore.mt" tvg-name="Smash TV Explore" tvg-logo="https://i.imgur.com/Yg6ZWKu.png" group-title="TV📺/EN🇬🇧",Smash TV Explore (Malta)
 https://stream.smashmalta.com/live/webplayermt/livestream/17.m3u8
-#EXTINF:-1 tvg-id="The RiverChristianChannel.mt" tvg-name="The River Christian Channel" tvg-logo="https://i.imgur.com/Yg6ZWKu.png" group-title="TV📺/EN🇬🇧",The River Christian Channel (Malta)
-https://stream.smashmalta.com/live/webplayer/livestream/51.m3u8
 #EXTINF:-1 tvg-id="Smash7NewsTV.mt" tvg-name="Smash7 News TV" tvg-logo="https://i.imgur.com/Yg6ZWKu.png" group-title="TV📺/EN🇬🇧",Smash7 News TV (Malta)
 https://stream.smashmalta.com/live/webplayer/livestream/16.m3u8
 #EXTINF:-1 tvg-id="Africa24English.fr" tvg-name="Africa 24 English" tvg-logo="https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png" group-title="TV📺/EN🇬🇧",Africa 24 English (FRANCE)
@@ -1049,7 +1007,7 @@ https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m
 #EXTINF:-1 tvg-id="CityNewsEdmonton.ca" tvg-name="CityNews Edmonton" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="TV📺/EN🇬🇧",CityNews Edmonton  DVR (Canada)
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsToronto.ca" tvg-name="CityNews Toronto" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="TV📺/EN🇬🇧",CityNews Toronto  DVR (Canada)
-https://citynewsregional.akamaized.net/hls/live/1017963/Regional_Live_6/master.m3u8
+https://citynewsregional.akamaized.net/hls/live/20002916/Regional_Live_6/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsVancouver.ca" tvg-name="CityNews Vancouver" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="TV📺/EN🇬🇧",CityNews Vancouver  DVR (Canada)
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
 #EXTINF:-1 tvg-id="CPACEnglish.ca" tvg-name="CPAC English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2016_CPAC_logo.svg/960px-2016_CPAC_logo.svg.png" group-title="TV📺/EN🇬🇧",CPAC English DVR (Canada)
@@ -1061,7 +1019,7 @@ https://jstre.am/live/jsl:CXcUJudUIEp.m3u8
 #EXTINF:-1 tvg-id="HopeChannelCanada.ca" tvg-name="Hope Channel Canada" tvg-logo="https://i.imgur.com/AIDFtGr.png" group-title="TV📺/EN🇬🇧",Hope Channel Canada
 https://cdn-ca-yyz.b-cdn.net/hcorg_5sHLUPrgnAd/s/jsl_CXcUJudUIEp/master.m3u8
 #EXTINF:-1 tvg-id="JessTV.ca" tvg-name="Jess TV" tvg-logo="https://i.imgur.com/eJjV7Bu.png" group-title="TV📺/EN🇬🇧",Jess TV  (Canada)
-https://lbgo.bozztv.com/ssh101/ssh101/jesstv/playlist.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/jesstv/playlist.m3u8
 #EXTINF:-1 tvg-id="MiracleChannel.ca" tvg-name="Miracle Channel" tvg-logo="https://i.imgur.com/LvIfmR5.png" group-title="TV📺/EN🇬🇧",Miracle Channel  (Canada)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer="https://www.miraclechannel.ca/live"
@@ -1093,9 +1051,7 @@ https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live
 #EXTINF:-1 tvg-id="TVSN.au" tvg-name="TVSN" tvg-logo="https://i.imgur.com/lmoAFm3.png" group-title="TV📺/EN🇬🇧",TVSN  (Australia)
 https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.bg" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="TV📺/EN🇬🇧",Red Bull TV (BG)
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="CBC TV 8" tvg-logo="" group-title="TV📺/EN🇬🇧",CBC TV 8  (Barbados)
-https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
+https://freqsyndlin.redbull.com/1723/rbtv/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="GuadalupeMedia.bz" tvg-name="Guadalupe Media" tvg-logo="https://i.imgur.com/EfaOwRE.png" group-title="TV📺/EN🇬🇧",Guadalupe Media  (Belize)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8
@@ -1110,13 +1066,13 @@ https://english-livebkali.cgtn.com/live/encgtn.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="TV📺/EN🇬🇧",CGTN Documentary  (China)
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 tvg-id="VAMTV.cw" tvg-name="VAM TV" tvg-logo="https://i.imgur.com/CD1PffA.png" group-title="TV📺/EN🇬🇧",VAM TV  (America - Curacao)
-https://nl04.edge.sincerecloud.stream/live_v1/hls/kC-Qxcw5lPQUw8KX1KUFlw/1792976477/CWVAM_720/index.m3u8?output=wEvdVHAM
+https://nl04.edge.sincerecloud.stream/live_v1/hls/1CBlBqerM5NtfEDcD4NAHA/1798644046/CWVAM_720/index.m3u8?output=wEvdVHAM
 #EXTINF:-1 tvg-id="VAMTV.cw" tvg-name="VAM TV" tvg-logo="https://i.imgur.com/CD1PffA.png" group-title="TV📺/EN🇬🇧",VAM TV  (America - Curacao)
 https://sincerecloud.stream/loadbalancer/public/wEvdVHAM.m3u8
 #EXTINF:-1 tvg-id="TomAndJerry.do" tvg-name="Tom And Jerry" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="TV📺/EN🇬🇧",Tom And Jerry  (Dominican Republic)
-https://live20.bozztv.com/giatvplayout7/giatv-208314/playlist.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 tvg-id="TomAndJerry.do" tvg-name="Tom And Jerry" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="TV📺/EN🇬🇧",Tom And Jerry  (Dominican Republic)
-https://live20.bozztv.com/giatvplayout7/giatv-208314/tracks-v1a1/mono.ts.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="BTTV.in" tvg-name="Business Today TV" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png" group-title="TV📺/EN🇬🇧",Business Today TV  (India)
 https://feeds.intoday.in/bttv/itgd.m3u8
 #EXTINF:-1 tvg-id="GoodNewsTV.in" tvg-name="GoodNews TV" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOODNEWS_TV/images/LOGO_HD/image.png" group-title="TV📺/EN🇬🇧",GoodNews TV  (India)
@@ -1129,10 +1085,6 @@ https://live.presstv.co.uk/hls/presstv.m3u8
 https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/source/index.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishUSA.il" tvg-name="i24NEWS English USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="TV📺/EN🇬🇧",i24NEWS English USA  (Israel)
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:-1 tvg-id="CaribbeanGospelTV.jm" tvg-name="Caribbean Gospel TV" tvg-logo="https://i.imgur.com/lhgrqmA.png" group-title="TV📺/EN🇬🇧",Caribbean Gospel TV  (Jamaica)
-https://25466019af9b7aed.servers.dvcloud.tv/hls/iptv_providers/fhvtgifbqbcjp0g19mdd76t18tpalu4k.m3u8
-#EXTINF:-1 tvg-id="CaribbeanBusinessExchange.jm" tvg-name="Caribbean Business Exchange" tvg-logo="https://i.imgur.com/AiGZNgF.png" group-title="TV📺/EN🇬🇧",Caribbean Business Exchange  (Jamaica)
-https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/13b0497b-1764-95e8-9d87-5885126c40f7/master.m3u8
 #EXTINF:-1 tvg-id="MercyandTruthMinistriesTelevision.jm" tvg-name="Mercy and Truth Ministries Television" tvg-logo="https://i.imgur.com/krcVhrx.png" group-title="TV📺/EN🇬🇧",Mercy and Truth Ministries Television  (Jamaica)
 https://angel.btbn.tv:5443/mtmtv/streams/live.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/NHK_World-Japan_TV.svg/960px-NHK_World-Japan_TV.svg.png" group-title="TV📺/EN🇬🇧",NHK World-Japan
@@ -1140,7 +1092,7 @@ https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-id="SilkWay.kz" tvg-name="Silk Way" tvg-logo="https://i.imgur.com/SJNDksF.png" group-title="TV📺/EN🇬🇧",Silk Way  (Kazakhstan)
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
 #EXTINF:-1 tvg-id="ElevateTV.ke" tvg-name="Elevate TV" tvg-logo="https://i.imgur.com/M7xaQ7o.jpg" group-title="TV📺/EN🇬🇧",Elevate TV  (Kenya)
-https://goliveafrica.media:9998/live/6a96a7eaccd31/index.m3u8
+https://goliveafrica.media:9998/live/6b2dfbd412185/index.m3u8
 #EXTINF:-1 tvg-id="MaldivesTV.mv" tvg-name="Maldives TV" tvg-logo="https://i.imgur.com/Zl2FmFC.png" group-title="TV📺/EN🇬🇧",Maldives TV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer="https://maldivestv.mv/" 
@@ -1155,10 +1107,10 @@ https://gizmo2.cloudserver.nz/hls/J2.m3u8
 https://gizmo2.cloudserver.nz/hls/Melo.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Groat" tvg-logo="" group-title="TV📺/EN🇬🇧",The Groat  (New Zealand)
 https://gizmo2.cloudserver.nz/hls/GROAT.m3u8
-#EXTINF:-1 tvg-id="JuiceTV.nz" tvg-name="Juice TV" tvg-logo="https://i.imgur.com/WaaaW0w.png" group-title="TV📺/EN🇬🇧",Juice tv (no works) (New Zealand)
-https://monarch.hopto.me/abr/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="JuiceTV.nz" tvg-name="Juice TV" tvg-logo="https://i.imgur.com/WaaaW0w.png" group-title="TV📺/EN🇬🇧",Juice tv (New Zealand)
+https://gizmo2.cloudserver.nz/hls/Juice.m3u8
 #EXTINF:-1 tvg-id="Channel200.nz" tvg-name="Channel 200 TV" tvg-logo="https://i.imgur.com/gAebu4q.png" group-title="TV📺/EN🇬🇧",Channel 200 TV (New Zealand)
-https://d122edw1u33zd7.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index_65.m3u8
+https://d122edw1u33zd7.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 #EXTINF:-1 tvg-id="CNAInternational.sg" tvg-name="CNA International" tvg-logo="https://i.imgur.com/xWglicB.png" group-title="TV📺/EN🇬🇧",CNA International  (Singapore)
 https://amg01082-amg01082c1-cna-worldwide-2842.playouts.now.amagi.tv/cna-cnanews-samsung/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCARiB.sx" tvg-name="TVCARiB" tvg-logo="https://i.imgur.com/fvGlwKo.png" group-title="TV📺/EN🇬🇧",TVCARiB  (Sint Maarten)
@@ -1285,11 +1237,11 @@ https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 #EXTINF:-1 tvg-id="biwi.us" tvg-name="biwi" tvg-logo="" group-title="TV📺/EN🇺🇸",biwi
 https://cdn.whiplash.cc/whiplash-biwi/index.m3u8
 #EXTINF:-1 tvg-id="ATXN1.us" tvg-name="ATXN1" tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="TV📺/EN🇺🇸",ATXN1
-https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8
+https://austintexaslive.akamaized.net/hls/atxn1.m3u8
 #EXTINF:-1 tvg-id="ATXN2.us" tvg-name="ATXN2" tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="TV📺/EN🇺🇸",ATXN2
-https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8
+https://austintexaslive.akamaized.net/hls/atxn2.m3u8
 #EXTINF:-1 tvg-id="ATXN3.us" tvg-name="ATXN3" tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="TV📺/EN🇺🇸",ATXN3
-https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8
+https://austintexaslive.akamaized.net/hls/atxn3.m3u8
 #EXTINF:-1 tvg-id="AuroraTV.us" tvg-name="AuroraTV" tvg-logo="https://i.imgur.com/g8Q1ASR.png" group-title="TV📺/EN🇺🇸",AuroraTV
 https://reflect-aurora.cablecast.tv/live-1014/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="AustinPublic10.us" tvg-name="Austin Public 10" tvg-logo="https://i.imgur.com/997mB7W.png" group-title="TV📺/EN🇺🇸",Austin Public 10
@@ -1328,6 +1280,10 @@ https://hls.showfer.com/live/zlH8L/RnR_TV/airy.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
 https://hls.showfer.com/live/A12U8/The_Canyon/airy.m3u8
+#EXTINF:-1 tvg-id="TheCanyon.us" tvg-name="30A TV" tvg-logo="" group-title="TV📺/EN🇺🇸",30A TV  (Airy TV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://airy.tv/live-tv
+https://30a-tv.com/feeds/airytv/30atv.m3u8
 #EXTINF:-1 tvg-id="ThailandTV.us" tvg-name="Thailand TV" tvg-logo="" group-title="TV📺/EN🇺🇸",Thailand TV  (Airy TV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
@@ -1347,6 +1303,10 @@ https://hls.showfer.com/live/aM05k/Moviezone/Airy.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
 https://hls.showfer.com/live/X4V97/Scare_O_Ween/airy.m3u8
+#EXTINF:-1 tvg-id="ScareOWeen.us" tvg-name="Fishing Offshore" tvg-logo="" group-title="TV📺/EN🇺🇸",Fishing Offshore  (Airy TV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://airy.tv/live-tv
+https://30a-tv.com/feeds/airytv/fishingoffshore.m3u8
 #EXTINF:-1 tvg-id="HardKnocks.us" tvg-name="Hard Knocks" tvg-logo="" group-title="TV📺/EN🇺🇸",Hard Knocks  (Airy TV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
@@ -1363,14 +1323,26 @@ https://hls.showfer.com/live/SOE9P/Nashville_Country_TV/airy.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
 https://hls.showfer.com/live/tZrxY/My_Jam_Music/Airy.m3u8
-#EXTINF:-1 tvg-id="NowMediaEnglish.us" tvg-name="Now Media English" tvg-logo="" group-title="TV📺/EN🇺🇸",Now Media English  (Airy TV)
+#EXTINF:-1 tvg-id="NowMediaEnglish.us" tvg-name="Sidewalks TV" tvg-logo="" group-title="TV📺/EN🇺🇸",Sidewalks TV  (Airy TV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
-https://hls.showfer.com/live/EaDgf/Now_Media_English/airy.m3u8
+https://30a-tv.com/feeds/airytv/sidewalks.m3u8
+#EXTINF:-1 tvg-id="NowMediaEnglish.us" tvg-name="The Beach Show" tvg-logo="" group-title="TV📺/EN🇺🇸",The Beach Show  (Airy TV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://airy.tv/live-tv
+https://30a-tv.com/feeds/airytv/beachshow.m3u8
+#EXTINF:-1 tvg-id="KidsNet.us" tvg-name="Georgia Hollywood Review TV" tvg-logo="" group-title="TV📺/EN🇺🇸",Georgia Hollywood Review TV  (Airy TV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://airy.tv/live-tv
+https://30a-tv.com/feeds/airytv/georgiahollywood.m3u8
 #EXTINF:-1 tvg-id="KidsNet.us" tvg-name="Kids Net" tvg-logo="" group-title="TV📺/EN🇺🇸",Kids Net  (Airy TV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
 https://hls.showfer.com/live/jTrCD/Kids_Net/Airy.m3u8
+#EXTINF:-1 tvg-id="KidsNet.us" tvg-name="Quest Kids" tvg-logo="" group-title="TV📺/EN🇺🇸",Quest Kids  (Airy TV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://airy.tv/live-tv
+https://hls.showfer.com/live/grIjY/Quest_Kids/airy.m3u8
 #EXTINF:-1 tvg-id="KidsTest.us" tvg-name="Kids Test" tvg-logo="" group-title="TV📺/EN🇺🇸",Kids Test  (Airy TV)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
@@ -1379,8 +1351,12 @@ https://hls.showfer.com/live/5Ik8Z/Ads_Test/sonifi.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://airy.tv/live-tv
 https://hls.showfer.com/live/qZVEq/CCN1/airy.m3u8
+#EXTINF:-1 tvg-id="CowboyChristianNetwork.us" tvg-name="Faith N Freedom TV" tvg-logo="" group-title="TV📺/EN🇺🇸",Faith N Freedom TV  (Airy TV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://airy.tv/live-tv
+https://hls.showfer.com/live/F2Nrx/FaithNFreedomTV__FAST_/airy.m3u8
 #EXTINF:-1 tvg-id="B2BTV22.us" tvg-name="B2B TV 22" tvg-logo="https://i.imgur.com/gp31DQR.png" group-title="TV📺/EN🇺🇸",B2B TV 22
-http://192.107.121.209/live-5/live/live.m3u8
+http://192.107.121.209/live-5/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="BATVEducationalChannel.us" tvg-name="BATV Educational Channel" tvg-logo="https://i.imgur.com/eDoJqtg.png" group-title="TV📺/EN🇺🇸",BATV Educational Channel
 https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BATVPublicChannel.us" tvg-name="BATV Public Channel" tvg-logo="https://i.imgur.com/zKQMDsu.png" group-title="TV📺/EN🇺🇸",BATV Public Channel
@@ -1408,45 +1384,43 @@ https://5ed325193d4e1.streamlock.net:444/LiveTV/MTVHD/playlist.m3u8
 #EXTINF:-1 tvg-id="BeachTVFloridaAlabama.us" tvg-name="Beach TV Florida & Alabama" tvg-logo="https://i.imgur.com/weypM9C.png" group-title="TV📺/EN🇺🇸",Beach TV Florida & Alabama
 https://5ed325193d4e1.streamlock.net:444/LiveTV/DTVHD/playlist.m3u8
 #EXTINF:-1 tvg-id="QVC.us" tvg-name="QVC" tvg-logo="https://play-lh.googleusercontent.com/58IEgCECrId5YdLMZWL9ohHzyZCY1lNduLVxK9QF1P5EZuSIJScTWEMaw2efd88zMkc" group-title="TV📺/EN🇺🇸",QVC
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1uscln/master.m3u8
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc1us/master.m3u8
 #EXTINF:-1 tvg-id="QVC2.us" tvg-name="QVC2" tvg-logo="https://i.imgur.com/NxbDjfI.png" group-title="TV📺/EN🇺🇸",QVC2
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2uscln/master.m3u8
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc2us/master.m3u8
 #EXTINF:-1 tvg-id="QVC3.us" tvg-name="QVC3" tvg-logo="https://i.imgur.com/edswdOO.png" group-title="TV📺/EN🇺🇸",QVC3
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3uscln/master.m3u8
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc3us/master.m3u8
 #EXTINF:-1 tvg-id="QVC365.us" tvg-name="QVC Home" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/58/QVC_365_logo.png" group-title="TV📺/EN🇺🇸",QVC Home
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4uscln/master.m3u8
-#EXTINF:-1 tvg-id="BeautyIQ.us" tvg-name="QVC Beauty" tvg-logo="https://i.imgur.com/ovtQk1a.png" group-title="TV📺/EN🇺🇸",QVC Beauty 
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc10us/master.m3u8
-#EXTINF:-1 tvg-id="QVCHoliday.us" tvg-name="QVC Holiday" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Holiday
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc6us/master.m3u8
-#EXTINF:-1 tvg-id="QVCFashion.us" tvg-name="QVC Fashion" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Fashion
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="QVC Outlet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Outlet
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc15us/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="QVC Jewelry" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Jewelry
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc11us/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="QVC David Vena" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC David Venable
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc14us/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="QVC Top Finds" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Top Finds
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc12us/master.m3u8
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc4us/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="QVC The Kim Gravel Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC The Kim Gravel Channel
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc8us/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="QVC West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC West
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1uswest/master.m3u8
+https://qvcus-live5.akamaized.net/cmaf/live/20007812/lsqvc8us/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QVC WEST" tvg-logo="https://play-lh.googleusercontent.com/58IEgCECrId5YdLMZWL9ohHzyZCY1lNduLVxK9QF1P5EZuSIJScTWEMaw2efd88zMkc" group-title="TV📺/EN🇺🇸",QVC WEST
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc1uswest/master.m3u8
+#EXTINF:-1 tvg-id="BeautyIQ.us" tvg-name="QVC Beauty" tvg-logo="https://i.imgur.com/ovtQk1a.png" group-title="TV📺/EN🇺🇸",QVC Beauty 
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc10us/master.m3u8
+#EXTINF:-1 tvg-id="QVCHoliday.us" tvg-name="QVC Holiday" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Holiday
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc6us/master.m3u8
+#EXTINF:-1 tvg-id="QVCFashion.us" tvg-name="QVC Fashion" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Fashion
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc5us/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QVC Outlet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Outlet
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc15us/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QVC Jewelry" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Jewelry
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc11us/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QVC David Vena" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC David Venable
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc14us/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="QVC Top Finds" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/QVC_logo_2019.svg/960px-QVC_logo_2019.svg.png" group-title="TV📺/EN🇺🇸",QVC Top Finds
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc12us/master.m3u8
 #EXTINF:-1 tvg-id="HSN.us" tvg-name="HSN" tvg-logo="https://i.imgur.com/6yzvIov.png" group-title="TV📺/EN🇺🇸",HSN
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lshsn1us/master.m3u8
 #EXTINF:-1 tvg-id="HSN2.us" tvg-name="HSN2" tvg-logo="https://i.imgur.com/V38CJYc.png" group-title="TV📺/EN🇺🇸",HSN2
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="HSN Top Finds" tvg-logo="https://i.imgur.com/6yzvIov.png" group-title="TV📺/EN🇺🇸",HSN Top Finds
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn3us/master.m3u8
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lshsn2us/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TOP Finds" tvg-logo="https://i.imgur.com/6yzvIov.png" group-title="TV📺/EN🇺🇸",HSN TOP Finds
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lshsn3us/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="HSN West" tvg-logo="https://i.imgur.com/6yzvIov.png" group-title="TV📺/EN🇺🇸",HSN West
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lshsn1uswest/master.m3u8
 #EXTINF:-1 tvg-id="BECTV.us" tvg-name="BEC-TV" tvg-logo="https://i.imgur.com/0AfVksn.png" group-title="TV📺/EN🇺🇸",BEC-TV
 https://reflect-bcit.cablecast.tv/live-49/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/EN🇺🇸",BTV (Bloomington TV)
 https://reflect-bcit.cablecast.tv/live-51/live/stream-4/live.m3u8
-#EXTINF:-1 tvg-id="BEKNews.us" tvg-name="BEK News" tvg-logo="https://i.imgur.com/m80uxdz.png" group-title="TV📺/EN🇺🇸",BEK News
-https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BensenvilleTV.us" tvg-name="BensenvilleTV" tvg-logo="https://i.imgur.com/X7p0s2J.png" group-title="TV📺/EN🇺🇸",BensenvilleTV
 https://betv-bensenville.cablecast.tv/live-1/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="BerksCommunityTV2.us" tvg-name="Berks Community TV 2" tvg-logo="https://i.imgur.com/vQ6a4VL.png" group-title="TV📺/EN🇺🇸",Berks Community TV 2
@@ -1505,8 +1479,6 @@ https://bremerton.vod.castus.tv/live/ch1.m3u8
 https://s3-us-west-2.amazonaws.com/bremerton.castus-vod/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="BremertonKitsapAccessTelevision2.us" tvg-name="BKA TV2" tvg-logo="https://i.imgur.com/coVWVZk.png" group-title="TV📺/EN🇺🇸",BKA TV2
 https://bremerton.vod.castus.tv/live/ch2.m3u8
-#EXTINF:-1 tvg-id="BrevardGovernmentAccessTV.us" tvg-name="Brevard Government Access TV" tvg-logo="https://i.imgur.com/eUTDIQ2.png" group-title="TV📺/EN🇺🇸",Brevard Government Access TV
-https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8
 #EXTINF:-1 tvg-id="BRICTV.us" tvg-name="BRIC TV" tvg-logo="https://i.imgur.com/cdvYfEj.png" group-title="TV📺/EN🇺🇸",BRIC TV
 https://livestream.telvue.com/bric4/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BrimfieldPublicAccess.us" tvg-name="Brimfield Public Access" tvg-logo="https://i.imgur.com/gLy96rQ.png" group-title="TV📺/EN🇺🇸",Brimfield Public Access
@@ -1517,8 +1489,6 @@ https://s3-us-west-2.amazonaws.com/brimfieldma.castus-vod/live/ch1/video.m3u8
 https://brimfieldma.vod.castus.tv/live/ch2.m3u8
 #EXTINF:-1 tvg-id="BrimfieldTownGovernment.us" tvg-name="Brimfield Town Government" tvg-logo="https://i.imgur.com/gLy96rQ.png" group-title="TV📺/EN🇺🇸",Brimfield Town Government
 https://s3-us-west-2.amazonaws.com/brimfieldma.castus-vod/live/ch2/video.m3u8
-#EXTINF:-1 tvg-id="BumblebeeTV.us" tvg-name="Bumblebee TV" tvg-logo="" group-title="TV📺/EN🇺🇸",Bumblebee TV
-https://live-us-cdn-3.tvstartupengine.com/live/playlist-prod-bd4cbed9-67eb-40a9-874e-97aed0963f9a/index.m3u8
 #EXTINF:-1 tvg-id="BXOmni.us" tvg-name="BX Omni" tvg-logo="https://i.imgur.com/PF71rdZ.png" group-title="TV📺/EN🇺🇸",BX Omni
 https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="BXArts.us" tvg-name="BX Arts" tvg-logo="https://i.imgur.com/PF71rdZ.png" group-title="TV📺/EN🇺🇸",BX Arts
@@ -1535,12 +1505,6 @@ https://reflect-stream-bronxnet.cablecast.tv/live-10/live/stream-6/live.m3u8
 https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
 #EXTINF:-1 tvg-id="theDoveTV.us" tvg-name="theDove TV" tvg-logo="https://i.imgur.com/ULtuRsj.png" group-title="TV📺/EN🇺🇸",theDove TV
 https://thedovetv.bozztv.com/thedovetv/thedovetv/index.m3u8
-#EXTINF:-1 tvg-id="CAMAccess.us" tvg-name="CAM Access" tvg-logo="https://i.imgur.com/zGJzvK6.png" group-title="TV📺/EN🇺🇸",CAM Access
-https://reflect-watchncam.cablecast.tv/live-12/live/stream-3/live.m3u8
-#EXTINF:-1 tvg-id="CAMED.us" tvg-name="CAM-ED" tvg-logo="https://i.imgur.com/zGJzvK6.png" group-title="TV📺/EN🇺🇸",CAM-ED
-https://reflect-watchncam.cablecast.tv/live-13/live/stream-2/live.m3u8
-#EXTINF:-1 tvg-id="GOVCAM.us" tvg-name="GOVCAM" tvg-logo="https://i.imgur.com/zGJzvK6.png" group-title="TV📺/EN🇺🇸",GOVCAM
-https://reflect-watchncam.cablecast.tv/live-14/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CameraSmileTV.us" tvg-name="Camera Smile TV" tvg-logo="https://i.imgur.com/V5h4R83.png" group-title="TV📺/EN🇺🇸",Camera Smile TV
 https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8
 #EXTINF:-1 tvg-id="CANTV19.us" tvg-name="CAN TV19" tvg-logo="https://i.imgur.com/PUQtIa3.png" group-title="TV📺/EN🇺🇸",CAN TV19
@@ -1551,14 +1515,6 @@ https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
 https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8
 #EXTINF:-1 tvg-id="CANTV36.us" tvg-name="CAN TV36" tvg-logo="https://i.imgur.com/PUQtIa3.png" group-title="TV📺/EN🇺🇸",CAN TV36
 https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
-#EXTINF:-1 tvg-id="CantonCommunityTVMAPublicStation.us" tvg-name="Canton Community TV MA Public Station" tvg-logo="https://i.imgur.com/YzpmkCm.png" group-title="TV📺/EN🇺🇸",Canton Community TV MA Public Station
-https://reflect-cctv-vod.cablecast.tv/live-4/live/stream-2/live.m3u8
-#EXTINF:-1 tvg-id="CantonCommunityTVStudentStation.us" tvg-name="Canton Community TV Student Station" tvg-logo="https://i.imgur.com/YzpmkCm.png" group-title="TV📺/EN🇺🇸",Canton Community TV Student Station
-https://reflect-cctv-vod.cablecast.tv/live-5/live/stream-3/live.m3u8
-#EXTINF:-1 tvg-id="CantonCommunityTVGovernmentStation.us" tvg-name="Canton Community TV Government Station" tvg-logo="https://i.imgur.com/YzpmkCm.png" group-title="TV📺/EN🇺🇸",Canton Community TV Government Station
-https://reflect-cctv-vod.cablecast.tv/live-6/live/stream-4/live.m3u8
-#EXTINF:-1 tvg-id="CantonCommunityTVHDStation.us" tvg-name="Canton Community TV HD Station" tvg-logo="https://i.imgur.com/YzpmkCm.png" group-title="TV📺/EN🇺🇸",Canton Community TV HD Station
-https://reflect-cctv-vod.cablecast.tv/live-7/live/stream-6/live.m3u8
 #EXTINF:-1 tvg-id="CapitalCityConnectionMontgomery.us" tvg-name="Capital City Connection Montgomery" tvg-logo="https://image.roku.com/developer_channels/prod/a2cb55884ff88035ebbbb32ef9c60a228314d0a2ac4c86722aff5ea1cb9abcd8.png" group-title="TV📺/EN🇺🇸",Capital City Connection Montgomery
 https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CapitalCommunityMediaChannel21.us" tvg-name="Capital Community Media Channel 21" tvg-logo="https://i.imgur.com/kw1onlq.png" group-title="TV📺/EN🇺🇸",Capital Community Media Channel 21
@@ -1690,7 +1646,7 @@ https://reflect-gainesville-tv12.cablecast.tv/live-17/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="CommunityAccessMedia.us" tvg-name="Community Access Media" tvg-logo="https://i.imgur.com/2yiUdYu.png" group-title="TV📺/EN🇺🇸",Community Access Media
 https://reflect-catv-erie.cablecast.tv/live-4/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CommunityTVChannel189.us" tvg-name="CommunityTV Channel 189" tvg-logo="https://i.imgur.com/jmkLR6L.png" group-title="TV📺/EN🇺🇸",CommunityTV Channel 189
-https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8
+https://reflect-tacm.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="ConcordTV.us" tvg-name="Concord TV" tvg-logo="https://i.imgur.com/1vh2a3H.png" group-title="TV📺/EN🇺🇸",Concord TV
 https://concordca.cablecast.tv/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="CornerstoneTV.us" tvg-name="Cornerstone TV" tvg-logo="https://i.imgur.com/d6ADcR5.png" group-title="TV📺/EN🇺🇸",Cornerstone TV CTVN
@@ -1719,14 +1675,6 @@ https://livestream.telvue.com/chelmsfordma2/f7b44cfafd5c52223d5498196c8a2e7b.sdp
 https://livestream.telvue.com/chelmsfordma1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CTMTVSchoolChannel.us" tvg-name="CTM TV School Channel" tvg-logo="https://i.imgur.com/dfgWtfL.png" group-title="TV📺/EN🇺🇸",CTM TV School Channel
 https://livestream.telvue.com/chelmsfordma3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="CTNCommunityChannel19.us" tvg-name="CTN Community Channel 19" tvg-logo="https://i.imgur.com/aqmboSl.png" group-title="TV📺/EN🇺🇸",CTN Community Channel 19
-https://reflect-ctn.cablecast.tv/live-12/live/stream-11/live.m3u8
-#EXTINF:-1 tvg-id="CTNEducationalChannel18.us" tvg-name="CTN Educational Channel 18" tvg-logo="https://i.imgur.com/aqmboSl.png" group-title="TV📺/EN🇺🇸",CTN Educational Channel 18
-https://reflect-ctn.cablecast.tv/live-11/live/stream-10/live.m3u8
-#EXTINF:-1 tvg-id="CTNGovernmentChannel16.us" tvg-name="CTN Government Channel 16" tvg-logo="https://i.imgur.com/aqmboSl.png" group-title="TV📺/EN🇺🇸",CTN Government Channel 16
-https://reflect-ctn.cablecast.tv/live-9/live/stream-8/live.m3u8
-#EXTINF:-1 tvg-id="CTNPublicAccessChannel17.us" tvg-name="CTN Public Access Channel 17" tvg-logo="https://i.imgur.com/aqmboSl.png" group-title="TV📺/EN🇺🇸",CTN Public Access Channel 17
-https://reflect-ctn.cablecast.tv/live-10/live/stream-9/live.m3u8
 #EXTINF:-1 tvg-id="CTSBPublicChannel1301.us" tvg-name="CTSB Public Channel 1301" tvg-logo="https://i.imgur.com/wTDk93T.png" group-title="TV📺/EN🇺🇸",CTSB Public Channel 1301
 https://reflect-ctsbtv.cablecast.tv/live-14/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="CTSBEducationChannel1302.us" tvg-name="CTSB Education Channel 1302" tvg-logo="https://i.imgur.com/wTDk93T.png" group-title="TV📺/EN🇺🇸",CTSB Education Channel 1302
@@ -1735,14 +1683,6 @@ https://reflect-ctsbtv.cablecast.tv/live-15/live/stream-3/live.m3u8
 https://reflect-ctsbtv.cablecast.tv/live-11/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CTVColumbus.us" tvg-name="CTV Columbus" tvg-logo="https://i.imgur.com/qWXoFRM.png" group-title="TV📺/EN🇺🇸",CTV Columbus
 https://reflect-city-columbus-oh.cablecast.tv/live-3/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="CTV20.us" tvg-name="CTV-20" tvg-logo="https://i.imgur.com/tyAJjHX.jpg" group-title="TV📺/EN🇺🇸",CTV-20
-http://173.166.17.35/live-7/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="LEO21.us" tvg-name="LEO-21" tvg-logo="https://i.imgur.com/tyAJjHX.jpg" group-title="TV📺/EN🇺🇸",LEO-21
-http://173.166.17.35/live-8/live/stream-14/live.m3u8
-#EXTINF:-1 tvg-id="GOV22.us" tvg-name="" tvg-logo="https://i.imgur.com/tyAJjHX.jpg" group-title="TV📺/EN🇺🇸",GOV-22
-http://173.166.17.35/live-9/live/stream-11/live.m3u8
-#EXTINF:-1 tvg-id="DIG170.us" tvg-name="DIG 170" tvg-logo="https://i.imgur.com/tyAJjHX.jpg" group-title="TV📺/EN🇺🇸",DIG 170
-http://173.166.17.35/live-13/live/stream-15/live.m3u8
 #EXTINF:-1 tvg-id="CulpeperMediaNetwork.us" tvg-name="Culpeper Media Network" tvg-logo="https://i.imgur.com/wMaAuqG.png" group-title="TV📺/EN🇺🇸",Culpeper Media Network
 https://cmn.cablecast.tv/live-1/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CURRENTTVEducation.us" tvg-name="CURRENTTV-Education" tvg-logo="https://i.imgur.com/Fv50ICy.png" group-title="TV📺/EN🇺🇸",CURRENTTV-Education
@@ -1816,13 +1756,11 @@ https://dakotamediaaccess.cablecast.tv/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="DMAGovernmentAccess.us" tvg-name="DMA Government Access" tvg-logo="https://i.imgur.com/aJPp2VG.png" group-title="TV📺/EN🇺🇸",DMA Government Access
 https://dakotamediaaccess.cablecast.tv/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="DMTV.us" tvg-name="DMTV" tvg-logo="https://i.imgur.com/M1eQ1eZ.png" group-title="TV📺/EN🇺🇸",DMTV
-https://d25ykpi2vxhoyc.cloudfront.net/delmar-cdn/dmtv/playlist.m3u8?DVR
+https://live-cache.12milesout.com/delmar-cdn/_definst_/dmtv/playlist.m3u8?DVR
 #EXTINF:-1 tvg-id="DNTVChannel22.us" tvg-name="DoverTV" tvg-logo="https://i.imgur.com/8hbLMo8.png" group-title="TV📺/EN🇺🇸",DoverTV
 https://livestream.telvue.com/dovernh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="DocumentaryPlus.us" tvg-name="Documentary+" tvg-logo="https://i.imgur.com/x57klfS.png" group-title="TV📺/EN🇺🇸",Documentary+
 https://linear-859.frequency.stream/dist/documentaryplus/859/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="SurfCinema.us" tvg-name="Surf Cinema" tvg-logo="" group-title="TV📺/EN🇺🇸",Surf Cinema
-https://amg13231-actve-amg13231c4-sportstribal-emea-1268.playouts.now.amagi.tv/playlist/amg13231-actvefast-surfer-sportstribalemea/playlist.m3u8
 #EXTINF:-1 tvg-id="DocumentaryPlusOriginals.us" tvg-name="Documentary+ Originals" tvg-logo="https://i.imgur.com/x57klfS.png" group-title="TV📺/EN🇺🇸",Documentary+ Originals
 https://livechannel.mdc.akamaized.net/stitch/livechannel/1536/master.m3u8?channel=live_stream_1536
 #EXTINF:-1 tvg-id="DocumentaryPlusSports.us" tvg-name="Documentary+ Sports" tvg-logo="https://i.imgur.com/x57klfS.png" group-title="TV📺/EN🇺🇸",Documentary+ Sports
@@ -2070,10 +2008,6 @@ https://stream.streamislam.com/hls/streamlive/index.m3u8
 https://reflect-hamptonnh.cablecast.tv/live-5/live/stream-3/live.m3u8
 #EXTINF:-1 tvg-id="HastingsCommunityTV.us" tvg-name="Hastings Community TV" tvg-logo="https://i.imgur.com/ExZFTXs.png" group-title="TV📺/EN🇺🇸",Hastings Community TV
 http://hastings.cablecast.tv:8080/live-7/live/live.m3u8
-#EXTINF:-1 tvg-id="HCTV.us" tvg-name="HCTV" tvg-logo="https://i.imgur.com/W0zqBgB.png" group-title="TV📺/EN🇺🇸",HCTV
-https://livestream.telvue.com/herndonva1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="HCTV9.us" tvg-name="HCTV 8" tvg-logo="https://i.imgur.com/O3f5Ys1.png" group-title="TV📺/EN🇺🇸",HCTV 8
-https://reflect-haverhillcommunity.cablecast.tv/live-11/live/stream-6/live.m3u8
 #EXTINF:-1 tvg-id="HCTV99.us" tvg-name="HCTV 6" tvg-logo="https://i.imgur.com/8eyWySW.png" group-title="TV📺/EN🇺🇸",HCTV 6
 https://reflect-haverhillcommunity.cablecast.tv/live-3/live/stream-5/live.m3u8
 #EXTINF:-1 tvg-id="HCTV22.us" tvg-name="HCTV 1072" tvg-logo="https://i.imgur.com/FyWoqf9.png" group-title="TV📺/EN🇺🇸",HCTV 1072
@@ -2082,12 +2016,6 @@ https://reflect-haverhillcommunity.cablecast.tv/live-8/live/stream-1/live.m3u8
 https://reflect-hctv.cablecast.tv/live-3/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="HCTVChannel194.us" tvg-name="HCTV Channel 194" tvg-logo="https://i.imgur.com/BYYgzqt.png" group-title="TV📺/EN🇺🇸",HCTV Channel 194
 https://reflect-hctv.cablecast.tv/live-4/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="HCTVEducationalAccessChannel.us" tvg-name="HCTV-8" tvg-logo="https://i.imgur.com/bVbpgiD.png" group-title="TV📺/EN🇺🇸",HCTV-8
-https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="HCTVGovernmentChannel.us" tvg-name="HCTV-22" tvg-logo="https://i.imgur.com/bVbpgiD.png" group-title="TV📺/EN🇺🇸",HCTV-22
-https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8
-#EXTINF:-1 tvg-id="HCTVPublicAccessChannel.us" tvg-name="HCTV-6" tvg-logo="https://i.imgur.com/bVbpgiD.png" group-title="TV📺/EN🇺🇸",HCTV-6
-https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
 #EXTINF:-1 tvg-id="HelenaCivicTV.us" tvg-name="Helena Civic TV" tvg-logo="https://i.imgur.com/OKFnq9Z.png" group-title="TV📺/EN🇺🇸",Helena Civic TV
 https://reflect-helena-civic.cablecast.tv/live-4/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="HillsboroughTV.us" tvg-name="Hillsborough TV" tvg-logo="https://i.imgur.com/fUne7FX.png" group-title="TV📺/EN🇺🇸",Hillsborough TV
@@ -2116,18 +2044,6 @@ https://livestream.telvue.com/hartfordct2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/p
 https://livestream.telvue.com/hartfordct1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Hungry.us" tvg-name="Hungry" tvg-logo="https://i.imgur.com/MIUDYh0.png" group-title="TV📺/EN🇺🇸",Hungry
 https://4cb5a52b.wurl.com/v1/food/ono_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="HWCAMPublicAccess.us" tvg-name="HWCAM Public Access" tvg-logo="https://i.imgur.com/v09As1P.png" group-title="TV📺/EN🇺🇸",HWCAM Public Access
-https://hamiltonwenham.cablecast.tv/live-17/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="HWCAMGovernmentAccess.us" tvg-name="HWCAM Government Access" tvg-logo="https://i.imgur.com/v09As1P.png" group-title="TV📺/EN🇺🇸",HWCAM Government Access
-https://hamiltonwenham.cablecast.tv/live-18/live/stream-2/live.m3u8
-#EXTINF:-1 tvg-id="HWCAMEducationAccess.us" tvg-name="HWCAM Education Access" tvg-logo="https://i.imgur.com/v09As1P.png" group-title="TV📺/EN🇺🇸",HWCAM Education Access
-https://hamiltonwenham.cablecast.tv/live-21/live/stream-3/live.m3u8
-#EXTINF:-1 tvg-id="ICAMEducationChannel.us" tvg-name="ICAM Education Channel" tvg-logo="https://i.imgur.com/Tfko6V7.png" group-title="TV📺/EN🇺🇸",ICAM Education Channel
-http://71.174.52.234/live-14/live/stream-3/live.m3u8
-#EXTINF:-1 tvg-id="ICAMGovernmentChannel.us" tvg-name="ICAM Government Channel" tvg-logo="https://i.imgur.com/Tfko6V7.png" group-title="TV📺/EN🇺🇸",ICAM Government Channel
-http://71.174.52.234/live-9/live/stream-1/live.m3u8
-#EXTINF:-1 tvg-id="ICAMPublicChannel.us" tvg-name="ICAM Public Channel" tvg-logo="https://i.imgur.com/Tfko6V7.png" group-title="TV📺/EN🇺🇸",ICAM Public Channel
-http://71.174.52.234/live-12/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="iQtv.us" tvg-name="iQtv" tvg-logo="https://i.imgur.com/TTo2sWU.png" group-title="TV📺/EN🇺🇸",iQtv
 https://pegstudio.dyndns.tv/live-12/live/live.m3u8
 #EXTINF:-1 tvg-id="MusicCityArts.us" tvg-name="Music City Arts" tvg-logo="https://i.imgur.com/IyEUOQY.png" group-title="TV📺/EN🇺🇸",Music City Arts
@@ -2158,8 +2074,6 @@ https://jlt-jltv-strimm-backup.otteravision.com/jlt/jltv/jltv.m3u8
 https://stream-223669.castr.net/66a95625e9e05c0de054f56c/live_eb3019e04f5411efb24baff25dd8e38c/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="JTVChannel77.us" tvg-name="JTV Channel 77" tvg-logo="https://i.imgur.com/uUPi4K5.png" group-title="TV📺/EN🇺🇸",JTV Channel 77
 https://livestream.telvue.com/jacksontwpsd1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/EN🇺🇸",
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/EN🇺🇸",
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="TV📺/EN🇺🇸",
 
 
@@ -5197,6 +5111,9 @@ https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8
 https://estrellatv-glewed.amagi.tv/glewed.m3u8
 #EXTINF:-1 tvg-id="GNTVLatino.us" tvg-name="GNTV Latino" tvg-logo="https://www.mygoodnewstv.com/uploaded_assets/11922-2020GNTV_Latino-WhiteBorder.png" group-title="Latino Spain - TV",GNTV Latino
 https://stream.eleden.com/livemastv/ngrp:livemastv_all/playstream.m3u8?DVR
+#EXTINF:-1 tvg-id="QVCENEspanol.us" tvg-name="QVC EN Espanol" tvg-logo="https://play-lh.googleusercontent.com/58IEgCECrId5YdLMZWL9ohHzyZCY1lNduLVxK9QF1P5EZuSIJScTWEMaw2efd88zMkc" group-title="Latino Spain - TV",QVC EN Espanol
+https://qvcus-live5.akamaized.net/cmaf/live/20000648/lsqvc7us/master.m3u8
+
 
 
 
