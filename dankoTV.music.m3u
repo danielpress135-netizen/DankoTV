@@ -152,8 +152,15 @@ https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 https://online.tvimpact.live/hls/dancetv.m3u8
 #EXTINF:-1 tvg-id="Kronehit.at@SD" tvg-name="Kronehit" tvg-logo="https://i.imgur.com/dQJQv1X.png" group-title="DANCE🎶/Music TV",Kronehit (Austria)
 https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="RADIOCLUBDJTV.pl@HD" tvg-name="RADIO CLUB DJ TV" tvg-logo="https://radioclubdj.pro/studio/logo.png" group-title="DANCE🎶/Music TV",RADIO CLUB DJ TV (Poland)
+https://radioclubdj.pro/stream/tv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="VANTAGE DANCE" tvg-logo="https://i.ibb.co/cc3v2v7Z/image-11.png" group-title="DANCE🎶/Music TV",VANTAGE DANCE (Estonia)
 https://hls.lulzy.eu/vdance_720/index.m3u8
+#EXTINF:-1 tvg-id="TMF RUS" tvg-name="TMF RUS" tvg-logo="https://tmf-rus.ru/assets/tmf-logo.png" group-title="DANCE🎶/Music TV",TMF RUS
+https://tmf-rus.ru/live/master.m3u8
+#EXTINF:-1 tvg-id="TMF RUS" tvg-name="TMF RUS" tvg-logo="https://tmf-rus.ru/assets/tmf-logo.png" group-title="DANCE🎶/Music TV",TMF RUS
+https://edge1-eu-west.picarto.tv/stream/hls/golive+TMFRUS/1_0/index.m3u8
+
 #EXTINF:-1 tvg-id="BestofDanceTV.ee" tvg-name="Best of Dance TV" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png" group-title="DANCE🎶/Music TV",Best of Dance TV  (nl. - ee.)
 https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="DanceTVDeepHouseDistrict.ee" tvg-name="DanceTV Deep House District" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png" group-title="DANCE🎶/Music TV",DanceTV Deep House District  (nl. - ee.)
@@ -172,8 +179,6 @@ https://mbit1.worldcast.tv:9443/dancetelevisionseven/multibit.m3u8
 https://mbit1.worldcast.tv:9443/dancetelevisioneight/multibit.m3u8
 #EXTINF:-1 tvg-id="DanceTVMelodicTech.ee" tvg-name="DanceTV Melodic Tech" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/melodictech-logo-4qEP8ja1IadeN5Hr5F7a5o1wVB3txU.jpg" group-title="DANCE🎶/Music TV",DanceTV Melodic Tech  (nl., ee.)
 https://mbit1.worldcast.tv:9443/dancetelevisionnine/multibit.m3u8
-#EXTINF:-1 tvg-id="RADIOCLUBDJTV.pl@HD" tvg-name="RADIO CLUB DJ TV" tvg-logo="https://radioclubdj.pro/studio/logo.png" group-title="DANCE🎶/Music TV",RADIO CLUB DJ TV
-https://radioclubdj.pro/stream/tv.m3u8
 
 
 
@@ -590,6 +595,8 @@ https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 https://livestream.liveone.com/lc1/p1.m3u8
 #EXTINF:-1 tvg-id="VH010RobotMusicTelevision.us@HD" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" group-title="MUSIC🎶📺/TV MIX",VH010 Robot Music Television (USA)
 https://hls.botflix.tv/vh010/index.m3u8
+#EXTINF:-1 tvg-id="Channel200.nz" tvg-name="Channel 200 TV" tvg-logo="https://i.imgur.com/gAebu4q.png" group-title="MUSIC🎶📺/TV MIX",Channel 200 TV (New Zealand)
+https://d122edw1u33zd7.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 #EXTINF:-1 tvg-id="TVM3.ch" tvg-name="TVM 3" tvg-logo="https://i.imgur.com/zNJlFMg.png" group-title="MUSIC🎶📺/TV MIX",TVM 3 (Switzerland)
 https://edge11.vedge.infomaniak.com/livecast/ik:tvm3/master.m3u8
 #EXTINF:-1 tvg-id="OxygenMusic.hu" tvg-name="Oxygen Music" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" group-title="MUSIC🎶📺/TV MIX",Oxygen Music (Hungary)
