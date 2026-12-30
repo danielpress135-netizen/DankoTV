@@ -172,6 +172,8 @@ https://mbit1.worldcast.tv:9443/dancetelevisionseven/multibit.m3u8
 https://mbit1.worldcast.tv:9443/dancetelevisioneight/multibit.m3u8
 #EXTINF:-1 tvg-id="DanceTVMelodicTech.ee" tvg-name="DanceTV Melodic Tech" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/melodictech-logo-4qEP8ja1IadeN5Hr5F7a5o1wVB3txU.jpg" group-title="DANCE🎶/Music TV",DanceTV Melodic Tech  (nl., ee.)
 https://mbit1.worldcast.tv:9443/dancetelevisionnine/multibit.m3u8
+#EXTINF:-1 tvg-id="RADIOCLUBDJTV.pl@HD" tvg-name="RADIO CLUB DJ TV" tvg-logo="https://radioclubdj.pro/studio/logo.png" group-title="DANCE🎶/Music TV",RADIO CLUB DJ TV
+https://radioclubdj.pro/stream/tv.m3u8
 
 
 
