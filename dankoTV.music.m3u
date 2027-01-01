@@ -2233,6 +2233,25 @@ https://stilradio.com/stream/stilbalkan.php
 
 
 
+
+#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://suzustv.clan.su/QRCOD/SUZUSTV.png",Radio Tangra Mega Rock (Bulgaria)
+http://stream-03.radiotangra.com:8000/Tangra-high
+#EXTINF:-1 tvg-logo="http://radio.pervii.com/logo/1436097296.png" group-title="World-Rock🎵📻🎸/RADIO", RADIO 1 ROCK  (Bulgaria)
+http://stream.radioreklama.bg/radio1rock64
+#EXTINF:-1 tvg-logo="" group-title="World-Rock🎵📻🎸/RADIO",VIVA ROCK (Z ROCK) (Bulgaria)
+http://streamer2.atlantis.bg:8000/zrocknew
+#EXTINF:-1 tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock_Logo.png" group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio National (Bulgaria)
+https://streams.badrockradio.net/national
+#EXTINF:-1 tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock_Logo.png" group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio,Hard'n heavy (Bulgaria)
+https://streams.badrockradio.net/hard-heavy
+#EXTINF:-1 tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock_Logo.png" group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio,Golden Era (Bulgaria)
+https://streams.badrockradio.net/golden-era
+#EXTINF:-1 tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock_Logo.png" group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio classic-rock (Bulgaria)
+https://streams.badrockradio.net/classic-rock
+#EXTINF:-1 tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock_Logo.png" group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio 90s-Rock (Bulgaria)
+https://streams.badrockradio.net/90s-rock
+#EXTINF:-1 tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock_Logo.png" group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio 681-Rock (Bulgaria)
+https://streams.badrockradio.net/681-rock
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://i.postimg.cc/nr4zRjZQ/8189-5l-LPn-L.png",Epic Rock Radio
 https://securestreams6.autopo.st:2222/stream
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="../Channel/Logo/Comedy Radio.png",Radio A Rock
@@ -2277,8 +2296,6 @@ http://skymedia-live.bitflip.ee/rck
 http://skymedia-live.bitflip.ee/rckmetal
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://suzustv.clan.su/QRCOD/SUZUSTV.png",Radio ROKS
 https://online.radioroks.ua/RadioROKS_HD
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://suzustv.clan.su/QRCOD/SUZUSTV.png",Radio Tangra Mega Rock (BG)
-http://stream-03.radiotangra.com:8000/Tangra-high
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://suzustv.clan.su/QRCOD/SUZUSTV.png",Радио Аплюс Rock
 http://s.aplus.fm:9000/aplus_rock_128
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://suzustv.clan.su/QRCOD/SUZUSTV.png",Радио Пляж - Rock
@@ -2293,8 +2310,6 @@ http://strm112.1.fm/highvoltage_mobile_mp3
 http://strm112.1.fm/blues_mobile_mp3
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://suzustv.clan.su/QRCOD/SUZUSTV.png",1 FM - Americas Best Ballads
 http://strm112.1.fm/onelive_mobile_mp3
-#EXTINF:-1 tvg-logo="http://radio.pervii.com/logo/1436097296.png" group-title="World-Rock🎵📻🎸/RADIO", RADIO 1 ROCK - 128 kbit/s
-http://stream.radioreklama.bg/radio1rock64
 #EXTINF:-1 tvg-logo="http://radio.pervii.com/im/5/1537500305.jpg" group-title="World-Rock🎵📻🎸/RADIO", HD Radio - Classic Rock - 128 kbit/s
 http://rosetta.shoutca.st:8352/stream/1/
 #EXTINF:-1 tvg-logo="http://radio.pervii.com/im/8/1537503248.jpg" group-title="World-Rock🎵📻🎸/RADIO", ROCK RADIO - 128 kbit/s
@@ -2427,16 +2442,6 @@ https://cheetah.streemlion.com:4775/stream
 https://icy.unitedradio.it/um099.mp3
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://i.postimg.cc/nr4zRjZQ/8189-5l-LPn-L.png",Metal Only Radio
 http://nordic.streampanel.cloud/stream
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio National.bg
-https://streams.badrockradio.net/national
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio,Hard'n heavy.bg
-https://streams.badrockradio.net/hard-heavy
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio,Golden Era.bg
-https://streams.badrockradio.net/golden-era
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio classic-rock.bg
-https://streams.badrockradio.net/classic-rock
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Radio Visoko Naprezenie.bg
-https://pilot.my-control-panel.eu/listen/8040/stream
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://add-groups.com/uploads/mini/short/a7/9151_original.jpg",Radio Club Ballads
 https://stream.radioclub80.cl:8042/baladas80.flac
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://add-groups.com/uploads/mini/short/a7/9151_original.jpg",Radio Paradise - Rock Mix
@@ -2731,8 +2736,10 @@ http://streaming.exclusive.radio/er/beatles/icecast.audio
 https://stream.vagalume.fm/hls/1497301149923842/aac.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/474x/74/93/15/7493159c60215fc17d03c291163dccf1.jpg" group-title="World-ROCK+🎵📻🎸/RADIO", Exclusive Radio - Roxette
 https://streaming.exclusive.radio/er/roxette/icecast.audio
-#EXTINF:-1 tvg-logo="https://www.spirit-of-metal.com/les%20goupes/T/The%20AXE%20Project/pics/526806_logo.jpg" group-title="World-ROCK+🎵📻🎸/RADIO",The A.X.E. Project
+#EXTINF:-1 tvg-logo="https://www.spirit-of-metal.com/les%20goupes/T/The%20AXE%20Project/pics/526806_logo.jpg" group-title="World-ROCK+🎵📻🎸/RADIO",The A.X.E. Project (Bulgaria)
 http://79.98.108.170:8004/autodj
+#EXTINF:-1 group-title="World-Rock+🎵📻🎸/RADIO",Radio Visoko Naprezenie (Bulgaria) (Вокалът на Високо Напрежение + AI)
+https://pilot.my-control-panel.eu/listen/8040/stream
 #EXTINF:-1 tvg-logo="https://cdn.pixabay.com/photo/2016/08/19/00/31/david-bowie-1604332_1280.png" group-title="World-ROCK+🎵📻🎸/RADIO",80s80s Bowie
 https://regiocast.streamabc.net/regc-80s80sevent026349418-mp3-192-6884259?
 #EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2020/03/Queen-Logo.png" group-title="World-ROCK+🎵📻🎸/RADIO",80s80s Queen
