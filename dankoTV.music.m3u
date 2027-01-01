@@ -2234,11 +2234,11 @@ https://stilradio.com/stream/stilbalkan.php
 
 
 
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://suzustv.clan.su/QRCOD/SUZUSTV.png",Radio Tangra Mega Rock (Bulgaria)
+#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO" tvg-logo="https://radiotangra.com/wp-content/uploads/2023/02/Vector-Smart-Object.svg",Radio Tangra Mega Rock (Bulgaria)
 http://stream-03.radiotangra.com:8000/Tangra-high
 #EXTINF:-1 tvg-logo="http://radio.pervii.com/logo/1436097296.png" group-title="World-Rock🎵📻🎸/RADIO", RADIO 1 ROCK  (Bulgaria)
 http://stream.radioreklama.bg/radio1rock64
-#EXTINF:-1 tvg-logo="" group-title="World-Rock🎵📻🎸/RADIO",VIVA ROCK (Z ROCK) (Bulgaria)
+#EXTINF:-1 tvg-logo="https://vivarock.bg/app/view/i/logo.png" group-title="World-Rock🎵📻🎸/RADIO",VIVA ROCK (Z ROCK) (Bulgaria)
 http://streamer2.atlantis.bg:8000/zrocknew
 #EXTINF:-1 tvg-logo="https://badrockradio.net/wp-content/uploads/2021/10/BadRock_Logo.png" group-title="World-Rock🎵📻🎸/RADIO",BadRock Radio National (Bulgaria)
 https://streams.badrockradio.net/national
