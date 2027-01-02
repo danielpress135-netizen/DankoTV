@@ -1528,9 +1528,9 @@ https://stmv6.voxtvhd.com.br/gunsrosesfans/gunsrosesfans/playlist.m3u8?PlaylistM
 https://stmv7.voxtvhd.com.br/eternaltv/eternaltv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="" tvg-name="Eternal Metal" tvg-logo="https://cdn.m3u.cl/logo/1312_Eternal_Metal.png" group-title="MUSIC🎶📺/TV🎸ROCK", Eternal Metal (CHILE)
 https://stmv7.voxtvhd.com.br/eternaltv/eternaltv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV🎸ROCK"Rock City TV (CHILE)
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="MUSIC🎶📺/TV🎸ROCK",Rock City TV (CHILE)
 https://183.giatvcdn.com/ssh101/ssh101/rockcitytv24/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="MUSIC🎶📺/TV🎸ROCK", WOX TV (PERU)
+#EXTINF:-1 tvg-id="" tvg-name="WOX TV" tvg-logo="" group-title="MUSIC🎶📺/TV🎸ROCK",WOX TV (PERU)
 https://www.woxtv.net/senal/woxtv.m3u8
 #EXTINF:-1 tvg-id="SmashHouseofRockTV.mt" tvg-name="Smash House of Rock TV" tvg-logo="https://i.imgur.com/Yg6ZWKu.png" group-title="MUSIC🎶📺/TV🎸ROCK",Smash House of Rock TV (Malta)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
