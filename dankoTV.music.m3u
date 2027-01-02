@@ -837,7 +837,7 @@ https://hdbox.chunklistv.com/live?stream=megabox
 http://159.203.148.226/live/farra.m3u8
 #EXTINF:-1 tvg-id="RumbaMixTV.pe@SD" tvg-logo="https://i.imgur.com/rwA3HIp.png" group-title="MUSIC🎶📺/TV LATINO",RumbaMix TV (Peru)
 https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="MUSIC🎶📺/TV LATINO",Genio Hits TV (Peru)
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/iH2Lx6E.png" group-title="MUSIC🎶📺/TV LATINO",Genio Hits TV (Peru)
 https://183.giatvcdn.com/ssh101/ssh101/genioshits/playlist.m3u8
 #EXTINF:-1 tvg-id="TropicalMoonSalsaTV.pa" tvg-name="Tropical Moon Salsa TV" tvg-logo="https://i.imgur.com/jL1kLyS.png" group-title="MUSIC🎶📺/TV LATINO",Tropical Moon Salsa TV (Panama)
 https://sistemastr.tropicalmoonmedia.com/live/53179A136A04903B3483D9CF8680DA9B/1.m3u8
@@ -2764,6 +2764,8 @@ https://streaming.exclusive.radio/er/roxette/icecast.audio
 #EXTINF:-1 tvg-logo="https://www.spirit-of-metal.com/les%20goupes/T/The%20AXE%20Project/pics/526806_logo.jpg" group-title="World-ROCK+🎵📻🎸/RADIO",The A.X.E. Project (Bulgaria)
 http://79.98.108.170:8004/autodj
 #EXTINF:-1 group-title="World-Rock+🎵📻🎸/RADIO",Radio Visoko Naprezenie (Bulgaria) (Вокалът на Високо Напрежение + AI)
+#EXTMP3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 
 https://pilot.my-control-panel.eu/listen/8040/stream
 #EXTINF:-1 tvg-logo="https://cdn.pixabay.com/photo/2016/08/19/00/31/david-bowie-1604332_1280.png" group-title="World-ROCK+🎵📻🎸/RADIO",80s80s Bowie
 https://regiocast.streamabc.net/regc-80s80sevent026349418-mp3-192-6884259?
@@ -5285,7 +5287,7 @@ https://archive.org/download/yngwie-malmsteen-the-only-one-1995/Yngwie%20Malmste
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 1ST DAY 8/1/81 1ST 4 HOURS ORIGINAL BROADCAST COMPLETE ORIGINAL RIP
 https://archive.org/download/hd-mtv-launch-first-4-hours-original-broadcast-complete-original-rip/HD%20MTV%20LAUNCH%20FIRST%204%20HOURS%20ORIGINAL%20BROADCAST%20COMPLETE%20ORIGINAL%20RIP.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 80s! - Goodbye From MTV 80s!(UK)
-https://archive.org/details/goodbye-from-mtv-80s
+https://archive.org/download/goodbye-from-mtv-80s/Goodbye%20From%20MTV%2080s%21.ia.mp4
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 80s! - Goodbye From MTV 80s!
 https://archive.org/download/2025-12-31-mtv-80s-goodbye/2025-12-31_04-50_mtv-80s.mp4
 #EXTINF:-1 tvg-logo="" group-title="Pop Rock Videos",MTV 80s! - Goodbye From MTV 90s!
