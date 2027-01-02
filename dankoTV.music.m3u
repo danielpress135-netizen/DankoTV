@@ -2669,29 +2669,33 @@ https://stream.zeno.fm/qwnpbyb0c7vuv
 https://listen.radioking.com/radio/176026/stream/218008
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Metal Hammer
 https://metal-hammer.stream.laut.fm/metal-hammer
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Metalomanie
-https://ice.abradio.cz/metalomanie128.mp3
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Rock Radio
+#EXTINF:-1 gtv-logo="https://radia.cz/media/images/0001/01/566f1a3dbaa02da8bfb97b20577e4ba99f04cb68.svg" group-title="World-Rock🎵📻🎸/RADIO",Rock Radio (cz)
 https://22183.live.streamtheworld.com/ROCK_RADIO_128.mp3
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Rocková Zábava
-https://ice.abradio.cz/rockzabava128.mp3
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Známka Punku
-https://ice.abradio.cz/znamkapunku128.mp3
+#EXTINF:-1 gtv-logo="https://radia.cz/media/images/0001/01/566f1a3dbaa02da8bfb97b20577e4ba99f04cb68.svg" group-title="World-Rock🎵📻🎸/RADIO",Rock Radio acc (cz)
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_RADIO.aac
+#EXTINF:-1 gtv-logo="https://radia.cz/media/default/0001/01/e4f4f4fb6963d600e647975acc2279f0f63b2188.svg" group-title="World-Rock🎵📻🎸/RADIO",Rock Radio Stage (cz)
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_RADIO_STAGEAAC_128.aac
+#EXTINF:-1 gtv-logo="https://radia.cz/media/images/0001/01/674126026f017d1fe74b60320f38db0585d4d537.svg" group-title="World-Rock🎵📻🎸/RADIO",Rock rádio – Alternative Rock (cz)
+https://ice2.radia.cz/znamkapunku128.aac
+#EXTINF:-1 gtv-logo="https://radia.cz/media/images/0001/01/aafc856ef974dd8c7e2bacd12902b87eeb7cb2e5.svg" group-title="World-Rock🎵📻🎸/RADIO",Rock Radio Hard and Heavy (cz)
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_RADIO_HARD_AND_HEAVYAAC_128.aac
+#EXTINF:-1 gtv-logo="https://radia.cz/media/images/0001/01/477c3df65606c39090a5d8360b2bd9e881aa40bc.svg" group-title="World-Rock🎵📻🎸/RADIO",Rock rádio - Legends of Rock (cz)
+https://ice2.radia.cz/legends_of_rock_128.aac
 #EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Espíritu Rock
 https://centova92.instainternet.com/proxy/santiago/stream
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Antyradio Hard
+#EXTINF:-1 tvg-logo="https://gfx.antyradio.pl/design/antyradio/src/images/logo.svg" group-title="World-Rock🎵📻🎸/RADIO",Antyradio Hard (Poland)
 https://an.cdn.eurozet.pl/ANTHAR.mp3
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Antyradio Ballads
+#EXTINF:-1 tvg-logo="https://gfx.antyradio.pl/design/antyradio/src/images/logo.svg" group-title="World-Rock🎵📻🎸/RADIO",Antyradio Ballads (Poland)
 https://an03.cdn.eurozet.pl/ANTBAL.mp3?filetype=mp3
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Antyradio Classic Rock
+#EXTINF:-1 tvg-logo="https://gfx.antyradio.pl/design/antyradio/src/images/logo.svg" group-title="World-Rock🎵📻🎸/RADIO",Antyradio Classic Rock (Poland)
 https://an.cdn.eurozet.pl/ANTCLA.mp3?filetype=mp3
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Antyradio Greatest
+#EXTINF:-1 tvg-logo="https://gfx.antyradio.pl/design/antyradio/src/images/logo.svg" group-title="World-Rock🎵📻🎸/RADIO",Antyradio Greatest (Poland)
 https://an.cdn.eurozet.pl/ANTGRE.mp3?filetype=mp3
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Antyradio Made in Poland
+#EXTINF:-1 tvg-logo="https://gfx.antyradio.pl/design/antyradio/src/images/logo.svg" group-title="World-Rock🎵📻🎸/RADIO",Antyradio Made in Poland
 https://an.cdn.eurozet.pl/ANTPOL.mp3?filetype=mp3
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Antyradio Makak
+#EXTINF:-1 tvg-logo="https://gfx.antyradio.pl/design/antyradio/src/images/logo.svg" group-title="World-Rock🎵📻🎸/RADIO",Antyradio Makak (Poland)
 https://an06.cdn.eurozet.pl/ANTMAK.mp3
-#EXTINF:-1 group-title="World-Rock🎵📻🎸/RADIO",Anytradio Covers
+#EXTINF:-1 tvg-logo="https://gfx.antyradio.pl/design/antyradio/src/images/logo.svg" group-title="World-Rock🎵📻🎸/RADIO",Anytradio Covers (Poland)
 https://an04.cdn.eurozet.pl/ANTCOV.mp3
 
 
